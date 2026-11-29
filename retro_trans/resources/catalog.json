@@ -7247,6 +7247,18 @@
       "assets": {
         "SRW-Z3-PS3-English-0.9.9-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.9/SRW-Z3-PS3-English-0.9.9-from-original.xdelta",
         "SRW-Z3-PS3-English-0.9.7-to-0.9.9.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.9/SRW-Z3-PS3-English-0.9.7-to-0.9.9.xdelta"
+      },
+      "ps3_dlc": {
+        "profile": {
+          "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.9/PS3-DLC.json",
+          "bytes": 16446,
+          "sha256": "a6b2f9c4146415f1cc3bafe0fbb936a30c291f6613c158f63dfe3d29e1cbff5e"
+        },
+        "archive": {
+          "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.9/SRW-Z3-v0.9.9-PS3-DLC-patches.zip",
+          "bytes": 2308096,
+          "sha256": "034ef4d51b4a955f8d357607d90ab84ac27b0b28babdf76ec000d7972157a0fc"
+        }
       }
     },
     {

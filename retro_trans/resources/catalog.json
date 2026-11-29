@@ -7195,6 +7195,76 @@
       }
     },
     {
+      "repo": "retro-trans/SRW-Z3",
+      "tag": "v0.9.9",
+      "manifest": {
+        "game_id": "srw-z3-jigoku-ps3",
+        "game_name": "Super Robot Taisen Z3: Jigoku-hen (PS3)",
+        "platform": "PS3",
+        "version": "0.9.9",
+        "application_version": "01.02",
+        "schema_version": 1,
+        "prerelease": false,
+        "patches": [
+          {
+            "patch": "SRW-Z3-PS3-English-0.9.9-from-original.xdelta",
+            "edition": "jp-bljs10256",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "1b45cdd1651b98fe24b544223488289790ae87d5f82f1db272285fb4e4dffa89",
+            "source_bytes": 4431872000,
+            "target_sha256": "e7b222a2c8973bf7837ff0594782fbe66f6e709d2bfdb12dfd5e13d1278b52da",
+            "target_bytes": 5045354496,
+            "patch_sha256": "15da578f8f1949464c93910a6b46bfadf1c1cd9238746f5362f8b81db7392409",
+            "patch_bytes": 154916607
+          },
+          {
+            "patch": "SRW-Z3-PS3-English-0.9.7-to-0.9.9.xdelta",
+            "edition": "jp-bljs10256",
+            "language": "en",
+            "source_version": "0.9.7",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "0a6441c0b5ce10b732bb0ff4978a6bfba6ed54b3e2cd41586e540348d8f9f41d",
+            "source_bytes": 5044961280,
+            "target_sha256": "e7b222a2c8973bf7837ff0594782fbe66f6e709d2bfdb12dfd5e13d1278b52da",
+            "target_bytes": 5045354496,
+            "patch_sha256": "7e2a7848ca017ce50e2120745a58a07db27eff471e0a84b692d33da3c809aeb6",
+            "patch_bytes": 22712804
+          },
+          {
+            "patch": "SRW-Z3-PS3-English-0.9.9-update1.02-test1-from-original.xdelta",
+            "edition": "jp-bljs10256",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "1b45cdd1651b98fe24b544223488289790ae87d5f82f1db272285fb4e4dffa89",
+            "source_bytes": 4431872000,
+            "target_sha256": "e7b222a2c8973bf7837ff0594782fbe66f6e709d2bfdb12dfd5e13d1278b52da",
+            "target_bytes": 5045354496,
+            "patch_sha256": "15da578f8f1949464c93910a6b46bfadf1c1cd9238746f5362f8b81db7392409",
+            "patch_bytes": 154916607
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS3",
+            "kind": "title-id",
+            "id": "BLJS10256"
+          }
+        ],
+        "source_commit": "e1839d7bcd88724c34423a9d92ca3156be6233bd"
+      },
+      "assets": {
+        "SRW-Z3-PS3-English-0.9.9-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.9/SRW-Z3-PS3-English-0.9.9-from-original.xdelta",
+        "SRW-Z3-PS3-English-0.9.7-to-0.9.9.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.9/SRW-Z3-PS3-English-0.9.7-to-0.9.9.xdelta",
+        "SRW-Z3-PS3-English-0.9.9-update1.02-test1-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.9/SRW-Z3-PS3-English-0.9.9-update1.02-test1-from-original.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-Z3-2",
       "tag": "v0.5.18",
       "manifest": {

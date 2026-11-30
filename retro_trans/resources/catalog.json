@@ -965,6 +965,59 @@
       }
     },
     {
+      "repo": "retro-trans/Bounty-Sword-First",
+      "tag": "v0.5.24",
+      "manifest": {
+        "game_id": "bounty-sword-first",
+        "game_name": "Bounty Sword First",
+        "platform": "PS1",
+        "version": "0.5.24",
+        "source_commit": "3bd409c0517950456462b2c3192939aa0202d625",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "BountySwordFirst-English-v0.5.24.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "05cbf932a9c2cf54fed6b58ff7f0a8c1b635679b6a1a0bf2406a8dd9150134cc",
+            "source_bytes": 678483792,
+            "target_sha256": "aaeadd5891fa06270c09884029b10d09d846bb7bc5226d16583d7eafac37b0ed",
+            "target_bytes": 683876928,
+            "patch_sha256": "cdf768ce963e2d52275ad8576b20e1cc7fd4ed550c8cdff0f70037a2bdc61f00",
+            "patch_bytes": 3871294
+          },
+          {
+            "patch": "BountySwordFirst-English-v0.5.20-to-v0.5.24.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.5.20",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "274650bf9ee7723684b805af27917fb54adcb4eb3ee4c7f6bc191db120824a94",
+            "source_bytes": 683876928,
+            "target_sha256": "aaeadd5891fa06270c09884029b10d09d846bb7bc5226d16583d7eafac37b0ed",
+            "target_bytes": 683876928,
+            "patch_sha256": "9d55a2eaee40b550044e045d8ebdded9f06e97e3d85fb2d464bdf3ddae5a5832",
+            "patch_bytes": 3577
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00757"
+          }
+        ]
+      },
+      "assets": {
+        "BountySwordFirst-English-v0.5.24.xdelta": "https://github.com/retro-trans/Bounty-Sword-First/releases/download/v0.5.24/BountySwordFirst-English-v0.5.24.xdelta",
+        "BountySwordFirst-English-v0.5.20-to-v0.5.24.xdelta": "https://github.com/retro-trans/Bounty-Sword-First/releases/download/v0.5.24/BountySwordFirst-English-v0.5.20-to-v0.5.24.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Cross-Ange",
       "tag": "v0.1.12",
       "manifest": {

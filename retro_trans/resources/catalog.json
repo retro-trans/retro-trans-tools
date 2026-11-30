@@ -696,6 +696,44 @@
       }
     },
     {
+      "repo": "retro-trans/Angelique-Special-2",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "angelique-special-2",
+        "game_name": "Angelique Special 2",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "ac1d5aa4eef1c1737d9c31627158672c99eeb0c3",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Angelique-Special-2-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "a8985e5a6252ea48d7991564f7403ca176927da2a307c6645e41040aef20f027",
+            "source_bytes": 661314192,
+            "target_sha256": "53e8531495e728a5dcc3397787c13af2d81b3ced2cab8345bcafcb4f2f36ac92",
+            "target_bytes": 661314192,
+            "patch_sha256": "e6fe32563f7bbd8f9d8eec915c8c35364c54eaa8dd76aa99293d667dc4ad0923",
+            "patch_bytes": 74783050
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "id": "SLPS-00805",
+            "kind": "disc-id"
+          }
+        ]
+      },
+      "assets": {
+        "Angelique-Special-2-English-v0.8.0.xdelta": "https://github.com/retro-trans/Angelique-Special-2/releases/download/v0.8.0/Angelique-Special-2-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Apathy-Kiwame",
       "tag": "v0.8.1",
       "manifest": {

@@ -1210,34 +1210,6 @@
             "patch_bytes": 176152632
           },
           {
-            "patch": "Eberouge-English-v0.1.42-to-v0.8.0-Disc1.xdelta",
-            "edition": "disc-1",
-            "language": "en",
-            "source_version": "0.1.42",
-            "source_format": "bin",
-            "target_format": "bin",
-            "source_sha256": "2dbcbce1d527996d1b404c3cd30a334f6d0009a7334da8fb564c6cf7f7fcfb91",
-            "source_bytes": 812940576,
-            "target_sha256": "5014391b2c875915777427efa5a76c389c5de1f2971fa5b17e602df24a0c7da0",
-            "target_bytes": 812940576,
-            "patch_sha256": "3a089affaa29f397254d5cc386f17ec5e09e340c9ac77573ba0d65eb1c00630a",
-            "patch_bytes": 6945
-          },
-          {
-            "patch": "Eberouge-English-v0.1.43-to-v0.8.0-Disc1.xdelta",
-            "edition": "disc-1",
-            "language": "en",
-            "source_version": "0.1.43",
-            "source_format": "bin",
-            "target_format": "bin",
-            "source_sha256": "cf5be3acf8d1923a44f332bf6687f3c759211438730ff7605a63eb87ce6297fa",
-            "source_bytes": 812940576,
-            "target_sha256": "5014391b2c875915777427efa5a76c389c5de1f2971fa5b17e602df24a0c7da0",
-            "target_bytes": 812940576,
-            "patch_sha256": "3a70578ee659397534c8b635857492252d52223fc0bb40ca5f98b2c5fc6d526a",
-            "patch_bytes": 5021
-          },
-          {
             "patch": "Eberouge-English-v0.8.0-Disc2.xdelta",
             "edition": "disc-2",
             "language": "en",
@@ -1250,34 +1222,6 @@
             "target_bytes": 798835632,
             "patch_sha256": "16ea01d41575a8b09fd5e7fd6916e906fd7d21015200cb8a93595bfd35acf8ff",
             "patch_bytes": 149393396
-          },
-          {
-            "patch": "Eberouge-English-v0.1.42-to-v0.8.0-Disc2.xdelta",
-            "edition": "disc-2",
-            "language": "en",
-            "source_version": "0.1.42",
-            "source_format": "bin",
-            "target_format": "bin",
-            "source_sha256": "114705c21e67f5f17f994cfdae71957d8d0a24efafebf6bff041f4215abf6d0e",
-            "source_bytes": 798835632,
-            "target_sha256": "a8c6968d80f9b86ef9d7ed691138fa4e2825d1f0e3b22efe5fdc2543fcd341a8",
-            "target_bytes": 798835632,
-            "patch_sha256": "739f910c780c45e2d84be3c674d682d5e90de6e426202757f8b55cc964997cf3",
-            "patch_bytes": 6903
-          },
-          {
-            "patch": "Eberouge-English-v0.1.43-to-v0.8.0-Disc2.xdelta",
-            "edition": "disc-2",
-            "language": "en",
-            "source_version": "0.1.43",
-            "source_format": "bin",
-            "target_format": "bin",
-            "source_sha256": "f3f003b93cc182f015d2e80d5794fb210079859fdbcf5e0d75f6efe516145f9b",
-            "source_bytes": 798835632,
-            "target_sha256": "a8c6968d80f9b86ef9d7ed691138fa4e2825d1f0e3b22efe5fdc2543fcd341a8",
-            "target_bytes": 798835632,
-            "patch_sha256": "ad4b4c3661d2a946686682e5fc288ee605ef956c45a4372d8bacfed8cfc14d70",
-            "patch_bytes": 4987
           }
         ],
         "package_ids": [
@@ -1295,11 +1239,7 @@
       },
       "assets": {
         "Eberouge-English-v0.8.0-Disc1.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.8.0-Disc1.xdelta",
-        "Eberouge-English-v0.1.42-to-v0.8.0-Disc1.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.42-to-v0.8.0-Disc1.xdelta",
-        "Eberouge-English-v0.1.43-to-v0.8.0-Disc1.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.43-to-v0.8.0-Disc1.xdelta",
-        "Eberouge-English-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.8.0-Disc2.xdelta",
-        "Eberouge-English-v0.1.42-to-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.42-to-v0.8.0-Disc2.xdelta",
-        "Eberouge-English-v0.1.43-to-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.43-to-v0.8.0-Disc2.xdelta"
+        "Eberouge-English-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.8.0-Disc2.xdelta"
       }
     },
     {
@@ -3595,7 +3535,7 @@
       "tag": "v0.1.17",
       "manifest": {
         "game_id": "marionette-handler-2",
-        "game_name": "Marionette Handler 2 — English",
+        "game_name": "Marionette Handler 2 \u2014 English",
         "platform": "Dreamcast",
         "version": "0.1.17",
         "source_commit": "9df2908baaafab875c9e8a0de27ee965b6d559d9",
@@ -10909,6 +10849,95 @@
         "SRW-Z3-PS3-English-0.9.9-update1.02-test1-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.9/SRW-Z3-PS3-English-0.9.9-update1.02-test1-from-original.xdelta"
       },
       "reason": "Duplicate original-ISO filename removed at maintainer request; use SRW-Z3-PS3-English-0.9.9-from-original.xdelta (identical payload)."
+    },
+    {
+      "repo": "retro-trans/Eberouge",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "eberouge",
+        "game_name": "Eberouge",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "f7d8b35d0efccfd43ac1ad6a275430b923159f1a",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Eberouge-English-v0.1.42-to-v0.8.0-Disc1.xdelta",
+            "edition": "disc-1",
+            "language": "en",
+            "source_version": "0.1.42",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "2dbcbce1d527996d1b404c3cd30a334f6d0009a7334da8fb564c6cf7f7fcfb91",
+            "source_bytes": 812940576,
+            "target_sha256": "5014391b2c875915777427efa5a76c389c5de1f2971fa5b17e602df24a0c7da0",
+            "target_bytes": 812940576,
+            "patch_sha256": "3a089affaa29f397254d5cc386f17ec5e09e340c9ac77573ba0d65eb1c00630a",
+            "patch_bytes": 6945
+          },
+          {
+            "patch": "Eberouge-English-v0.1.43-to-v0.8.0-Disc1.xdelta",
+            "edition": "disc-1",
+            "language": "en",
+            "source_version": "0.1.43",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "cf5be3acf8d1923a44f332bf6687f3c759211438730ff7605a63eb87ce6297fa",
+            "source_bytes": 812940576,
+            "target_sha256": "5014391b2c875915777427efa5a76c389c5de1f2971fa5b17e602df24a0c7da0",
+            "target_bytes": 812940576,
+            "patch_sha256": "3a70578ee659397534c8b635857492252d52223fc0bb40ca5f98b2c5fc6d526a",
+            "patch_bytes": 5021
+          },
+          {
+            "patch": "Eberouge-English-v0.1.42-to-v0.8.0-Disc2.xdelta",
+            "edition": "disc-2",
+            "language": "en",
+            "source_version": "0.1.42",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "114705c21e67f5f17f994cfdae71957d8d0a24efafebf6bff041f4215abf6d0e",
+            "source_bytes": 798835632,
+            "target_sha256": "a8c6968d80f9b86ef9d7ed691138fa4e2825d1f0e3b22efe5fdc2543fcd341a8",
+            "target_bytes": 798835632,
+            "patch_sha256": "739f910c780c45e2d84be3c674d682d5e90de6e426202757f8b55cc964997cf3",
+            "patch_bytes": 6903
+          },
+          {
+            "patch": "Eberouge-English-v0.1.43-to-v0.8.0-Disc2.xdelta",
+            "edition": "disc-2",
+            "language": "en",
+            "source_version": "0.1.43",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "f3f003b93cc182f015d2e80d5794fb210079859fdbcf5e0d75f6efe516145f9b",
+            "source_bytes": 798835632,
+            "target_sha256": "a8c6968d80f9b86ef9d7ed691138fa4e2825d1f0e3b22efe5fdc2543fcd341a8",
+            "target_bytes": 798835632,
+            "patch_sha256": "ad4b4c3661d2a946686682e5fc288ee605ef956c45a4372d8bacfed8cfc14d70",
+            "patch_bytes": 4987
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00844"
+          },
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00845"
+          }
+        ]
+      },
+      "assets": {
+        "Eberouge-English-v0.1.42-to-v0.8.0-Disc1.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.42-to-v0.8.0-Disc1.xdelta",
+        "Eberouge-English-v0.1.43-to-v0.8.0-Disc1.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.43-to-v0.8.0-Disc1.xdelta",
+        "Eberouge-English-v0.1.42-to-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.42-to-v0.8.0-Disc2.xdelta",
+        "Eberouge-English-v0.1.43-to-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.43-to-v0.8.0-Disc2.xdelta"
+      },
+      "reason": "Maintainer withdrawal: first public release supports Japanese originals only; private development builds are not public upgrade sources."
     }
   ]
 }

@@ -679,6 +679,23 @@
           "id": "cross-hermit"
         }
       ]
+    },
+    {
+      "game_id": "eberouge",
+      "name": "Eberouge",
+      "repo": "retro-trans/Eberouge",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00844"
+        },
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00845"
+        }
+      ]
     }
   ],
   "vita_releases": [

@@ -38,6 +38,18 @@
       ]
     },
     {
+      "game_id": "angelique-special-2",
+      "name": "Angelique Special 2",
+      "repo": "retro-trans/Angelique-Special-2",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00805"
+        }
+      ]
+    },
+    {
       "game_id": "apathy-kiwame",
       "name": "Apathy - Gakkou de Atta Kowai Hanashi - Kiwame",
       "repo": "retro-trans/Apathy-Kiwame",

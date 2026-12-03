@@ -4966,22 +4966,6 @@
             "patch_bytes": 16585,
             "platform": "PS2",
             "game_name": "Super Robot Taisen MX"
-          },
-          {
-            "patch": "SRWMX-PS2-English-v0.9.6-to-v0.9.7.xdelta",
-            "edition": "SLPS-25345",
-            "language": "en",
-            "source_version": "0.9.6",
-            "source_format": "iso",
-            "target_format": "iso",
-            "source_sha256": "718329aed4748a7f5c4a2c9ed025010ef045da905b25e17404086c26ffee91c1",
-            "source_bytes": 4678762496,
-            "target_sha256": "e78bf25e36ebfeb6a4ffccfdd67cf6fd8aa84c996043b809122772416358c33f",
-            "target_bytes": 4678762496,
-            "patch_sha256": "85e3628e9f34b8af1691a1fbe6de2adca85ce0b3a04836462e1d44d8bb4d1132",
-            "patch_bytes": 16519,
-            "platform": "PS2",
-            "game_name": "Super Robot Taisen MX"
           }
         ],
         "package_ids": [
@@ -5001,8 +4985,7 @@
         "SRWMX-English-v0.9.7.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.7/SRWMX-English-v0.9.7.xdelta",
         "SRWMX-English-v0.9.5-to-v0.9.7.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.7/SRWMX-English-v0.9.5-to-v0.9.7.xdelta",
         "SRWMX-PS2-English-v0.9.7.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.7/SRWMX-PS2-English-v0.9.7.xdelta",
-        "SRWMX-PS2-English-v0.9.5-to-v0.9.7.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.7/SRWMX-PS2-English-v0.9.5-to-v0.9.7.xdelta",
-        "SRWMX-PS2-English-v0.9.6-to-v0.9.7.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.7/SRWMX-PS2-English-v0.9.6-to-v0.9.7.xdelta"
+        "SRWMX-PS2-English-v0.9.5-to-v0.9.7.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.7/SRWMX-PS2-English-v0.9.5-to-v0.9.7.xdelta"
       }
     },
     {
@@ -11215,6 +11198,52 @@
         "Eberouge-English-v0.1.43-to-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Eberouge/releases/download/v0.8.0/Eberouge-English-v0.1.43-to-v0.8.0-Disc2.xdelta"
       },
       "reason": "Maintainer withdrawal: first public release supports Japanese originals only; private development builds are not public upgrade sources."
+    },
+    {
+      "repo": "retro-trans/SRW-MX-Portable",
+      "tag": "v0.9.7",
+      "manifest": {
+        "game_id": "srw-mx-portable",
+        "game_name": "Super Robot Taisen MX Portable",
+        "platform": "PSP",
+        "version": "0.9.7",
+        "source_commit": "400b726e1be96e7589c2230b7a587e75d93d6c22",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "SRWMX-PS2-English-v0.9.6-to-v0.9.7.xdelta",
+            "edition": "SLPS-25345",
+            "language": "en",
+            "source_version": "0.9.6",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "718329aed4748a7f5c4a2c9ed025010ef045da905b25e17404086c26ffee91c1",
+            "source_bytes": 4678762496,
+            "target_sha256": "e78bf25e36ebfeb6a4ffccfdd67cf6fd8aa84c996043b809122772416358c33f",
+            "target_bytes": 4678762496,
+            "patch_sha256": "85e3628e9f34b8af1691a1fbe6de2adca85ce0b3a04836462e1d44d8bb4d1132",
+            "patch_bytes": 16519,
+            "platform": "PS2",
+            "game_name": "Super Robot Taisen MX"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "project",
+            "id": "srw-mx-portable"
+          },
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-mx-portable"
+          }
+        ]
+      },
+      "assets": {
+        "SRWMX-PS2-English-v0.9.6-to-v0.9.7.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.7/SRWMX-PS2-English-v0.9.6-to-v0.9.7.xdelta"
+      },
+      "reason": "Maintainer limited public upgrade patches to public source builds. PS2 v0.9.6 was a test build."
     }
   ]
 }

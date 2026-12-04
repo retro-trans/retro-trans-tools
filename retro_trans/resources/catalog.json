@@ -9562,6 +9562,64 @@
     },
     {
       "repo": "retro-trans/Super-Tokusatsu-Taisen-2001",
+      "tag": "v0.9.12",
+      "manifest": {
+        "game_id": "super-tokusatsu-taisen-2001",
+        "game_name": "Super Tokusatsu Taisen 2001",
+        "platform": "PS1",
+        "version": "0.9.12",
+        "source_commit": "d40500c7090855d9e6407b3249e24c05eee77e15",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "STT2001-English-v0.9.12.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "219d9c4f64caf670b5e400612fa19677ed9a3f59a7ebdb72c12c425412795465",
+            "source_bytes": 725316816,
+            "target_sha256": "6a9aecbc464f7ed9cd1818964031d8ab6c4f4cb217ebb2c1a866dd9f4f69ecfd",
+            "target_bytes": 725316816,
+            "patch_sha256": "1f073891256f387b970560aba258aa3749da5ebc8730f97adace2f2b074970ab",
+            "patch_bytes": 67092860
+          },
+          {
+            "patch": "STT2001-English-v0.9.11-to-v0.9.12.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.9.11",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "00af1da2fccb49a6085cbd48ba014f3ea927f7d674d3010795680f9a3130bbba",
+            "source_bytes": 725316816,
+            "target_sha256": "6a9aecbc464f7ed9cd1818964031d8ab6c4f4cb217ebb2c1a866dd9f4f69ecfd",
+            "target_bytes": 725316816,
+            "patch_sha256": "c190d448e73b9b54b3af9c8f190125dfb180c4f5142eed8fbd8fd0ab7e7d54e5",
+            "patch_bytes": 125779
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "project",
+            "id": "super-tokusatsu-taisen-2001"
+          },
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-02863"
+          }
+        ]
+      },
+      "assets": {
+        "STT2001-English-v0.9.12.xdelta": "https://github.com/retro-trans/Super-Tokusatsu-Taisen-2001/releases/download/v0.9.12/STT2001-English-v0.9.12.xdelta",
+        "STT2001-English-v0.9.11-to-v0.9.12.xdelta": "https://github.com/retro-trans/Super-Tokusatsu-Taisen-2001/releases/download/v0.9.12/STT2001-English-v0.9.11-to-v0.9.12.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Super-Tokusatsu-Taisen-2001",
       "tag": "v0.9.7",
       "manifest": {
         "game_id": "super-tokusatsu-taisen-2001",

@@ -1094,6 +1094,64 @@
       }
     },
     {
+      "repo": "retro-trans/Brave-Saga-2",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "brave-saga-2",
+        "game_name": "Brave Saga 2",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "47d21603c754b8c6ba0c6ccecf14635523053ef8",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Brave-Saga-2-EN-v0.8.0-Disc-1.xdelta",
+            "edition": "disc-1",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "159979b991b35dc1ca589558b2809b26af32ee2529fcb5101a48020ce54f1b09",
+            "source_bytes": 748655712,
+            "target_sha256": "076590bb27c029a0047826d253c79ba7f8e5b29eb2c1f8d03c7bea29ba932d50",
+            "target_bytes": 751555728,
+            "patch_sha256": "332b84f47f25c12f134b18c6178e4a13b11b6e2155502321b4153599e54ff9d1",
+            "patch_bytes": 45013767
+          },
+          {
+            "patch": "Brave-Saga-2-EN-v0.8.0-Disc-2.xdelta",
+            "edition": "disc-2",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "3a04ffe4a351c3f31c555d9b5d908f972402464366db7e7f1b45a6bd999f7b74",
+            "source_bytes": 750471456,
+            "target_sha256": "6cd4fd1749ee76b33896570439c2ecfca0fdf22d8aa0c198acf3da8fda794970",
+            "target_bytes": 753371472,
+            "patch_sha256": "e83b96e71b05fad067b5df64ba9aa8efaaa5476a9743389a63f2529716a7a286",
+            "patch_bytes": 56095913
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-02580"
+          },
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-02581"
+          }
+        ]
+      },
+      "assets": {
+        "Brave-Saga-2-EN-v0.8.0-Disc-1.xdelta": "https://github.com/retro-trans/Brave-Saga-2/releases/download/v0.8.0/Brave-Saga-2-EN-v0.8.0-Disc-1.xdelta",
+        "Brave-Saga-2-EN-v0.8.0-Disc-2.xdelta": "https://github.com/retro-trans/Brave-Saga-2/releases/download/v0.8.0/Brave-Saga-2-EN-v0.8.0-Disc-2.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Cross-Ange",
       "tag": "v0.1.12",
       "manifest": {

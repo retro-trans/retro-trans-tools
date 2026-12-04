@@ -1056,6 +1056,44 @@
       }
     },
     {
+      "repo": "retro-trans/Brave-Saga",
+      "tag": "v0.8.1",
+      "manifest": {
+        "game_id": "brave-saga",
+        "game_name": "Brave Saga",
+        "platform": "PS1",
+        "version": "0.8.1",
+        "source_commit": "1254af43c914da2fdb991403f50b6b0ce43d425e",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Brave-Saga-EN-v0.8.1.xdelta",
+            "edition": "Japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "8000fe80f0fd753b745187b377b5ecc77d9fc501e6cd3a509e04729b64cb7770",
+            "source_bytes": 685528032,
+            "target_sha256": "f97872b00474925c617968c101b75a77d40ceddafa9c1eb11dc4295b91b7635c",
+            "target_bytes": 686741664,
+            "patch_sha256": "68252068641d00b4f34c8303a6618865462e673b16708fbed905055420d4bd22",
+            "patch_bytes": 89202629
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-01756"
+          }
+        ]
+      },
+      "assets": {
+        "Brave-Saga-EN-v0.8.1.xdelta": "https://github.com/retro-trans/Brave-Saga/releases/download/v0.8.1/Brave-Saga-EN-v0.8.1.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Cross-Ange",
       "tag": "v0.1.12",
       "manifest": {

@@ -98,6 +98,18 @@
       ]
     },
     {
+      "game_id": "brave-saga",
+      "name": "Brave Saga",
+      "repo": "retro-trans/Brave-Saga",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-01756"
+        }
+      ]
+    },
+    {
       "game_id": "cross-ange",
       "name": "CROSS ANGE Rondo of Angel and Dragon tr.",
       "repo": "retro-trans/Cross-Ange",

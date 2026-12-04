@@ -11,7 +11,7 @@ PS2 playback-code modifications; future game versions need compatible hooks.
 PS2 MX full-length playback support is still in development. SRW Z PS2 support
 is available separately; see [SRW Z music](SRW_Z_BGM.md).
 
-The local Windows build accepts WAV, MP3, FLAC, M4A/AAC, OGG/Opus, AIFF, WMA,
+Desktop builds accept WAV, MP3, FLAC, M4A/AAC, OGG/Opus, AIFF, WMA,
 MP4, MKV, WebM and AVI. Video inputs use their first audio stream. Common
 unencrypted codecs are supported; an extension alone does not guarantee a
 supported codec. Audio becomes 44.1 kHz stereo ATRAC3 using the selected track's

@@ -25,7 +25,7 @@ PS3 DLC, CHD, DCP and save tools. All releases wait for every platform build to 
 The local development build also includes **Music** for MX Portable PSP ISOs.
 Load a Japanese or English ISO, select a track (81 is the title screen), and
 extract its ATRAC3 audio or choose WAV, MP3, FLAC, M4A/AAC, OGG/Opus, AIFF,
-WMA, or audio from MP4/MKV/WebM/AVI. The Windows test build converts offline to
+WMA, or audio from MP4/MKV/WebM/AVI. Desktop builds convert offline to
 matching ATRAC3 automatically; prepared ATRAC3 RIFF files also work directly.
 Whole-track looping is the default. Loop points can be removed, entered in
 seconds, or preserved from prepared ATRAC3 files. Other formats' embedded loops

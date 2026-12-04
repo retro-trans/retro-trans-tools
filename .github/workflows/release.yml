@@ -27,7 +27,7 @@ jobs:
           install: mingw-w64-x86_64-gcc mingw-w64-x86_64-make
       - name: Build offline music converters
         shell: pwsh
-        run: python scripts/bundle_bgm_audio.py --generator "Visual Studio 17 2022" --mingw C:/msys64/mingw64/bin
+        run: python scripts/bundle_bgm_audio.py --generator "Visual Studio 18 2026" --mingw C:/msys64/mingw64/bin
       - name: Test and package
         shell: pwsh
         run: ./scripts/build.ps1 -Python python

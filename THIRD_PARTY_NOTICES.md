@@ -164,7 +164,7 @@ PyInstaller's license are included with the Linux runtime notices.
 
 ## Translation patches
 
-The local MX BGM Windows test build includes FFmpeg 8.1.4 and atracdenc as
+Desktop builds include FFmpeg 8.1.4 and atracdenc as
 separate executable programs (LGPL-2.1-or-later). Exact revisions, executable
 hashes, complete corresponding source including dependency notices, license
 texts and build instructions are bundled under `resources/native/audio`.

@@ -23,11 +23,14 @@ jobs:
           $AppVersion = python -c "from retro_trans import __version__; print(__version__)"
           if ('${{ github.ref_type }}' -eq 'tag' -and '${{ github.ref_name }}' -ne "v$AppVersion") { throw 'Run this workflow on the matching version tag.' }
       - uses: msys2/setup-msys2@v2
+        id: msys2
         with:
           install: mingw-w64-x86_64-gcc mingw-w64-x86_64-make
       - name: Build offline music converters
         shell: pwsh
-        run: python scripts/bundle_bgm_audio.py --generator "Visual Studio 18 2026" --mingw C:/msys64/mingw64/bin
+        env:
+          MUSIC_MSYS2: ${{ steps.msys2.outputs.msys2-location }}
+        run: python scripts/bundle_bgm_audio.py --generator "Visual Studio 18 2026" --mingw "$env:MUSIC_MSYS2/mingw64/bin" --bash "$env:MUSIC_MSYS2/usr/bin/bash.exe"
       - name: Test and package
         shell: pwsh
         run: ./scripts/build.ps1 -Python python

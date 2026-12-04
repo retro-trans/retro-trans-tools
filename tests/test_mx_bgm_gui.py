@@ -1,4 +1,5 @@
 import os
+import faulthandler
 from pathlib import Path
 import tempfile
 import time
@@ -12,6 +13,8 @@ from test_mx_bgm import fixture, audio
 
 class BgmGuiTests(unittest.TestCase):
     def setUp(self):
+        faulthandler.dump_traceback_later(90, exit=True)
+        self.addCleanup(faulthandler.cancel_dump_traceback_later)
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
         self.environment = patch.dict(os.environ, {'RETRO_TRANS_DATA_DIR': str(self.root/'settings')})
@@ -19,7 +22,12 @@ class BgmGuiTests(unittest.TestCase):
         self.warning_patch = patch('retro_trans.mx_bgm_ui.messagebox.askokcancel', return_value=True)
         self.warning = self.warning_patch.start()
         self.addCleanup(self.warning_patch.stop)
-        self.app = Application(startup=False, visible=False)
+        # Exercise a mapped native window, as the main GUI suite does. Aqua
+        # must not wait for visibility while a withdrawn notebook is changed.
+        self.app = Application(startup=False)
+        self.app.attributes('-alpha', 0)
+        for callback in self.app.tk.splitlist(self.app.tk.call('after', 'info')):
+            self.app.after_cancel(callback)
         self.app.notebook.select(6)
         self.app.update()
         self.ui = self.app.bgm
@@ -38,7 +46,7 @@ class BgmGuiTests(unittest.TestCase):
     def finish(self):
         until = time.monotonic()+10
         while self.app.busy and time.monotonic() < until:
-            self.app.update(); time.sleep(.01)
+            self.app.update(); self.app.poll(); time.sleep(.01)
         self.assertFalse(self.app.busy)
 
     def load(self):

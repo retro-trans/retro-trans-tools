@@ -18,7 +18,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 ATRAC = 'cb170709f836cb43dc0312455188c791159d81dc'
 FFMPEG = 'b591b1fc0f69af869a2462963b96ef8aeeb456b6'  # n8.1.4
-CONFIGURE = ['--disable-autodetect', '--disable-network', '--disable-x86asm',
+CONFIGURE = ['--disable-autodetect', '--disable-iconv', '--disable-network', '--disable-x86asm',
     '--disable-everything', '--disable-programs', '--enable-ffmpeg', '--disable-doc',
     '--disable-debug', '--enable-small', '--disable-shared', '--enable-static',
     '--enable-protocol=file', '--enable-demuxer=wav,mp3,flac,mov,aac,ogg,aiff,asf,matroska,avi',
@@ -79,7 +79,7 @@ def main():
             cmake_source.write_bytes(original_cmake)
         env = os.environ.copy()
         if os.name == 'nt':
-            env['PATH'] = args.mingw+os.pathsep+env['PATH']
+            env['PATH'] = args.mingw+os.pathsep+str(Path(args.bash).parent)+os.pathsep+env['PATH']
         subprocess.run([args.bash, '-c', './configure '+shlex.join(config)], cwd=ffmpeg, env=env, check=True)
         subprocess.run([str(Path(args.mingw)/'mingw32-make.exe') if os.name == 'nt' else 'make', '-j4',
              'ffmpeg.exe' if os.name == 'nt' else 'ffmpeg'], cwd=ffmpeg, env=env, check=True)

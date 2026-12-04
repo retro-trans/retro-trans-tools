@@ -1019,44 +1019,6 @@
     },
     {
       "repo": "retro-trans/Brave-Saga",
-      "tag": "v0.10.15",
-      "manifest": {
-        "game_id": "brave-saga",
-        "game_name": "Brave Saga",
-        "platform": "PS1",
-        "version": "0.10.15",
-        "source_commit": "d6918cbf2d25c4133be0747d12e63eebccbda1a4",
-        "schema_version": 1,
-        "patches": [
-          {
-            "patch": "Brave-Saga-EN-v0.10.15.xdelta",
-            "edition": "Japan",
-            "language": "en",
-            "source_version": "original",
-            "source_format": "bin",
-            "target_format": "bin",
-            "source_sha256": "8000fe80f0fd753b745187b377b5ecc77d9fc501e6cd3a509e04729b64cb7770",
-            "source_bytes": 685528032,
-            "target_sha256": "7263974ddd8c42c452a28e858f680604fc9506e7dcbab14c25d89e9be9d55f39",
-            "target_bytes": 686741664,
-            "patch_sha256": "38c98425f7f5d8cf8352990806fb63b3987f820c8c4965dcf67dae945e954fd5",
-            "patch_bytes": 89202689
-          }
-        ],
-        "package_ids": [
-          {
-            "id": "SLPS-01756",
-            "platform": "PS1",
-            "kind": "disc-id"
-          }
-        ]
-      },
-      "assets": {
-        "Brave-Saga-EN-v0.10.15.xdelta": "https://github.com/retro-trans/Brave-Saga/releases/download/v0.10.15/Brave-Saga-EN-v0.10.15.xdelta"
-      }
-    },
-    {
-      "repo": "retro-trans/Brave-Saga",
       "tag": "v0.8.0",
       "manifest": {
         "game_id": "brave-saga",
@@ -11431,6 +11393,45 @@
         "SRWMX-PS2-English-v0.9.6-to-v0.9.7.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.7/SRWMX-PS2-English-v0.9.6-to-v0.9.7.xdelta"
       },
       "reason": "Maintainer limited public upgrade patches to public source builds. PS2 v0.9.6 was a test build."
+    },
+    {
+      "repo": "retro-trans/Brave-Saga",
+      "tag": "v0.10.15",
+      "manifest": {
+        "game_id": "brave-saga",
+        "game_name": "Brave Saga",
+        "platform": "PS1",
+        "version": "0.10.15",
+        "source_commit": "d6918cbf2d25c4133be0747d12e63eebccbda1a4",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Brave-Saga-EN-v0.10.15.xdelta",
+            "edition": "Japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "8000fe80f0fd753b745187b377b5ecc77d9fc501e6cd3a509e04729b64cb7770",
+            "source_bytes": 685528032,
+            "target_sha256": "7263974ddd8c42c452a28e858f680604fc9506e7dcbab14c25d89e9be9d55f39",
+            "target_bytes": 686741664,
+            "patch_sha256": "38c98425f7f5d8cf8352990806fb63b3987f820c8c4965dcf67dae945e954fd5",
+            "patch_bytes": 89202689
+          }
+        ],
+        "package_ids": [
+          {
+            "id": "SLPS-01756",
+            "platform": "PS1",
+            "kind": "disc-id"
+          }
+        ]
+      },
+      "assets": {
+        "Brave-Saga-EN-v0.10.15.xdelta": "https://github.com/retro-trans/Brave-Saga/releases/download/v0.10.15/Brave-Saga-EN-v0.10.15.xdelta"
+      },
+      "reason": "Withdrawn to continue the public release series at v0.8.1."
     }
   ]
 }

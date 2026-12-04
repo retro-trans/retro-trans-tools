@@ -22,6 +22,7 @@ from .ps3 import INSTALLATION_WARNING, MANUAL_REMINDER, is_ps3_platform, looks_l
 from .solutions import SolutionSource, SolutionPlan
 from .vita_automatic import VitaPackage, VitaAutomaticPlan, detect as detect_vita, append_packages
 from .dcp_automatic import DcpSource, DcpPlan, apply as apply_automatic_dcp
+from .mx_bgm_ui import BgmTab
 
 TEXT, MUTED, ACCENT, ERROR = "#202020", "#606060", "#166534", "#a4262c"
 
@@ -161,7 +162,7 @@ class Application(tk.Tk):
         self.notebook = ttk.Notebook(outer)
         self.notebook.pack(fill="x")
         self.tabs = []
-        for title in ("Automatic", "Apply xdelta", "Save conversion", "Vita", "DCP", "PS3 DLC"):
+        for title in ("Automatic", "Apply xdelta", "Save conversion", "Vita", "DCP", "PS3 DLC", "Music"):
             page = ttk.Frame(self.notebook, padding=10)
             page.columnconfigure(1, weight=1)
             self.notebook.add(page, text=title)
@@ -295,6 +296,7 @@ class Application(tk.Tk):
                       row=4, column=0, columnspan=2, sticky='w', pady=6)
         for value in (self.dlc_source, self.dlc_base, self.dlc_patch, self.dlc_output):
             value.trace_add('write', lambda *args: self.update_action())
+        self.bgm = BgmTab(self, self.tabs[6])
         self.notebook.bind("<<NotebookTabChanged>>", self.tab_changed)
         self.status_label = ttk.Label(outer, textvariable=self.status, style="Status.TLabel")
         self.status_label.pack(fill="x", pady=(10, 5))
@@ -919,6 +921,7 @@ class Application(tk.Tk):
         if not hasattr(self, "apply_button"):
             return
         tab = self.notebook.index(self.notebook.select())
+        bgm_ready = self.bgm.update()
         auto_vita = isinstance(self.plan,VitaAutomaticPlan)
         enabled = not self.busy and (tab != 0 or auto_vita or (self.plan and self.plan.edges))
         if tab == 0 and auto_vita:
@@ -935,10 +938,12 @@ class Application(tk.Tk):
             enabled = enabled and all(v.get().strip() for v in (self.dcp_source, self.dcp_patch, self.dcp_output))
         if tab == 5:
             enabled = enabled and all(v.get().strip() for v in (self.dlc_source, self.dlc_base, self.dlc_output))
+        if tab == 6:
+            enabled = bgm_ready
         if sys.platform == 'linux' and (tab == 3 or (tab == 0 and auto_vita)):
             enabled = False
         self.apply_button.configure(text=("Patch", "Apply patch", 'Convert saves' if self.save_checked else 'Check saves',
-            'Create translated PKG' if self.vita_game.get() == 'Vita3K PKG' else 'Create rePatch', 'Apply DCP', 'Create DLC copy')[tab],
+            'Create translated PKG' if self.vita_game.get() == 'Vita3K PKG' else 'Create rePatch', 'Apply DCP', 'Create DLC copy', 'Replace music')[tab],
             state="normal" if enabled else "disabled")
 
     def pick_dlc_folder(self, variable):
@@ -1088,6 +1093,9 @@ class Application(tk.Tk):
         if self.busy:
             return
         tab = self.notebook.index(self.notebook.select())
+        if tab == 6:
+            self.bgm.apply()
+            return
         if tab == 5:
             source, base, bundle, output = [v.get().strip() for v in
                                            (self.dlc_source, self.dlc_base, self.dlc_patch, self.dlc_output)]
@@ -1254,6 +1262,8 @@ class Application(tk.Tk):
                             self.detail.set('No catalog match. The extracted disc is kept at:\n' +
                                             self.apply_source.get() + '\nUse Apply xdelta if you have a local patch.')
                         self.update_action()
+                    elif value[0] == 'bgm_scan':
+                        self.bgm.loaded(value[1])
                     elif value[0] == 'dcp_unpack':
                         self.dcp_source.set(str(value[1]))
                         self.status.set('CHD extracted. Click Apply DCP when ready.')

@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-05",
+  "status": "local Windows test build; experimental; not published",
+  "version": "0.5.24",
+  "tests": {
+    "run": 436,
+    "passed": 431,
+    "skipped": 5,
+    "failures": 0,
+    "errors": 0
+  },
+  "build": {
+    "file": "Retro-Trans-Music-test.exe",
+    "bytes": 94157326,
+    "sha256": "0da6247ac83976d78618acb45dd682e25604cc6e7f1d03df31bc870ba79897d9",
+    "offline_health_check": true
+  },
+  "adapter_sha256": "784be2da944e387de0f6be50dccdf69534ccef4ec9bd718b533b9c943a8fc156",
+  "original_english_0_9_92": {
+    "source_sha256": "9d9a66e4354557daf16d46505b400427e1c7d03477ba54e142445e9e2ad49852",
+    "output_sha256": "4ef554903cac05d4e015cbfa0f803a1ff1029d7e161b4aa2f63d0edda6a14b37",
+    "audio_sha256": "b748f416e7fda721cff85a6467018aa2e86284b0e3e4ff81c945b97f42cc5652",
+    "audio_samples": 2822400,
+    "track_id": 0,
+    "full_image_comparison": true
+  },
+  "best_english_0_9_92": {
+    "packaged_cli_passed": true,
+    "output_sha256": "491d7a747df8c6975835a36ffeec15d873ffc7ef1c9d644284944c8ffd523c1e",
+    "size": 3763509248,
+    "source_sha256": "f9e01be3f50906f02e6e66dc1557d6cfc3cea17d5226a3a707ab79bf4757f7b6",
+    "full_image_comparison": true,
+    "native_boot_to_title": true
+  },
+  "native_playback": {
+    "emulator": "PCSX2 2.8.2",
+    "edition": "Original",
+    "track": 0,
+    "method": "Normal Sound Select playback with a RAM-only selection-table remap to expose bank 0 in an isolated copied save. Generated sequence, bank, adapter and audio loaded from the output ISO.",
+    "test_audio_seconds": 64,
+    "capture_seconds": 130.56,
+    "expected_eight_second_tones_hz": [
+      733,
+      1237,
+      997,
+      1511,
+      811,
+      1301,
+      1091,
+      1601
+    ],
+    "ordered_tones_and_full_loop_confirmed": true,
+    "refills": 5,
+    "underruns": 0,
+    "errors": 0,
+    "returned_to_original_music": true,
+    "stream_worker_stopped_on_native_bank_switch": true,
+    "audio_capture_sha256": "fb5220411bcb12cdade8d2aaa17242685ef3a434751fa7ebdfa22d9363cf2b32"
+  },
+  "limits": [
+    "One replacement per clean ISO",
+    "44,100 Hz mono",
+    "30-minute maximum input",
+    "Hardware and extended battle streaming not validated",
+    "Best edition full playback not separately tested",
+    "Customized ISO cannot receive normal translation patches"
+  ],
+  "safety": [
+    "Source and existing outputs preserved",
+    "Whole output compared against allowed edits and exact appended bytes",
+    "Unknown/customized modules refused",
+    "Cancellation and verification failures remove only generated workspace",
+    "No game data, BIOS or memory card distributed"
+  ],
+  "ui": {
+    "compact_native_tab": "Music",
+    "version_in_title": true,
+    "source_recognition": 101,
+    "default_track": 0,
+    "experimental_and_update_warning": true
+  }
+}

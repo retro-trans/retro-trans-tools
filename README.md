@@ -22,6 +22,26 @@ PS3 DLC, CHD, DCP and save tools. All releases wait for every platform build to 
 
 ## Use
 
+The local development build also includes **Music** for MX Portable PSP ISOs.
+Load a Japanese or English ISO, select a track (81 is the title screen), and
+extract its ATRAC3 audio or choose WAV, MP3, FLAC, M4A/AAC, OGG/Opus, AIFF,
+WMA, or audio from MP4/MKV/WebM/AVI. The Windows test build converts offline to
+matching ATRAC3 automatically; prepared ATRAC3 RIFF files also work directly.
+Whole-track looping is the default. Loop points can be removed, entered in
+seconds, or preserved from prepared ATRAC3 files. Other formats' embedded loops
+are not imported; choose Whole track or Custom seconds.
+The tool saves a fully verified new ISO; the source, translation, artwork and
+voices stay unchanged. Encoded music must fit the existing slot; longer songs
+are rejected, never silently shortened. Keep a clean ISO for official updates; custom music
+changes the image's catalog identity. See **Music → Instructions**.
+Developer build and validation instructions: [docs/MX_BGM.md](docs/MX_BGM.md).
+
+**Music** also supports experimental SRW Z PS2 insertion for Original and
+PlayStation 2 Best. Songs convert offline to 44,100 Hz mono and stream from the
+disc, with one replacement per clean ISO in this first implementation. Keep a
+clean ISO for translation updates. See [SRW Z music](docs/SRW_Z_BGM.md) for limits
+and validation status. This does not add PS2 MX music insertion yet.
+
 Run **Retro-Trans.exe** on 64-bit Windows 10/11. The title bar shows the app version.
 The app scans files directly
 beside its EXE and identifies supported originals and previously patched versions.

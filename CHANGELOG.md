@@ -1,5 +1,27 @@
 # Changelog
 
+## Unreleased — Custom music
+
+- Extend the compact Music tab to SRW Z PS2 Original and PlayStation 2 Best.
+  Add experimental full-length mono streaming, common audio conversion, loop
+  controls, original-bank extraction and complete copy verification. This first
+  implementation accepts one replacement per clean ISO. Hardware testing is pending.
+
+- Warn before music replacement that the resulting ISO cannot receive normal
+  translation updates. Update a clean ISO first, then reapply custom music.
+
+- Add a compact desktop Music tab to list/extract 79 MX tracks from Japanese or
+  English ISOs and replace compatible ATRAC3 music in its existing slot.
+- Preserve or edit loops, verify the entire new ISO, and preserve translation,
+  title/footer artwork, other music and voice data. Refuse oversized audio,
+  changed inputs, existing output names and invalid or overlapping extents.
+- Convert WAV, MP3, FLAC, M4A/AAC, OGG/Opus, AIFF, WMA and video audio offline
+  with bundled FFmpeg/atracdenc, matched to each track's encoding settings.
+  Default to whole-track looping and reject oversized music before copying the ISO.
+- Archive expansion and physical PSP validation remain outside this version.
+  Keep a clean ISO for official translation updates. This is a local Windows test
+  build; no new release has been published.
+
 ## 0.5.24 — 2026-11-26
 
 - Use native Windows certificate-chain verification for GitHub downloads,

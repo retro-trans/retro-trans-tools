@@ -164,6 +164,15 @@ PyInstaller's license are included with the Linux runtime notices.
 
 ## Translation patches
 
+The local MX BGM Windows test build includes FFmpeg 8.1.4 and atracdenc as
+separate executable programs (LGPL-2.1-or-later). Exact revisions, executable
+hashes, complete corresponding source including dependency notices, license
+texts and build instructions are bundled under `resources/native/audio`.
+`scripts/bundle_bgm_audio.py` reproduces these tools. The minimal FFmpeg build
+uses built-in audio decoders only, with networking and external codec libraries
+disabled. No game music is included. HopTool inspired the input-format support;
+its Java application code and modified game assets are not included.
+
 Patches retain the terms published by their respective repositories. No game
 binary or translation patch is included in the executable; patches are downloaded
 when selected. The bundled catalog contains release metadata and hashes only.

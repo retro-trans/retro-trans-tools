@@ -70,6 +70,9 @@ def diagnose(path):
                 data[0x1c:0x20] = bytes.fromhex('c2339f3d')
                 source.write_bytes(data)
                 rvz.compress_verified(source, Path(cache)/'health.rvz')
+        report['stage'] = 'offline music conversion'
+        from retro_trans.music_check import check as check_music
+        report['music'] = check_music()
         report.update(ok=True, stage='complete', tk=app.tk.call("info", "patchlevel"), title=app.title(),
             window=[app.winfo_width(), app.winfo_height()], patches=len(catalog.edges),
             tabs=[app.notebook.tab(tab, "text") for tab in app.notebook.tabs()], z3_save_converter=True,

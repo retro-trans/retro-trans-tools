@@ -44,6 +44,9 @@ def zip_app(app, output):
 def manifest(native):
     atomic_json(native/'manifest.json', {'architecture': architecture(),
         'sha256': {name: sha256_file(native/name) for name in ('xdelta3', 'chdman')}})
+    audio = native/'audio'/('darwin-'+architecture())
+    from retro_trans.bgm_audio import refresh_packaged_manifest
+    refresh_packaged_manifest(audio)
     # PyInstaller and ad-hoc signing can rewrite native Mach-O bytes. Record
     # their final identities while preserving upstream/source provenance.
     rid = 'osx-arm64' if architecture() == 'arm64' else 'osx-x64'
@@ -87,7 +90,7 @@ def prepare():
     if not (licenses/'certifi-LICENSE.txt').is_file():
         raise RuntimeError('Certifi license was not found')
     # Retain Homebrew receipts and every shipped dependency's license files.
-    packages = ['rom-tools'] + subprocess.check_output(['brew', 'deps', 'rom-tools'], text=True).splitlines()
+    packages = sorted(set(['rom-tools', 'libsndfile'] + subprocess.check_output(['brew', 'deps', 'rom-tools', 'libsndfile'], text=True).splitlines()))
     for package in packages:
         prefix = Path(subprocess.check_output(['brew', '--prefix', package], text=True).strip()).resolve()
         dest = licenses/package
@@ -137,6 +140,9 @@ def main():
     for binary in dcp.iterdir():
         if binary.is_file() and (binary.suffix == '.dylib' or binary.name in ('RetroTrans.Dcp', 'createdump')):
             args.extend(['--add-binary', str(binary)+':retro_trans/resources/native/dcp/'+rid])
+    from retro_trans.bgm_audio import engines
+    for binary in engines():
+        args.extend(['--add-binary', str(binary)+':retro_trans/resources/native/audio/darwin-'+architecture()])
     subprocess.run(args+['launch.py'], check=True)
     app = ROOT/'dist'/APP
     info_path = app/'Contents/Info.plist'

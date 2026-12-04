@@ -17,7 +17,8 @@ class ReleaseGateTests(unittest.TestCase):
         self.artifacts = self.root/'artifacts'
         self.output = self.root/'release'
         self.artifacts.mkdir()
-        self.health = dict(version=__version__, ok=True, tls=dict(provider='windows-native'))
+        self.health = dict(version=__version__, ok=True, tls=dict(provider='windows-native'),
+                           music=dict(offline_conversion=True, atrac3=True, ps2_adpcm=True, srw_z_adapter=True))
         win = self.asset('Retro-Trans.exe')
         self.json('UPDATE.json', dict(version=__version__, platform='windows-x86_64', asset='Retro-Trans.exe', **win))
         with zipfile.ZipFile(self.artifacts/'Retro-Trans-Windows.zip', 'w') as z:
@@ -67,6 +68,13 @@ class ReleaseGateTests(unittest.TestCase):
     def test_missing_platform_prevents_any_staging(self):
         (self.artifacts/self.android['apk']['name']).unlink()
         with self.assertRaises(ValueError):
+            prepare(self.artifacts, self.output)
+        self.assertFalse(self.output.exists())
+
+    def test_missing_packaged_music_check_prevents_staging(self):
+        health = dict(self.health); health.pop('music')
+        self.json('APP-HEALTH.json', health, self.artifacts/'arm64')
+        with self.assertRaisesRegex(ValueError, 'music'):
             prepare(self.artifacts, self.output)
         self.assertFalse(self.output.exists())
 

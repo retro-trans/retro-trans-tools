@@ -101,7 +101,8 @@ def prepare():
                 if source.is_file():
                     shutil.copy2(source,notices/(package+'-'+source.name))
     import _tkinter
-    system_notices(notices,sources+[Path(sys.executable),Path(_tkinter.__file__)])
+    from retro_trans.bgm_audio import engines
+    system_notices(notices,sources+list(engines())+[Path(sys.executable),Path(_tkinter.__file__)])
     python_license = GitHubClient().download(Asset('Python-'+PYTHON_VERSION+'-LICENSE.txt',
         'https://raw.githubusercontent.com/python/cpython/v'+PYTHON_VERSION+'/LICENSE',
         13936, '3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf'), ROOT/'.build-tools')
@@ -129,8 +130,12 @@ def main():
     shutil.copytree(ROOT/'retro_trans/resources',resources,ignore=shutil.ignore_patterns('native','*-windows.zip'))
     shutil.copytree(NATIVE,resources/'native/linux-x86_64')
     shutil.copytree(ROOT/'retro_trans/resources/native/dcp/linux-x64',resources/'native/dcp/linux-x64')
+    audio = ROOT/'retro_trans/resources/native/audio/linux-x86_64'
+    shutil.copytree(audio,resources/'native/audio/linux-x86_64')
     args=[sys.executable,'-m','PyInstaller','--noconfirm','--clean','--onedir','--name','Retro-Trans',
           '--collect-data','certifi','--add-data',str(resources)+':retro_trans/resources']
+    from retro_trans.bgm_audio import engines
+    for binary in engines():args+=['--add-binary',str(binary)+':retro_trans/resources/native/audio/linux-x86_64']
     for name in TOOLS:args+=['--add-binary',str(NATIVE/name)+':retro_trans/resources/native/linux-x86_64']
     # PyInstaller excludes Wayland libraries by default. Ubuntu's command-line
     # chdman links SDL, which requires these even without opening a window.
@@ -148,6 +153,8 @@ def main():
         if source.is_file() and os.access(source,os.X_OK):
             (packaged/'dcp/linux-x64'/source.name).chmod(0o755)
     manifest(packaged/'linux-x86_64')
+    from retro_trans.bgm_audio import refresh_packaged_manifest
+    refresh_packaged_manifest(packaged/'audio/linux-x86_64')
     shutil.copy2(ROOT/'docs/LINUX.md',app/'README-Linux.md')
     shutil.copy2(ROOT/'THIRD_PARTY_NOTICES.md',app/'THIRD_PARTY_NOTICES.md')
     health=ROOT/'dist/LINUX-HEALTH.json'

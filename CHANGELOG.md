@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — Custom music
+## 0.5.25 — Custom music
 
 - Extend the compact Music tab to SRW Z PS2 Original and PlayStation 2 Best.
   Add experimental full-length mono streaming, common audio conversion, loop

@@ -62,14 +62,27 @@ def main():
         if os.name == 'nt':
             command += ['-G', args.generator, '-A', 'x64', '-DATRACDENC_PCM_IO_BACKEND=mediafoundation',
                         '-DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded']
-        run(command)
-        run(['cmake', '--build', build, '--config', 'Release', '--parallel', '4'])
+        cmake_source = atrac/'CMakeLists.txt'
+        original_cmake = cmake_source.read_bytes()
+        try:
+            if platform.system() == 'Darwin':
+                # Upstream forces a universal target, but Homebrew supplies
+                # architecture-specific libsndfile. Build each release natively.
+                old = b'set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64")'
+                if original_cmake.count(old) != 1:
+                    raise ValueError('Unexpected upstream Mac build configuration')
+                cmake_source.write_bytes(original_cmake.replace(old,
+                    b'set(CMAKE_OSX_ARCHITECTURES "'+platform.machine().encode('ascii')+b'")'))
+            run(command)
+            run(['cmake', '--build', build, '--config', 'Release', '--parallel', '4'])
+        finally:
+            cmake_source.write_bytes(original_cmake)
         env = os.environ.copy()
         if os.name == 'nt':
             env['PATH'] = args.mingw+os.pathsep+env['PATH']
         subprocess.run([args.bash, '-c', './configure '+shlex.join(config)], cwd=ffmpeg, env=env, check=True)
-        run([str(Path(args.mingw)/'mingw32-make.exe') if os.name == 'nt' else 'make', '-j4',
-             'ffmpeg.exe' if os.name == 'nt' else 'ffmpeg'], ffmpeg)
+        subprocess.run([str(Path(args.mingw)/'mingw32-make.exe') if os.name == 'nt' else 'make', '-j4',
+             'ffmpeg.exe' if os.name == 'nt' else 'ffmpeg'], cwd=ffmpeg, env=env, check=True)
     machine = {'amd64': 'x86_64', 'aarch64': 'arm64'}.get(platform.machine().lower(), platform.machine().lower())
     target = ROOT/'retro_trans/resources/native/audio'/f'{platform.system().lower()}-{machine}'
     target.mkdir(parents=True, exist_ok=True)

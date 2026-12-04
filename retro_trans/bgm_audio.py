@@ -15,6 +15,17 @@ FORMATS = '*.at3 *.wav *.mp3 *.flac *.m4a *.aac *.ogg *.opus *.aif *.aiff *.wma 
 BITRATES = {192: 64, 304: 102, 384: 128}
 
 
+def refresh_packaged_manifest(root):
+    """Build-time only: record executable bytes after dependency rewriting/signing."""
+    path = Path(root)/'manifest.json'
+    manifest = json.loads(path.read_text(encoding='utf-8'))
+    for name in manifest['sha256']:
+        if Path(name).name != name or name in ('.', '..'):
+            raise ValueError('Invalid audio engine name')
+        manifest['sha256'][name] = sha256_file(Path(root)/name)
+    path.write_text(json.dumps(manifest, indent=2)+'\n', encoding='utf-8')
+
+
 def native_root():
     machine = platform.machine().lower()
     machine = {'amd64': 'x86_64', 'aarch64': 'arm64'}.get(machine, machine)

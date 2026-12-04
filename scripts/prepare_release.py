@@ -47,6 +47,11 @@ def prepare(source, output):
         if record['version'] != __version__:
             raise ValueError('A platform build is stale.')
 
+    def music(record):
+        if not all(record.get('music', {}).get(key) is True for key in
+                   ('offline_conversion', 'atrac3', 'ps2_adpcm', 'srw_z_adapter')):
+            raise ValueError('Packaged desktop music checks are missing or failed.')
+
     win = read('UPDATE.json'); version(win)
     if win['platform'] != 'windows-x86_64' or win['asset'] != 'Retro-Trans.exe':
         raise ValueError('Wrong Windows update target.')
@@ -61,6 +66,7 @@ def prepare(source, output):
     take('UPDATE.json')
     for name in ('packaged-health.json', 'packaged-network.json'):
         report = read(name); version(report)
+        if name == 'packaged-health.json': music(report)
         if not report['ok'] or report['tls']['provider'] != 'windows-native':
             raise ValueError('Windows packaged checks failed.')
         proofs[name] = report
@@ -74,6 +80,7 @@ def prepare(source, output):
         identity(take('Retro-Trans-macos-'+arch+'.zip'), meta)
         for name in ('APP-HEALTH.json', 'NETWORK-HEALTH.json', 'MAC-VALIDATION.json'):
             report = read(name, meta_path.parent); version(report)
+            if name == 'APP-HEALTH.json': music(report)
             if name == 'MAC-VALIDATION.json':
                 if not report.get('packaged_next_launch_update'):
                     raise ValueError('Mac update checks failed.')
@@ -87,11 +94,13 @@ def prepare(source, output):
     if not linux['tests_passed'] or not linux['health']['ok']:
         raise ValueError('Linux package checks failed.')
     proofs['linux'] = linux
+    music(linux['health'])
     # This is the independent clean-container check without installed engines.
     clean = read('CLEAN-LINUX-HEALTH.json')
     if not clean['ok'] or clean['version'] != __version__:
         raise ValueError('Linux clean-container check failed.')
     proofs['linux-clean'] = clean
+    music(clean)
     android_name = 'ANDROID-'+__version__+'-VALIDATION.json'
     android = read(android_name); version(android)
     if (android['version_name'] != __version__+'-preview' or not android['preview'] or

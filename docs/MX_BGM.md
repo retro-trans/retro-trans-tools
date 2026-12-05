@@ -8,8 +8,36 @@ output filename. Click **Replace music**. The original ISO stays unchanged.
 warns before replacement. Keep a clean ISO, apply future translation updates to
 that clean copy, then reapply your music to a new output. This also applies to
 PS2 playback-code modifications; future game versions need compatible hooks.
-PS2 MX full-length playback support is still in development. SRW Z PS2 support
-is available separately; see [SRW Z music](SRW_Z_BGM.md).
+PS2 MX is supported starting with v0.5.26; v0.5.25 only supports MX Portable.
+SRW Z PS2 support is described in [SRW Z music](SRW_Z_BGM.md).
+
+## MX for PS2
+
+Select a clean Japanese or compatible English **SLPS-25345** ISO in Music.
+The app verifies the full hashes of the sound driver and its dependencies,
+then lists 77 individual music banks. Multi-cue banks and movie/streamed music
+are excluded. Unknown or previously customized sound drivers are rejected
+before any output is written.
+
+Full-length songs convert offline to **44,100 Hz mono**, up to 30 minutes.
+The adapter streams from appended disc data, so the song does not have to fit
+the original instrument bank. Whole track, No loop and Custom seconds work;
+Keep file loop means no loop on PS2. Loop boundaries align to 28-sample ADPCM
+blocks. Extract writes a ZIP of the original sequence, instrument and sample
+bank; it does not render the original song to WAV.
+
+This implementation accepts **one replacement per clean ISO**. The original
+ISO is never modified. The complete resulting ISO is compared with the source,
+allowing only the selected bank metadata, its table row, the sound-module
+directory entry, the volume size and appended audio/adapter data to change.
+Other music, voices, text, artwork, version footer and saves are preserved.
+
+The PS2 playback adapter remains experimental. Physical hardware testing is
+pending. Apply future translation updates to the clean ISO, then reapply music.
+Japanese and English emulator playback, whole-file verification and loop
+measurements are recorded in [0.5.26 validation](releases/v0.5.26-mx-validation.json).
+
+## MX Portable audio formats
 
 Desktop builds accept WAV, MP3, FLAC, M4A/AAC, OGG/Opus, AIFF, WMA,
 MP4, MKV, WebM and AVI. Video inputs use their first audio stream. Common

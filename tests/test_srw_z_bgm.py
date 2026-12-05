@@ -95,6 +95,24 @@ class ZTests(unittest.TestCase):
         self.edit(self.records['/TRANSLATED.BIN']+10, both(5*2048))
         with self.assertRaises(PatchError): bgm.inspect(self.source)
 
+    def test_other_games_never_enter_z_backend(self):
+        for game_id, message in (('SLPS_999.99', 'not supported for this PS2 game'),):
+            fixture(self.source, game_id)
+            before = self.source.stat()
+            with patch.object(bgm, 'inspect') as loader:
+                with self.assertRaisesRegex(PatchError, message):
+                    game_bgm.inspect(self.source)
+                loader.assert_not_called()
+            self.assertEqual(self.source.stat(), before)
+
+    def test_dispatch_rejects_out_of_bounds_boot_and_honors_cancellation(self):
+        self.edit(self.records['/SYSTEM.CNF']+10, both(4097))
+        with self.assertRaisesRegex(PatchError, 'identification extent'):
+            game_bgm.inspect(self.source)
+        cancel = threading.Event(); cancel.set()
+        with self.assertRaises(Cancelled):
+            game_bgm.inspect(self.source, cancel)
+
     def test_overlapping_children_rejected(self):
         self.edit(self.records['/TRANSLATED.BIN']+2, both(32))
         with self.assertRaisesRegex(PatchError, 'allocation'): bgm.inspect(self.source)

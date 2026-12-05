@@ -49,7 +49,7 @@ def prepare(source, output):
 
     def music(record):
         if not all(record.get('music', {}).get(key) is True for key in
-                   ('offline_conversion', 'atrac3', 'ps2_adpcm', 'srw_z_adapter')):
+                   ('offline_conversion', 'atrac3', 'ps2_adpcm', 'srw_z_adapter', 'mx_ps2_adapter')):
             raise ValueError('Packaged desktop music checks are missing or failed.')
 
     win = read('UPDATE.json'); version(win)

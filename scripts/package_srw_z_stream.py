@@ -10,7 +10,9 @@ from pathlib import Path
 import struct
 
 
-def package(source, destination):
+def package(source, destination, profile='srw_z'):
+    assert profile in ('srw_z', 'mx_ps2')
+    base = 0x3000 if profile == 'srw_z' else 0x84000
     data = Path(source).read_bytes()
     assert data[:7] == b'\x7fELF\x01\x01\x01'
     offset = struct.unpack_from('<I', data, 32)[0]
@@ -19,7 +21,7 @@ def package(source, destination):
     symbols, relocations, segments = {}, [], []
     for row in rows:
         if row[2] & 2:
-            assert row[3] >= 0x3000
+            assert row[3] >= base
             if row[1] != 8:
                 raw = data[row[4]:row[4]+row[5]]
                 segments.append([row[3], base64.b64encode(raw).decode()])
@@ -36,15 +38,16 @@ def package(source, destination):
                 name = data[start:data.index(0, start)].decode()
                 if name in ('bg_transfer', 'bg_memory', 'original_transfer', 'original_memory', 'config', 'state'):
                     symbols[name] = address
-    result = dict(schema_version=1, base=0x3000,
+    result = dict(schema_version=1, base=base,
         memory=max(row[3]+row[5] for row in rows if row[2] & 2),
         symbols=symbols, segments=segments, relocations=relocations,
-        source_sha256=hashlib.sha256(Path('native/srw_z_bgm/stream.c').read_bytes().replace(b'\r\n', b'\n')).hexdigest())
+        source_sha256=hashlib.sha256(Path('native/'+profile+'_bgm/stream.c').read_bytes().replace(b'\r\n', b'\n')).hexdigest())
     Path(destination).write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('elf'); parser.add_argument('output')
+    parser.add_argument('--profile', choices=('srw_z', 'mx_ps2'), default='srw_z')
     args = parser.parse_args()
-    package(args.elf, args.output)
+    package(args.elf, args.output, args.profile)

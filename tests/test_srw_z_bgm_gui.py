@@ -30,6 +30,17 @@ class ZGuiTests(unittest.TestCase):
         self.assertIn('experimental', self.warning.call_args.args[1])
         self.assertIn('One replacement', self.warning.call_args.args[1])
 
+    def test_invalid_mx_ps2_load_explains_missing_file_and_disables_replacement(self):
+        fixture(self.source, 'SLPS_253.45')
+        self.ui.source.set(str(self.source))
+        self.ui.load(); self.finish()
+        self.assertIsNone(self.ui.image)
+        self.assertIn('Overlapping ISO', self.app.status.get())
+        self.assertIn('Overlapping ISO', self.app.detail.get())
+        self.assertFalse(self.ui.tracks['values'])
+        self.assertEqual(str(self.app.apply_button['state']), 'disabled')
+        self.assertEqual(str(self.ui.extract_button['state']), 'disabled')
+
     def test_custom_seconds_and_extract_are_dispatched_to_ps2(self):
         self.load()
         self.ui.audio.set(str(self.replacement)); self.ui.output.set(str(self.root/'out.iso'))

@@ -1230,6 +1230,8 @@ class Application(tk.Tk):
                     self.set_busy(False)
                     if kind == "error":
                         self.status.set("Cancelled." if isinstance(value, Cancelled) else "Could not complete this step.")
+                        if self.job_kind == 'bgm_scan' and isinstance(value, PatchError) and not isinstance(value, Cancelled):
+                            self.status.set(str(value))
                         self.status_label.configure(foreground=MUTED if isinstance(value, Cancelled) else ERROR)
                         self.detail.set(str(value))
                         if self.job_kind in ('scan', 'identify'):

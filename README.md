@@ -22,7 +22,7 @@ PS3 DLC, CHD, DCP and save tools. All releases wait for every platform build to 
 
 ## Use
 
-The local development build also includes **Music** for MX Portable PSP ISOs.
+The desktop app includes **Music** for MX Portable PSP ISOs.
 Load a Japanese or English ISO, select a track (81 is the title screen), and
 extract its ATRAC3 audio or choose WAV, MP3, FLAC, M4A/AAC, OGG/Opus, AIFF,
 WMA, or audio from MP4/MKV/WebM/AVI. Desktop builds convert offline to
@@ -40,7 +40,13 @@ Developer build and validation instructions: [docs/MX_BGM.md](docs/MX_BGM.md).
 PlayStation 2 Best. Songs convert offline to 44,100 Hz mono and stream from the
 disc, with one replacement per clean ISO in this first implementation. Keep a
 clean ISO for translation updates. See [SRW Z music](docs/SRW_Z_BGM.md) for limits
-and validation status. This does not add PS2 MX music insertion yet.
+and validation status.
+
+**MX (PS2)** music replacement supports Japanese and compatible English
+SLPS-25345 ISOs with verified sound drivers. It lists 77 individual music banks
+and streams replacement songs up to 30 minutes in mono.
+One replacement per clean ISO; preserve the clean copy for translation updates.
+Physical PS2 testing is pending. See [MX music](docs/MX_BGM.md).
 
 Run **Retro-Trans.exe** on 64-bit Windows 10/11. The title bar shows the app version.
 The app scans files directly

@@ -18,7 +18,7 @@ class ReleaseGateTests(unittest.TestCase):
         self.output = self.root/'release'
         self.artifacts.mkdir()
         self.health = dict(version=__version__, ok=True, tls=dict(provider='windows-native'),
-                           music=dict(offline_conversion=True, atrac3=True, ps2_adpcm=True, srw_z_adapter=True))
+                           music=dict(offline_conversion=True, atrac3=True, ps2_adpcm=True, srw_z_adapter=True, mx_ps2_adapter=True))
         win = self.asset('Retro-Trans.exe')
         self.json('UPDATE.json', dict(version=__version__, platform='windows-x86_64', asset='Retro-Trans.exe', **win))
         with zipfile.ZipFile(self.artifacts/'Retro-Trans-Windows.zip', 'w') as z:

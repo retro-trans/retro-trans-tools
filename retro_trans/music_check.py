@@ -6,7 +6,7 @@ import tempfile
 from types import SimpleNamespace
 import wave
 
-from . import bgm_audio, mx_bgm, ps2_bgm_audio, ps2_stream, sony_ps2_bgm
+from . import bgm_audio, mx_bgm, mx_ps2_stream, ps2_bgm_audio, ps2_stream, sony_ps2_bgm
 
 
 def check():
@@ -27,7 +27,9 @@ def check():
         ps2 = root/'ps2'; ps2.mkdir()
         body, prefix, first, end, samples = ps2_bgm_audio.prepare(source, ps2)
         adapter = ps2_stream.adapter()
+        mx_adapter = mx_ps2_stream.adapter()
         sequence, header = sony_ps2_bgm.bank(ps2_stream.RING)
-        if samples != 4410 or not body or len(prefix) != ps2_stream.RING or not sequence or not header or not adapter:
+        mx_sequence, mx_header = sony_ps2_bgm.bank(ps2_stream.RING, loop_channel=0)
+        if samples != 4410 or not body or len(prefix) != ps2_stream.RING or not sequence or not header or not adapter or not mx_adapter or not mx_sequence or not mx_header:
             raise RuntimeError('Packaged PS2 conversion failed')
-    return {'offline_conversion': True, 'atrac3': True, 'ps2_adpcm': True, 'srw_z_adapter': True}
+    return {'offline_conversion': True, 'atrac3': True, 'ps2_adpcm': True, 'srw_z_adapter': True, 'mx_ps2_adapter': True}

@@ -4,7 +4,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
-from . import mx_bgm, srw_z_bgm, game_bgm
+from . import mx_bgm, mx_ps2_bgm, srw_z_bgm, game_bgm
 from .bgm_audio import FORMATS
 from .core import PatchError
 
@@ -13,7 +13,7 @@ class BgmTab:
     def __init__(self, app, page):
         self.app, self.image = app, None
         self.source, self.audio, self.output, self.choice = (tk.StringVar(app) for _ in range(4))
-        self.summary = tk.StringVar(app, value='MX Portable (PSP) or SRW Z (PS2) • Japanese or English ISO')
+        self.summary = tk.StringVar(app, value='MX Portable (PSP), MX or SRW Z (PS2) • Japanese or English ISO')
         self.loop = tk.StringVar(app, value='Whole track')
         self.start = tk.StringVar(app, value='0')
         self.end = tk.StringVar(app)
@@ -93,12 +93,18 @@ class BgmTab:
 
     def track_changed(self, *args):
         track = self.track()
-        if track and isinstance(self.image, srw_z_bgm.Image):
-            self.summary.set('SRW Z • {} • Experimental PS2 playback\n44,100 Hz mono • Streamed songs up to 30 minutes'.format(self.image.edition))
+        if track and self.is_ps2():
+            self.summary.set('{} • {} • Experimental PS2 playback\n44,100 Hz mono • Streamed songs up to 30 minutes'.format(self.game_name(), self.image.edition))
         elif track:
             self.summary.set('{:.1f} seconds • 44,100 Hz stereo • {}-byte blocks\nMaximum replacement: {:,} bytes'.format(
                 track.audio.samples/track.audio.rate, track.audio.alignment, track.slot_bytes))
         self.app.update_action()
+
+    def is_ps2(self):
+        return isinstance(self.image, (srw_z_bgm.Image, mx_ps2_bgm.Image))
+
+    def game_name(self):
+        return 'SRW MX' if isinstance(self.image, mx_ps2_bgm.Image) else 'SRW Z'
 
     def update(self):
         available = not self.app.busy and self.track() is not None
@@ -120,13 +126,14 @@ class BgmTab:
             return
         self.image = image
         self.tracks.configure(values=[t.label for t in image.tracks])
-        ps2 = isinstance(image, srw_z_bgm.Image)
-        self.choice.set((image.track(0 if ps2 else 81) or image.tracks[0]).label)
+        ps2 = self.is_ps2()
+        default = 50 if isinstance(image, mx_ps2_bgm.Image) else (0 if ps2 else 81)
+        self.choice.set((image.track(default) or image.tracks[0]).label)
         self.app.status.set('{} music tracks found. Choose a track to extract or replace.'.format(len(image.tracks)))
         self.app.detail.set('WAV, MP3, FLAC, M4A and other audio convert automatically. '
                             'The encoded music must fit the track. Your source ISO stays unchanged.')
         if ps2:
-            self.app.detail.set('One replacement per clean ISO. Track 100 is a short cue. '
+            self.app.detail.set('One replacement per clean ISO. '
                                 'Music converts to mono; keep your clean ISO for updates. Physical PS2 testing is pending.')
         self.app.progress.configure(value=100)
         self.app.update_action()
@@ -135,10 +142,10 @@ class BgmTab:
         track = self.track()
         if self.app.busy or track is None:
             return
-        ps2 = isinstance(self.image, srw_z_bgm.Image)
+        ps2 = self.is_ps2()
         path = filedialog.asksaveasfilename(parent=self.app, title='Extract original music bank' if ps2 else 'Extract ATRAC3 music', confirmoverwrite=False,
             defaultextension='.zip' if ps2 else '.at3',
-            initialfile=('SRW-Z-Track-{}.zip' if ps2 else 'MX-Track-{}.at3').format(track.id),
+            initialfile=((self.game_name().replace(' ', '-')+'-Track-{}.zip') if ps2 else 'MX-Track-{}.at3').format(track.id),
             filetypes=[('Sequence and instrument bank', '*.zip')] if ps2 else [('ATRAC3 RIFF', '*.at3')])
         if path:
             image = self.image
@@ -150,8 +157,8 @@ class BgmTab:
     def apply(self):
         if not self.update():
             return
-        ps2 = isinstance(self.image, srw_z_bgm.Image)
-        extra = ('\n\nSRW Z uses an experimental playback adapter and 44,100 Hz mono audio. '
+        ps2 = self.is_ps2()
+        extra = ('\n\n'+self.game_name()+' uses an experimental playback adapter and 44,100 Hz mono audio. '
                  'One replacement per clean ISO. Physical PS2 testing is pending.') if ps2 else ''
         if not messagebox.askokcancel('Keep a clean ISO for updates',
                 mx_bgm.UPDATE_WARNING+extra+'\n\nCreate the custom-music copy?',
@@ -179,5 +186,5 @@ class BgmTab:
         self.app.start(work, 'bgm_replace')
 
     def instructions(self):
-        guide = game_bgm.backend(self.image).GUIDE if self.image else mx_bgm.GUIDE+'\n\n'+srw_z_bgm.GUIDE
+        guide = game_bgm.backend(self.image).GUIDE if self.image else mx_bgm.GUIDE+'\n\n'+mx_ps2_bgm.GUIDE+'\n\n'+srw_z_bgm.GUIDE
         messagebox.showinfo('Custom game music', guide, parent=self.app)

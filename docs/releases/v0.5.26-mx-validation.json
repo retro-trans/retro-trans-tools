@@ -1,0 +1,513 @@
+{
+  "version": "0.5.26",
+  "date": "2026-12-05",
+  "emulator": "PCSX2 2.8.2, isolated portable profile, memory cards disabled",
+  "unit_tests": {
+    "run": 447,
+    "skipped": 5,
+    "passed": true
+  },
+  "cases": [
+    {
+      "source_sha256": "5350c5616060c4ab702a47776b50726311a8421d43e1d44707036f6c7f87e0d8",
+      "output_sha256": "f6563893a4597fa845ce33d8ae6e7e68678598b813027fe67db40e06d2d0bce2",
+      "track_id": 50,
+      "audio_bytes": 1612800,
+      "audio_sha256": "b748f416e7fda721cff85a6467018aa2e86284b0e3e4ff81c945b97f42cc5652",
+      "audio_samples": 2822400,
+      "rate": 44100,
+      "channels": 1,
+      "loop": "whole",
+      "complete_output_verified": true,
+      "original_preserved": true,
+      "method": "Natural Options-screen music; transition back to original track tested through the native EE request queue.",
+      "stream_state": {
+        "magic": 1381253703,
+        "active": 0,
+        "busy": 0,
+        "tid": 54277219,
+        "spu": 20480,
+        "lba": 2285000,
+        "bytes": 1612800,
+        "position": 430080,
+        "last_half": 1,
+        "write_half": 0,
+        "written": 458752,
+        "refills": 13,
+        "underruns": 0,
+        "voice": 1,
+        "polls": 48604,
+        "error": 0,
+        "iop_state_address": "0x133df0"
+      },
+      "spectrum_samples": [
+        {
+          "second": 0,
+          "rms": 1660,
+          "peak_hz": 1237
+        },
+        {
+          "second": 2,
+          "rms": 1660,
+          "peak_hz": 1237
+        },
+        {
+          "second": 4,
+          "rms": 1660,
+          "peak_hz": 1237
+        },
+        {
+          "second": 6,
+          "rms": 1660,
+          "peak_hz": 1237
+        },
+        {
+          "second": 8,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 10,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 12,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 14,
+          "rms": 1663,
+          "peak_hz": 997
+        },
+        {
+          "second": 16,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 18,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 20,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 22,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 24,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 26,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 28,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 30,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 32,
+          "rms": 1659,
+          "peak_hz": 1301
+        },
+        {
+          "second": 34,
+          "rms": 1659,
+          "peak_hz": 1301
+        },
+        {
+          "second": 36,
+          "rms": 1660,
+          "peak_hz": 1301
+        },
+        {
+          "second": 38,
+          "rms": 1659,
+          "peak_hz": 1301
+        },
+        {
+          "second": 40,
+          "rms": 1662,
+          "peak_hz": 1091
+        },
+        {
+          "second": 42,
+          "rms": 1662,
+          "peak_hz": 1091
+        },
+        {
+          "second": 44,
+          "rms": 1662,
+          "peak_hz": 1091
+        },
+        {
+          "second": 46,
+          "rms": 1662,
+          "peak_hz": 1091
+        },
+        {
+          "second": 48,
+          "rms": 1655,
+          "peak_hz": 1601
+        },
+        {
+          "second": 50,
+          "rms": 1655,
+          "peak_hz": 1601
+        },
+        {
+          "second": 52,
+          "rms": 1655,
+          "peak_hz": 1601
+        },
+        {
+          "second": 54,
+          "rms": 1655,
+          "peak_hz": 1601
+        },
+        {
+          "second": 56,
+          "rms": 1664,
+          "peak_hz": 733
+        },
+        {
+          "second": 58,
+          "rms": 1664,
+          "peak_hz": 733
+        },
+        {
+          "second": 60,
+          "rms": 1664,
+          "peak_hz": 733
+        },
+        {
+          "second": 62,
+          "rms": 1664,
+          "peak_hz": 733
+        },
+        {
+          "second": 64,
+          "rms": 1660,
+          "peak_hz": 1237
+        },
+        {
+          "second": 66,
+          "rms": 1660,
+          "peak_hz": 1237
+        },
+        {
+          "second": 68,
+          "rms": 1660,
+          "peak_hz": 1237
+        },
+        {
+          "second": 70,
+          "rms": 1660,
+          "peak_hz": 1237
+        },
+        {
+          "second": 72,
+          "rms": 1663,
+          "peak_hz": 997
+        },
+        {
+          "second": 74,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 76,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 78,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 80,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 82,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 84,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 86,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 88,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 90,
+          "rms": 1664,
+          "peak_hz": 811
+        }
+      ]
+    },
+    {
+      "source_sha256": "bcc9a6c5e20ffe4afc02aae482819de7b18c8bb1437a6d7a0feff096801934ce",
+      "output_sha256": "eb86d8be5a0a3abf4c918e7f9c743d6cedca26572a165a273a6d2572c8485c03",
+      "track_id": 50,
+      "audio_bytes": 1612800,
+      "audio_sha256": "c42c1a581af250b5d78b452c9be05a4a21874dbe0839cc2bae686c2d4f86e4ef",
+      "audio_samples": 2822400,
+      "rate": 44100,
+      "channels": 1,
+      "loop": "custom 16–40 seconds",
+      "complete_output_verified": true,
+      "original_preserved": true,
+      "method": "Cold boot of production Japanese ISO; song selected through the native EE music request queue in the Load menu.",
+      "stream_state": {
+        "magic": 1381253703,
+        "active": 1,
+        "busy": 0,
+        "tid": 54295133,
+        "spu": 20480,
+        "lba": 1844768,
+        "bytes": 1612800,
+        "position": 646016,
+        "last_half": 0,
+        "write_half": 1,
+        "written": 458752,
+        "refills": 6,
+        "underruns": 0,
+        "voice": 1,
+        "polls": 24231,
+        "error": 0,
+        "iop_state_address": "0x133df0"
+      },
+      "spectrum_samples": [
+        {
+          "second": 0,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 2,
+          "rms": 1663,
+          "peak_hz": 997
+        },
+        {
+          "second": 4,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 6,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 8,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 10,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 12,
+          "rms": 1663,
+          "peak_hz": 811
+        },
+        {
+          "second": 14,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 16,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 18,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 20,
+          "rms": 1663,
+          "peak_hz": 997
+        },
+        {
+          "second": 22,
+          "rms": 1663,
+          "peak_hz": 997
+        },
+        {
+          "second": 24,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 26,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 28,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 30,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 32,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 34,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 36,
+          "rms": 1663,
+          "peak_hz": 811
+        },
+        {
+          "second": 38,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 40,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 42,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 44,
+          "rms": 1663,
+          "peak_hz": 997
+        },
+        {
+          "second": 46,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 48,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 50,
+          "rms": 1663,
+          "peak_hz": 997
+        },
+        {
+          "second": 52,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 54,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 56,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 58,
+          "rms": 1657,
+          "peak_hz": 1511
+        },
+        {
+          "second": 60,
+          "rms": 1663,
+          "peak_hz": 811
+        },
+        {
+          "second": 62,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 64,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 66,
+          "rms": 1664,
+          "peak_hz": 811
+        },
+        {
+          "second": 68,
+          "rms": 1663,
+          "peak_hz": 997
+        },
+        {
+          "second": 70,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 72,
+          "rms": 1662,
+          "peak_hz": 997
+        },
+        {
+          "second": 74,
+          "rms": 1662,
+          "peak_hz": 997
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Physical PS2 latency and hardware playback remain untested.",
+    "One replacement per clean ISO; 77 individual banks. Shared multi-cue banks and movie/streamed tracks are excluded.",
+    "No-loop zero-fill is covered by generated-audio tests; native capture covers whole and custom loops."
+  ],
+  "native_test_matches_fresh_production": {
+    "sha256": "f6563893a4597fa845ce33d8ae6e7e68678598b813027fe67db40e06d2d0bce2",
+    "production_sha256": "f6563893a4597fa845ce33d8ae6e7e68678598b813027fe67db40e06d2d0bce2",
+    "equal": true
+  },
+  "adapter_source_sha256": "919d67c971d1a58fc00d3239628fc64cbd06909fe25f84ea1d7adf8d348cba9d"
+}

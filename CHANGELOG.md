@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.26 — MX PS2 music
+
+- Add experimental full-length MX PS2 music replacement for Japanese and
+  compatible English SLPS-25345 ISOs, with 77 individual music banks, offline audio conversion,
+  mono streaming, loop controls and original-bank extraction.
+- Verify the sound-driver versions before installing playback hooks. Preserve
+  the source and verify the complete output; one replacement per clean ISO.
+- Identify PS2 games by their boot ID instead of sending every PS2 ISO to the
+  SRW Z loader. Show music-loading errors directly in the status area.
+- Rebuild Windows, both macOS architectures, Linux and the Android preview.
+  Music tools remain desktop-only. Physical PS2 testing is pending.
+
 ## 0.5.25 — Custom music
 
 - Extend the compact Music tab to SRW Z PS2 Original and PlayStation 2 Best.
@@ -19,8 +31,7 @@
   with bundled FFmpeg/atracdenc, matched to each track's encoding settings.
   Default to whole-track looping and reject oversized music before copying the ISO.
 - Archive expansion and physical PSP validation remain outside this version.
-  Keep a clean ISO for official translation updates. This is a local Windows test
-  build; no new release has been published.
+  Keep a clean ISO for official translation updates.
 
 ## 0.5.24 — 2026-11-26
 

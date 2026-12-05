@@ -20,15 +20,23 @@ def _indexed(tag, records):
                   + struct.pack('<'+'I'*len(offsets), *offsets) + b''.join(records))
 
 
-def bank(body_size, rate=44100):
+def bank(body_size, rate=44100, *, loop_channel=15):
     """One held note and a looping mono sample; driver supplies the ring data."""
     version = _chunk(b'sreV', struct.pack('<I', 0x20000))
     # Keep one note held with a native endless controller loop, avoiding
     # reliance on a very large tick counter. The game can still stop/fade it.
     # EZMIDI uses channel 15 NRPN selection followed by Data Entry to
     # commit loop markers. Merely writing controller 99 does not loop.
-    events = bytes.fromhex('00ff510307a12000c00000903c7f00bf6300000600')
-    events += bytes.fromhex('cb00630100060000260000ff2f00')
+    if loop_channel not in (0, 15):
+        raise ValueError('Unsupported native MIDI loop channel')
+    events = bytes.fromhex('00ff510307a12000c000')
+    if loop_channel == 0:
+        events += bytes.fromhex('01b0077f010a40010b7f')
+    events += bytes.fromhex('00903c7f00')
+    events += bytes((0xb0 | loop_channel, 99, 0, 5 if loop_channel == 0 else 0, 6, 0))
+    # MX's MODMIDI uses channel 0 and separate controller ticks; Z's EZMIDI
+    # uses channel 15. Both keep the held note outside the repeated region.
+    events += bytes.fromhex('cb00630105060005260000ff2f00') if loop_channel == 0 else bytes.fromhex('cb00630100060000260000ff2f00')
     midi = _indexed(b'idiM', [struct.pack('<IH', 6, 480)+events])
     song = _indexed(b'gnoS', [struct.pack('<8B', 160, 0, 0, 160, 127, 127, 0, 0)])
     seq = version + _chunk(b'uqeS', struct.pack('<5I', 48+len(midi)+len(song),

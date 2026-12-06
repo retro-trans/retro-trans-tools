@@ -6965,6 +6965,140 @@
       }
     },
     {
+      "repo": "retro-trans/SRW-Z",
+      "tag": "v0.9.93",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "srw-z",
+        "game_name": "Super Robot Wars Z",
+        "platform": "PS2",
+        "version": "0.9.93",
+        "source_commit": "c57869ae05068546844c1f367331c551885223f1",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-z"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "SRWZ-English-v0.9.93.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "ddbedefc0061213c50928fb213a7fb277c0345f01dab7386adc0383638a78cd2",
+            "source_sha1": "e8dbe37e88afe8f82d48889b0775274ccde3cf99",
+            "source_bytes": 3758358528,
+            "target_sha256": "d2c14f86f8f61935779261bba1da9c21593c91a89f4a5056e0484c9e66b1c94c",
+            "target_sha1": "7c1574ef325ad5644e75fd8e6e00c6d1f2d0b52f",
+            "target_bytes": 3763404800,
+            "patch_sha256": "43f056b5d79e602194c2d4eb596fe60a0bdc0b8f557691b486c9af471484f16d",
+            "patch_bytes": 171196693
+          },
+          {
+            "patch": "SRWZ-English-v0.9.92-to-v0.9.93.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.9.92",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "9d9a66e4354557daf16d46505b400427e1c7d03477ba54e142445e9e2ad49852",
+            "source_sha1": "62af7c8c933555a51e513fd020fdb2c669234951",
+            "source_bytes": 3763404800,
+            "target_sha256": "d2c14f86f8f61935779261bba1da9c21593c91a89f4a5056e0484c9e66b1c94c",
+            "target_sha1": "7c1574ef325ad5644e75fd8e6e00c6d1f2d0b52f",
+            "target_bytes": 3763404800,
+            "patch_sha256": "ee938a70e72154f0c1a1db420c10492791753595423d69f71af87a9b74b30167",
+            "patch_bytes": 151013436
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.93.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "950e2759d0d7482387d97d6df31325d9e352097a23e0bb4724073d1538d8cf77",
+            "source_sha1": "2ebadb5c8fa764135206eaec2044ea5482dd4d6b",
+            "source_bytes": 3755081728,
+            "target_sha256": "02160fbf14b788ff5b726b26f4ef16cd82f693b9612974ebca0e146ac0789110",
+            "target_sha1": "53467a623a9c8f7700a1bf1623ea16e80bd7330e",
+            "target_bytes": 3760525312,
+            "patch_sha256": "1962c575c259a3ac52be5d2d6093f412a4296dc6108e2684c3f18e780849113e",
+            "patch_bytes": 170181951
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.92-to-v0.9.93.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "0.9.92",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "f9e01be3f50906f02e6e66dc1557d6cfc3cea17d5226a3a707ab79bf4757f7b6",
+            "source_sha1": "2e16f97668ec46cd0e5934c5311990ba21486f5d",
+            "source_bytes": 3760525312,
+            "target_sha256": "02160fbf14b788ff5b726b26f4ef16cd82f693b9612974ebca0e146ac0789110",
+            "target_sha1": "53467a623a9c8f7700a1bf1623ea16e80bd7330e",
+            "target_bytes": 3760525312,
+            "patch_sha256": "a88854abdb9963839d32819c1406bb23bd357e61b69446a7b3f40feedb499176",
+            "patch_bytes": 151013480
+          }
+        ],
+        "build_provenance": {
+          "repository_snapshot_note": "source_commit pins the upstream snapshot, not a complete recipe for cumulative local changes. Local inputs, validators and review evidence are fingerprinted below.",
+          "base_images": [
+            {
+              "edition": "original",
+              "output": "E:\\Projects\\SRW Z\\SRW Z English Original v0.9.92 - Roger choice 2026-12-06.iso",
+              "sha256": "6bec64cf3ea771be942af17b3d0d7d2c8ebe14e3e4a97b736b0e3facdbca678b"
+            },
+            {
+              "edition": "best",
+              "output": "E:\\Projects\\SRW Z\\SRW Z English Best v0.9.92 - Roger choice 2026-12-06.iso",
+              "sha256": "4ed1b73fe95cf707de875f681c27e90a07f71225da29f389eef3c0df236c91ce"
+            }
+          ],
+          "previous_release_manifest_sha256": "223f42122e08ca6f76160216575d694d0befa4bea52cec185f027072072882be",
+          "official_naming": {
+            "source": "https://gundam-official.com/",
+            "precedence": "Dedicated English series profiles",
+            "retained_from": "0.9.92"
+          },
+          "catalog_registration": {
+            "registry_file_sha": "31d8195c1421ad70419ae9887c37362c5406bbd1",
+            "identifier_source": "retro_trans/resources/game-library.json"
+          },
+          "local_tool_sha256": {
+            "_work/release-v0.9.93/release_build.py": "11ac8326bbc82c344d4b0f77c30565fabd553ada5b992b1f5d42df05429052f3",
+            "_work/release-v0.9.93/validation_scope.py": "6cc89585d29ae6ef8bd79cf9641ba0d8b36b51a709f7330f167d4bf7f65313c9",
+            "_work/release-v0.9.93/package.py": "36e6b8eb62f9fcf59b48b54d8c7ee5426dd217db1df42844ffc5d9802daa28ee",
+            "_work/roger-choice-2026-12-06/build.py": "73b1bc81f8d2760827b5cda464fbbcf712280543b4d3e37dc3bd22da19120721",
+            "_work/roger-choice-2026-12-06/prepare.py": "1b873a873c2884c2448dd4fa7f5cc1edb90cf23ab459ff8ea6a70578cfd1f5c8",
+            "_work/auto-circuit-2026-12-02/build.py": "48001c54702ab4c475d7aae4fc96346dd3c3d6fe75446c14c568ba9ee24f9498",
+            "_work/six-reports-2026-12-02/prepare_art.py": "2241ea934f1d2cd4546fae884923e0c0287043e536a4b2d99cb57976a9fd0f63",
+            "best_adapter/stage.py": "9be109c4831d7cfad95ee1fe89b6d61aa5339ea05a073acdd52c28a5ad3c3bb3"
+          },
+          "review_evidence_sha256": {
+            "_work/mode-credits-2026-12-01/REPORT.md": "0c63694f4d038a1c4c9c8f751753f72cfbf376802859f1742745353110f8f594",
+            "_work/mesa-names-2026-12-02/REPORT.md": "19464bb9623d938f61bd1bd90ae4d9da7e68c01752fa3569cfc5f45c8f2963a7",
+            "_work/six-reports-2026-12-02/REPORT.md": "fb247d48f9e95444d9e810d21409e7c8afd87ba02433a76749a5bb8ccb1316a2",
+            "_work/auto-circuit-2026-12-02/REPORT.md": "cfeb1eb5c633962753daeb4dcd69b585503f35b06a12f709790e3182a97ca5f1",
+            "_work/roger-choice-2026-12-06/REPORT.md": "22496bb9fd5407ab106e3f190ed2989ab4f5b20b2ad8db9e3d8453bf5cf7e69b"
+          },
+          "pending": "Fresh in-game UI/scene audio confirmation and a full playthrough remain pending. Best remains experimental."
+        }
+      },
+      "assets": {
+        "SRWZ-English-v0.9.93.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.93/SRWZ-English-v0.9.93.xdelta",
+        "SRWZ-English-v0.9.92-to-v0.9.93.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.93/SRWZ-English-v0.9.92-to-v0.9.93.xdelta",
+        "SRWZ-English-Best-v0.9.93.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.93/SRWZ-English-Best-v0.9.93.xdelta",
+        "SRWZ-English-Best-v0.9.92-to-v0.9.93.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.93/SRWZ-English-Best-v0.9.92-to-v0.9.93.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-Z-Special-Disc",
       "tag": "v0.3.0",
       "manifest": {

@@ -11,7 +11,7 @@ import unittest
 from unittest.mock import patch
 import wave
 
-from retro_trans import bgm_audio, mx_bgm
+from retro_trans import bgm_audio, mx_bgm, z2_bgm
 from retro_trans.core import Cancelled, PatchError
 from test_mx_bgm import audio, fixture
 
@@ -73,6 +73,25 @@ class NativeAudioTests(unittest.TestCase):
         self.root = Path(self.temporary.name)
         source = self.root/'source.iso'; fixture(source)
         self.track = mx_bgm.inspect(source).track(81)
+
+    def test_z2_conversion_uses_plus_and_preserves_duration_and_loop_samples(self):
+        for extension in ('wav', 'mp3', 'flac'):
+            with self.subTest(extension=extension):
+                folder = self.root/extension; folder.mkdir()
+                converted = bgm_audio.convert_plus(FIXTURES/('tone.'+extension), 1024*1024, folder)
+                raw = converted.read_bytes()
+                info = z2_bgm.riff(lambda p, n: raw[p:p+n], 0, len(raw))
+                self.assertEqual(info.format, (0xfffe, 2, 44100, 2048))
+                self.assertEqual(info.delay, 4280)
+                self.assertGreater(info.samples, 0)
+                track = z2_bgm.Track(1, 0, 1024*1024, info)
+                data = mx_bgm.prepare_audio(converted, track, 'whole', parse=z2_bgm.riff)
+                self.assertEqual(z2_bgm.riff(lambda p, n: data[p:p+n], 0, len(data)).loop, (0, info.samples))
+
+    def test_z2_refuses_song_that_cannot_fit_without_truncation(self):
+        with self.assertRaisesRegex(PatchError, 'too long'):
+            bgm_audio.convert_plus(FIXTURES/'tone.wav', 2048, self.root)
+        self.assertFalse((self.root/'encoded.at3').exists())
 
     def test_common_formats_and_video_audio_use_real_converters(self):
         files = sorted(p for p in FIXTURES.iterdir() if p.name.startswith('tone.'))

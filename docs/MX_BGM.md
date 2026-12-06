@@ -10,6 +10,7 @@ that clean copy, then reapply your music to a new output. This also applies to
 PS2 playback-code modifications; future game versions need compatible hooks.
 PS2 MX is supported starting with v0.5.26; v0.5.25 only supports MX Portable.
 SRW Z PS2 support is described in [SRW Z music](SRW_Z_BGM.md).
+The two PSP Z2 games are described in [Z2 music](Z2_BGM.md).
 
 ## MX for PS2
 

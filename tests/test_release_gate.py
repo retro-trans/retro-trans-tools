@@ -18,7 +18,8 @@ class ReleaseGateTests(unittest.TestCase):
         self.output = self.root/'release'
         self.artifacts.mkdir()
         self.health = dict(version=__version__, ok=True, tls=dict(provider='windows-native'),
-                           music=dict(offline_conversion=True, atrac3=True, ps2_adpcm=True, srw_z_adapter=True, mx_ps2_adapter=True))
+                           music=dict(offline_conversion=True, atrac3=True, atrac3plus=True, z2_adapter=True,
+                                      ps2_adpcm=True, srw_z_adapter=True, mx_ps2_adapter=True))
         win = self.asset('Retro-Trans.exe')
         self.json('UPDATE.json', dict(version=__version__, platform='windows-x86_64', asset='Retro-Trans.exe', **win))
         with zipfile.ZipFile(self.artifacts/'Retro-Trans-Windows.zip', 'w') as z:
@@ -81,6 +82,14 @@ class ReleaseGateTests(unittest.TestCase):
     def test_stale_build_prevents_staging(self):
         self.json('APP-HEALTH.json', dict(self.health, version='0.5.18'), self.artifacts/'arm64')
         with self.assertRaisesRegex(ValueError, 'stale'):
+            prepare(self.artifacts, self.output)
+        self.assertFalse(self.output.exists())
+
+    def test_missing_z2_conversion_check_prevents_staging(self):
+        health = dict(self.health, music=dict(self.health['music']))
+        health['music'].pop('atrac3plus')
+        self.json('APP-HEALTH.json', health, self.artifacts/'arm64')
+        with self.assertRaisesRegex(ValueError, 'music'):
             prepare(self.artifacts, self.output)
         self.assertFalse(self.output.exists())
 

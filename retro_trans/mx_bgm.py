@@ -184,7 +184,7 @@ class Wave:
         return (self.codec, self.channels, self.rate, self.alignment)
 
 
-def riff(read, offset, limit):
+def riff(read, offset, limit, *, allow_plus=False):
     """Read bounded metadata only; never load the audio payload while listing."""
     require(limit >= 12, 'Truncated RIFF audio.')
     header = read(offset, 12)
@@ -213,14 +213,21 @@ def riff(read, offset, limit):
         # The first mono ATRAC3plus record is the voice boundary, not editable BGM.
         require(codec == 0xfffe, 'Unrecognized MX voice boundary.')
         return Wave(size, codec, channels, rate, alignment, 0, 0, None, tuple(chunks))
-    require(codec == 0x270 and alignment in (192, 304, 384) and bits == 0 and n == 32
-            and struct.unpack_from('<H', fmt, 16)[0] == 14, 'Use compatible stereo ATRAC3 RIFF audio (.at3), not PCM WAV or MP3.')
+    plus = allow_plus and codec == 0xfffe
+    if plus:
+        require(n == 52 and bits == 0 and struct.unpack_from('<H', fmt, 16)[0] == 34
+                and fmt[24:40] == bytes.fromhex('bfaa23e958cb7144a119fffa01e4ce62')
+                and alignment in (280, 376, 560, 744, 2048), 'Unsupported stereo ATRAC3plus format.')
+    else:
+        require(codec == 0x270 and alignment in (192, 304, 384) and bits == 0 and n == 32
+                and struct.unpack_from('<H', fmt, 16)[0] == 14, 'Use compatible stereo ATRAC3 RIFF audio (.at3), not PCM WAV or MP3.')
     require(size <= 32*1024*1024, 'This music entry is larger than the supported MX BGM allocation.')
-    require(b'fact' in seen and seen[b'fact'][1] == 8, 'ATRAC3 sample count and encoder delay metadata are required.')
-    samples, delay = struct.unpack('<II', read(offset+seen[b'fact'][0], 8))
+    require(b'fact' in seen and seen[b'fact'][1] == (12 if plus else 8), 'ATRAC sample count and encoder delay metadata are required.')
+    facts = struct.unpack('<'+'I'*(seen[b'fact'][1]//4), read(offset+seen[b'fact'][0], seen[b'fact'][1]))
+    samples, delay = facts[0], facts[-1]
     data_size = seen[b'data'][1]
-    require(data_size % alignment == 0 and 0 < samples and delay <= 4096
-            and samples+delay <= data_size//alignment*1024, 'ATRAC3 sample count/delay does not match the encoded blocks.')
+    require(data_size % alignment == 0 and 0 < samples and delay <= (8192 if plus else 4096)
+            and samples+delay <= data_size//alignment*(2048 if plus else 1024), 'ATRAC sample count/delay does not match the encoded blocks.')
     loop = None
     if b'smpl' in seen:
         p, n = seen[b'smpl']
@@ -324,7 +331,7 @@ def selected(path, track_id, expected, cancel, progress):
     return image, track
 
 
-def prepare_audio(path, track, loop='keep', loop_start=0, loop_end=None):
+def prepare_audio(path, track, loop='keep', loop_start=0, loop_end=None, *, parse=riff):
     path = Path(path)
     require(path.is_file() and not path.is_symlink(), 'Select a local ATRAC3 RIFF file.')
     before = stamp(path.stat())
@@ -333,7 +340,7 @@ def prepare_audio(path, track, loop='keep', loop_start=0, loop_end=None):
     with path.open('rb') as stream:
         data = stream.read(track.slot_bytes+129)
     require(stamp(path.stat()) == before and len(data) == before[2], 'Replacement audio changed during reading.')
-    audio = riff(lambda p, n: data[p:p+n], 0, len(data))
+    audio = parse(lambda p, n: data[p:p+n], 0, len(data))
     require(audio.size == len(data), 'The replacement has data beyond its RIFF extent.')
     require(audio.format == track.audio.format, 'Replacement codec, channels, sample rate and block size must match the selected track.')
     require(loop in ('keep', 'none', 'whole', 'custom'), 'Unknown loop setting.')
@@ -350,7 +357,7 @@ def prepare_audio(path, track, loop='keep', loop_start=0, loop_end=None):
         body = b'WAVE'+b''.join(chunks)
         data = b'RIFF'+struct.pack('<I', len(body))+body
     require(len(data) <= track.slot_bytes, 'The replacement is too large for this track’s existing slot. Use shorter compatible audio.')
-    riff(lambda p, n: data[p:p+n], 0, len(data))
+    parse(lambda p, n: data[p:p+n], 0, len(data))
     return data
 
 

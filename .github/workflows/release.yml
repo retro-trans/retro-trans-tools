@@ -2,7 +2,7 @@ name: Release all platforms
 on:
   push:
     tags: ['v*']
-    branches: [codex/release-0.5.26]
+    branches: [codex/release-0.5.27]
   workflow_dispatch:
 permissions:
   contents: read

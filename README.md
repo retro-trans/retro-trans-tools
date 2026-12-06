@@ -48,6 +48,11 @@ and streams replacement songs up to 30 minutes in mono.
 One replacement per clean ISO; preserve the clean copy for translation updates.
 Physical PS2 testing is pending. See [MX music](docs/MX_BGM.md).
 
+**Z2 Hakai-hen and Saisei-hen (PSP)** Japanese ISOs support extraction and
+in-slot music replacement with verified encrypted archives. Common audio
+converts to ATRAC3plus; the Music tab shows the converted duration limit.
+Keep a clean ISO for updates. See [Z2 music](docs/Z2_BGM.md).
+
 Run **Retro-Trans.exe** on 64-bit Windows 10/11. The title bar shows the app version.
 The app scans files directly
 beside its EXE and identifies supported originals and previously patched versions.

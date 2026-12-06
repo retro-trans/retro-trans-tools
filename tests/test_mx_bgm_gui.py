@@ -6,7 +6,7 @@ import time
 import unittest
 from unittest.mock import patch
 
-from retro_trans import diagnostics, mx_bgm, bgm_audio
+from retro_trans import diagnostics, mx_bgm, bgm_audio, z2_bgm
 from retro_trans.gui import Application
 from test_mx_bgm import fixture, audio
 
@@ -71,6 +71,23 @@ class BgmGuiTests(unittest.TestCase):
         self.assertTrue(output.is_file())
         self.assertEqual(mx_bgm.inspect(output).track(81).audio.loop, (0, 3072))
         self.assertEqual(mx_bgm.inspect(self.source).track(81).audio.loop, None)
+
+    def test_z2_worker_lists_limit_warns_and_replaces_without_catalog(self):
+        from test_z2_bgm import fixture as z2_fixture, plus_audio
+        profile, _, _ = z2_fixture(self.source)
+        self.replacement.write_bytes(plus_audio(blocks=4))
+        with patch.dict(z2_bgm.PROFILES, {'ULJS00379': profile}):
+            self.load()
+            self.assertIn('Converted audio:', self.ui.summary.get())
+            self.assertEqual(len(self.ui.tracks['values']), 3)
+            self.ui.audio.set(str(self.replacement))
+            output = self.root/'z2-custom.iso'; self.ui.output.set(str(output))
+            self.app.apply(); self.finish()
+            self.assertEqual(self.app.status.get(), 'Completed.', self.app.detail.get())
+            self.assertEqual(z2_bgm.inspect(output).track(1).audio.loop, (0, 4096))
+        warning = self.warning.call_args.args[1]
+        self.assertIn(mx_bgm.UPDATE_WARNING, warning)
+        self.assertIn('Keep your saved games', warning)
 
     def test_extract_and_stale_selection_are_independent_of_catalog(self):
         self.load()

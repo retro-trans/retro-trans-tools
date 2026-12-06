@@ -106,7 +106,7 @@ if __name__ == "__main__":
     if args and args[0] in ('--mx-bgm-replace', '--bgm-replace', '--srw-z-bgm-replace'):
         import argparse
         from retro_trans import mx_bgm, game_bgm
-        parser = argparse.ArgumentParser(description='Replace one MX Portable, MX PS2 or SRW Z music track in a verified new ISO.',
+        parser = argparse.ArgumentParser(description='Replace one MX Portable, MX PS2, SRW Z or Z2 music track in a verified new ISO.',
                                          epilog=mx_bgm.UPDATE_WARNING)
         parser.add_argument('source'); parser.add_argument('--audio', required=True)
         parser.add_argument('--track', required=True, type=int); parser.add_argument('--output', required=True)

@@ -49,7 +49,7 @@ if (Test-Path -LiteralPath $TkLicense) {
 }
 Copy-Item -LiteralPath README.md,THIRD_PARTY_NOTICES.md -Destination $OutputDirectory
 New-Item -ItemType Directory -Force (Join-Path $OutputDirectory 'docs') | Out-Null
-Copy-Item -LiteralPath 'docs/MX_BGM.md','docs/SRW_Z_BGM.md' -Destination (Join-Path $OutputDirectory 'docs')
+Copy-Item -LiteralPath 'docs/MX_BGM.md','docs/SRW_Z_BGM.md','docs/Z2_BGM.md' -Destination (Join-Path $OutputDirectory 'docs')
 Copy-Item -LiteralPath 'docs/RVZ.md' -Destination (Join-Path $OutputDirectory 'docs/RVZ.md')
 Copy-Item -LiteralPath 'docs/PS3_DLC.md' -Destination (Join-Path $OutputDirectory 'docs/PS3_DLC.md')
 Copy-Item -LiteralPath 'retro_trans\resources\XDELTA-LICENSE.txt' -Destination $LicensesDirectory

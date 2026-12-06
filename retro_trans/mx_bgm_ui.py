@@ -4,7 +4,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
-from . import mx_bgm, mx_ps2_bgm, srw_z_bgm, game_bgm
+from . import mx_bgm, mx_ps2_bgm, srw_z_bgm, z2_bgm, game_bgm
 from .bgm_audio import FORMATS
 from .core import PatchError
 
@@ -13,7 +13,7 @@ class BgmTab:
     def __init__(self, app, page):
         self.app, self.image = app, None
         self.source, self.audio, self.output, self.choice = (tk.StringVar(app) for _ in range(4))
-        self.summary = tk.StringVar(app, value='MX Portable (PSP), MX or SRW Z (PS2) • Japanese or English ISO')
+        self.summary = tk.StringVar(app, value='PSP: MX Portable, Z2 Hakai / Saisei • PS2: MX, Z')
         self.loop = tk.StringVar(app, value='Whole track')
         self.start = tk.StringVar(app, value='0')
         self.end = tk.StringVar(app)
@@ -98,12 +98,18 @@ class BgmTab:
         elif track:
             self.summary.set('{:.1f} seconds • 44,100 Hz stereo • {}-byte blocks\nMaximum replacement: {:,} bytes'.format(
                 track.audio.samples/track.audio.rate, track.audio.alignment, track.slot_bytes))
+            if isinstance(self.image, z2_bgm.Image):
+                seconds = max(0, ((track.slot_bytes-184)//2048*2048-4464)/44100)
+                self.summary.set('{} • Original: {:.1f}s\nConverted audio: up to {:.1f}s; prepared ATRAC3plus: {:,} bytes'.format(
+                    self.image.name, track.audio.samples/track.audio.rate, seconds, track.slot_bytes))
         self.app.update_action()
 
     def is_ps2(self):
         return isinstance(self.image, (srw_z_bgm.Image, mx_ps2_bgm.Image))
 
     def game_name(self):
+        if isinstance(self.image, z2_bgm.Image):
+            return self.image.name
         return 'SRW MX' if isinstance(self.image, mx_ps2_bgm.Image) else 'SRW Z'
 
     def update(self):
@@ -127,7 +133,7 @@ class BgmTab:
         self.image = image
         self.tracks.configure(values=[t.label for t in image.tracks])
         ps2 = self.is_ps2()
-        default = 50 if isinstance(image, mx_ps2_bgm.Image) else (0 if ps2 else 81)
+        default = z2_bgm.TITLE_TRACKS[image.disc_id] if isinstance(image, z2_bgm.Image) else (50 if isinstance(image, mx_ps2_bgm.Image) else (0 if ps2 else 81))
         self.choice.set((image.track(default) or image.tracks[0]).label)
         self.app.status.set('{} music tracks found. Choose a track to extract or replace.'.format(len(image.tracks)))
         self.app.detail.set('WAV, MP3, FLAC, M4A and other audio convert automatically. '
@@ -135,6 +141,9 @@ class BgmTab:
         if ps2:
             self.app.detail.set('One replacement per clean ISO. '
                                 'Music converts to mono; keep your clean ISO for updates. Physical PS2 testing is pending.')
+        elif isinstance(image, z2_bgm.Image):
+            self.app.detail.set('Audio converts to ATRAC3plus within the shown limit. '
+                                'The game may disable loops for one-shot cues. Your source ISO stays unchanged.')
         self.app.progress.configure(value=100)
         self.app.update_action()
 
@@ -143,10 +152,11 @@ class BgmTab:
         if self.app.busy or track is None:
             return
         ps2 = self.is_ps2()
-        path = filedialog.asksaveasfilename(parent=self.app, title='Extract original music bank' if ps2 else 'Extract ATRAC3 music', confirmoverwrite=False,
+        path = filedialog.asksaveasfilename(parent=self.app, title='Extract original music bank' if ps2 else 'Extract ATRAC music', confirmoverwrite=False,
             defaultextension='.zip' if ps2 else '.at3',
-            initialfile=((self.game_name().replace(' ', '-')+'-Track-{}.zip') if ps2 else 'MX-Track-{}.at3').format(track.id),
-            filetypes=[('Sequence and instrument bank', '*.zip')] if ps2 else [('ATRAC3 RIFF', '*.at3')])
+            initialfile=((self.game_name().replace(' ', '-')+'-Track-{}.zip') if ps2 else
+                         ((self.game_name().replace(' ', '-') if isinstance(self.image, z2_bgm.Image) else 'MX')+'-Track-{}.at3')).format(track.id),
+            filetypes=[('Sequence and instrument bank', '*.zip')] if ps2 else [('ATRAC RIFF', '*.at3')])
         if path:
             image = self.image
             def work(cancel, progress):
@@ -160,6 +170,10 @@ class BgmTab:
         ps2 = self.is_ps2()
         extra = ('\n\n'+self.game_name()+' uses an experimental playback adapter and 44,100 Hz mono audio. '
                  'One replacement per clean ISO. Physical PS2 testing is pending.') if ps2 else ''
+        if isinstance(self.image, z2_bgm.Image):
+            extra = ('\n\nExisting PSP game-data installations may contain the old music. '
+                     'Use the new ISO without installed game data, or reinstall that game data from it. '
+                     'Keep your saved games. Physical PSP playback is untested.')
         if not messagebox.askokcancel('Keep a clean ISO for updates',
                 mx_bgm.UPDATE_WARNING+extra+'\n\nCreate the custom-music copy?',
                 icon='warning', default='cancel', parent=self.app):
@@ -186,5 +200,5 @@ class BgmTab:
         self.app.start(work, 'bgm_replace')
 
     def instructions(self):
-        guide = game_bgm.backend(self.image).GUIDE if self.image else mx_bgm.GUIDE+'\n\n'+mx_ps2_bgm.GUIDE+'\n\n'+srw_z_bgm.GUIDE
+        guide = game_bgm.backend(self.image).GUIDE if self.image else mx_bgm.GUIDE+'\n\n'+mx_ps2_bgm.GUIDE+'\n\n'+srw_z_bgm.GUIDE+'\n\n'+z2_bgm.GUIDE
         messagebox.showinfo('Custom game music', guide, parent=self.app)

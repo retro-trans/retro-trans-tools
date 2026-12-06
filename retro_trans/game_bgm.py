@@ -2,7 +2,7 @@
 from pathlib import Path
 import os
 import re
-from . import mx_bgm, mx_ps2_bgm, srw_z_bgm
+from . import mx_bgm, mx_ps2_bgm, srw_z_bgm, z2_bgm
 from .core import PatchError, check_cancel
 
 
@@ -66,10 +66,17 @@ def inspect(path, cancel=None, progress=None):
             if game_id not in srw_z_bgm.IDS:
                 raise PatchError('Music replacement is not supported for this PS2 game ('+game_id+'). '
                                  'This build supports MX Portable (PSP), MX (PS2) and SRW Z (PS2).')
+        else:
+            iso = mx_bgm.Iso(stream, cancel)
+            disc_id = mx_bgm.sfo_text(iso.file('/PSP_GAME/PARAM.SFO', 1024*1024)).get('DISC_ID')
+            if disc_id in z2_bgm.PROFILES:
+                return z2_bgm.inspect(path, cancel, progress)
     return (srw_z_bgm if ps2 else mx_bgm).inspect(path, cancel, progress)
 
 
 def backend(image):
+    if isinstance(image, z2_bgm.Image):
+        return z2_bgm
     if isinstance(image, mx_ps2_bgm.Image):
         return mx_ps2_bgm
     return srw_z_bgm if isinstance(image, srw_z_bgm.Image) else mx_bgm

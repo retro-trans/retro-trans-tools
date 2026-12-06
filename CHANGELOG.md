@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.27 — Z2 music
+
+- Add Hakai-hen and Saisei-hen PSP music replacement, extraction, offline
+  ATRAC3plus conversion, loop controls and verified output copies.
+- Show the converted duration limit before replacement; preserve originals and
+  warn that custom-music ISOs cannot receive normal translation updates.
+- Validate both games in PPSSPP and require packaged ATRAC3plus checks on every
+  desktop platform. Physical PSP testing is pending.
+- Rebuild Windows, both macOS architectures, Linux and Android preview.
+
 ## 0.5.26 — MX PS2 music
 
 - Add experimental full-length MX PS2 music replacement for Japanese and

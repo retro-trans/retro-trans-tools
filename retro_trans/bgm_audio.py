@@ -167,3 +167,59 @@ def convert(source, track, folder, cancel=None, progress=None):
         audio.write(struct.pack('<I', needed))
         audio.truncate(76+needed)
     return encoded
+
+
+def convert_plus(source, slot_bytes, folder, cancel=None, progress=None):
+    """Pinned ATRAC3plus encoder: 2048-byte frames, 2048 samples per frame.
+
+    Its fixed-rate encoder has 4096 samples of priming plus the codec's 368
+    samples. Sony RIFF expresses these as fact offsets 4096 and 4280; the PSP
+    adds the remaining 184 samples. Keep a zero tail for look-ahead and trim
+    encoded capacity, never the user's song.
+    """
+    ffmpeg, encoder = engines(cancel)
+    pcm, padded, encoded = folder/'decoded.wav', folder/'encoder.wav', folder/'encoded.at3'
+    cap = slot_bytes//2048*2048+2048
+    command = [ffmpeg, '-nostdin', '-hide_banner', '-loglevel', 'error', '-xerror', '-n',
+        '-protocol_whitelist', 'file', '-format_whitelist', 'wav,mp3,flac,mov,aac,ogg,aiff,asf,matroska,webm,avi',
+        '-i', source, '-map', '0:a:0', '-vn', '-sn', '-dn', '-map_metadata', '-1',
+        '-t', format(cap/44100, '.9f'), '-ac', '2', '-ar', '44100',
+        '-c:a', 'pcm_s16le', '-bitexact', '-f', 'wav', pcm]
+    run(command, pcm, cap*4+4096, 'Converting Z2 music to 44,100 Hz stereo', cancel, progress)
+    try:
+        with wave.open(str(pcm), 'rb') as src, wave.open(str(padded), 'wb') as dst:
+            dst.setparams((2, 2, 44100, 0, 'NONE', 'not compressed'))
+            samples = src.getnframes()
+            if (src.getnchannels(), src.getframerate(), src.getsampwidth()) != (2, 44100, 2):
+                raise ValueError()
+            needed = (samples+4464+2047)//2048*2048
+            if samples <= 0 or samples >= cap-1 or needed+176 > slot_bytes:
+                raise PatchError('This song is too long for the Z2 slot after ATRAC3plus conversion. '
+                                 'Use shorter audio or a prepared compatible ATRAC3plus file.')
+            while block := src.readframes(65536):
+                check_cancel(cancel)
+                dst.writeframesraw(block)
+            dst.writeframesraw(bytes(8192*4))
+    except (OSError, EOFError, ValueError, wave.Error) as exc:
+        raise PatchError('The audio decoder did not produce valid stereo PCM.') from exc
+    run([encoder, '-e', 'atrac3plus', '--container', 'riff', '-i', padded, '-o', encoded],
+        encoded, slot_bytes+32768, 'Encoding Z2 ATRAC3plus music', cancel, progress)
+    with encoded.open('rb') as src:
+        header = src.read(80)
+        if (len(header) != 80 or header[:4] != b'RIFF' or header[8:20] != b'WAVEfmt \x28\0\0\0'
+                or struct.unpack_from('<HHIIHHH', header, 20) != (0xfffe, 2, 44100, 44100, 2048, 16, 22)
+                or header[44:60] != bytes.fromhex('bfaa23e958cb7144a119fffa01e4ce62')
+                or header[60:68] != b'fact\x04\0\0\0' or header[72:76] != b'data'
+                or encoded.stat().st_size != 80+struct.unpack_from('<I', header, 76)[0]):
+            raise PatchError('The ATRAC3plus encoder produced unexpected metadata.')
+        payload = src.read(needed)
+    if len(payload) != needed:
+        raise PatchError('The ATRAC3plus encoder produced incomplete audio.')
+    fmt = struct.pack('<HHIIHHHHI', 0xfffe, 2, 44100, 44100, 2048, 0, 34, 2048, 3)
+    fmt += bytes.fromhex('bfaa23e958cb7144a119fffa01e4ce62')+struct.pack('<H', 1)+b'\x28\xff'+bytes(8)
+    body = b'WAVEfmt '+struct.pack('<I', 52)+fmt
+    body += b'fact'+struct.pack('<4I', 12, samples, 4096, 4280)
+    body += b'data'+struct.pack('<I', len(payload))+payload
+    encoded.write_bytes(b'RIFF'+struct.pack('<I', len(body))+body)
+    check_cancel(cancel)
+    return encoded

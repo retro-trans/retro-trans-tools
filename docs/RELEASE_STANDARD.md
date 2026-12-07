@@ -133,6 +133,12 @@ possible only when a release explicitly provides a reverse-compatible edge.
 `SHA256SUMS.txt` covers the protocol assets: patches, manifest and validation
 report. Optional extras may provide their own separate checksum file.
 
+When adding a v2 manifest to an issued release that already has checksum and
+validation downloads, set `verification_assets` to `"automatic"` in the build
+configuration. The builder and catalog use `AUTOMATIC-SHA256SUMS.txt` and
+`AUTOMATIC-VALIDATION.json` for that manifest. Both files receive the same
+validation as the default names. Keep the existing downloads available.
+
 ## Multi-file patch solutions (manifest v2)
 
 Use this when several binaries must be patched together, such as Marionette
@@ -158,8 +164,12 @@ language in this release. All those rows must produce identical target bytes.
 Multiple incoming rows can provide full and incremental routes for a component.
 The solution's target version is the manifest's version. Keep its set of
 component identities stable across versions; use a new solution ID if that set
-changes. Output names are flat Windows-safe filenames, unique without regard
-to case across both lists. Paths, subfolders and device names are rejected.
+changes. Use a Windows-safe filename for each output. Desktop 0.5.28 and later
+supports an optional `directory` on patched and unchanged files. Use a relative
+path such as `DataPack` or `Data/Archives` with `/` between directory names. The
+builder adds `min_app_version: "0.5.28"` when a directory is declared. Output
+paths must be unique regardless of case, and a file cannot also be a parent
+directory. Device names and traversal are rejected.
 
 In the local configuration only, an unchanged file has `name` and `source`
 (a local path). The builder replaces `source` with its SHA-256 and byte count,
@@ -169,12 +179,13 @@ track and the original CUE/GDI in this list to produce a complete disc folder.
 Ensure the descriptor refers to the exact declared output filenames. The
 example lists only a few unchanged files; extend it for the actual disc.
 
-In Automatic mode, select the folder, a required track, or its CUE/GDI. Required
-components are found by size and hash, so patched inputs can be renamed. The
-unchanged files must retain their declared names. Only immediate children are
-scanned. Missing or duplicate matching components disable patching; put one
-copy of each input in the chosen folder. Grouped components are not offered
-individually in Automatic mode. Manual Apply xdelta remains available.
+In Automatic mode, select the folder, a required file, or the disc's CUE/GDI.
+Root-level patched components are found by size and hash, so their inputs can
+be renamed. For a nested component, the app checks the exact declared path
+relative to the selected folder. It scans only direct children and declared
+nested paths, rejects linked subfolders, and creates the same nesting in the
+output. Unchanged files retain their declared names. Missing or duplicate
+components disable patching. Grouped components apply together in Automatic.
 
 Latest selects the newest solution reachable by **all** components. Next version
 only selects the earliest newer set requiring at most one xdelta per component.

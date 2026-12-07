@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.28 — Automatic game folders
+
+- Recognize and patch required files in declared subfolders on desktop.
+- Add Narugami Steam app 2939490 to the game library. The app verifies
+  all seven patch outputs and preserves their original folder layout.
+- Keep existing download files available when adding manifest-bound
+  Automatic verification to a published game release.
+
 ## 0.5.27 — Z2 music
 
 - Add Hakai-hen and Saisei-hen PSP music replacement, extraction, offline

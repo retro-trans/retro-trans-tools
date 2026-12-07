@@ -181,8 +181,16 @@ class Catalog(val raw:String) {
                 require(Regex("[a-z0-9][a-z0-9-]{0,99}").matches(id) && seenSolutions.add(id to language)) { "Duplicate or invalid solution." }
                 val key=Key(m.text("game_id"),id,language,clean(m.text("version")))
                 val names=mutableSetOf<String>(); val editions=mutableSetOf<String>()
+                fun solutionPath(row:JsonObject, field:String):String {
+                    val leaf=safeName(row.text(field))
+                    if("directory" !in row) return leaf
+                    require(compareVersions(m.text("min_app_version"),"0.5.28")>=0) { "Unsupported solution layout." }
+                    val path=row.text("directory").split('/').joinToString("/") { safeName(it) }+"/"+leaf
+                    require(path.length<=200) { "Solution path is too long." }
+                    return path
+                }
                 val components=s.rows("files").map {
-                    val name=safeName(it.text("output_name")); val edition=it.text("edition")
+                    val name=solutionPath(it,"output_name"); val edition=it.text("edition")
                     require(names.add(name.lowercase(Locale.ROOT)) && editions.add(edition)) { "Duplicate component." }
                     val target=Key(key.game,edition,language,key.version)
                     require(m.rows("patches").any { p->p.text("edition")==edition && p.text("language")==language }) { "Missing solution component." }
@@ -191,7 +199,7 @@ class Catalog(val raw:String) {
                 }
                 require(components.size>=2) { "Incomplete multi-file solution." }
                 val copies=(if("copy_files" in s) s.rows("copy_files") else emptyList()).map {
-                    val name=safeName(it.text("name"))
+                    val name=solutionPath(it,"name")
                     require("source" !in it && names.add(name.lowercase(Locale.ROOT))) { "Unsafe copy record." }
                     CopyFile(name,it.number("bytes")!!,hash(it.text("sha256"),64))
                 }
@@ -199,7 +207,9 @@ class Catalog(val raw:String) {
                 require(solutions[key]==null || solutions[key]==solution) { "Conflicting solution." }
                 solutions[key]=solution
                 groupedFamilies.addAll(components.map { it.target.family })
-                if(!isRetired && components.all { it.target in activeTargets }) activeSolutions+=key
+                // Android's picker works with flat file sets. Keep the identity,
+                // but leave nested routes and their component patches to desktop.
+                if(!isRetired && names.none { '/' in it } && components.all { it.target in activeTargets }) activeSolutions+=key
             }
         }
         solutions.values.groupBy { it.key.family }.values.forEach { family ->

@@ -507,7 +507,7 @@ def apply_plan(source, output, plan, catalog, client=None, cache=None, cancel=No
     from .solutions import SolutionPlan, apply_solution
     if isinstance(plan, SolutionPlan):
         if chd_output or rvz_output:
-            raise PatchError("Multi-file solutions save a folder of tracks; compressed output is not supported.")
+            raise PatchError("Multi-file solutions save a folder; compressed output is not supported.")
         return apply_solution(source, output, plan, catalog, client, cache, cancel, progress)
     if plan.source.id[:3] in catalog.grouped_families:
         raise PatchError("This file belongs to a multi-file solution. Select its complete folder.")

@@ -191,6 +191,23 @@ class SolutionTests(unittest.TestCase):
         with self.assertRaisesRegex(PatchError, 'solution'):
             assert_immutable(self.cat, Catalog(removed))
 
+    def test_nested_paths_reject_traversal_reserved_names_and_overlaps(self):
+        manifest = grouped_record(copies=True)['manifest']
+        component = manifest['solutions'][0]['files'][0]
+        component['directory'] = 'DataPack'
+        with self.assertRaisesRegex(PatchError, '0.5.28'):
+            validate_manifest(manifest)
+        manifest['min_app_version'] = '0.5.28'
+        for directory in ('../DataPack', 'DataPack//Inner', 'DataPack/CON', 'C:/DataPack', '/DataPack'):
+            component['directory'] = directory
+            with self.subTest(directory=directory), self.assertRaises(PatchError):
+                validate_manifest(manifest)
+        component['directory'] = 'DataPack/Inner'
+        validate_manifest(manifest)
+        manifest['solutions'][0]['copy_files'][0]['name'] = 'datapack'
+        with self.assertRaisesRegex(PatchError, 'overlap'):
+            validate_manifest(manifest)
+
     def test_solution_withdrawal_and_component_changes(self):
         previous = make_catalog(grouped_record())
         data = copy.deepcopy(previous.data)
@@ -292,6 +309,36 @@ class SolutionRoundTrips(unittest.TestCase):
         self.assertEqual(list(self.root.glob('.retro-trans-solution-*')), [])
         with self.assertRaises(PatchError):
             self.apply()
+
+    def test_automatic_nested_components_and_unchanged_files(self):
+        data = copy.deepcopy(self.cat.data)
+        for release in data['releases']:
+            manifest = release['manifest']
+            manifest['min_app_version'] = '0.5.28'
+            solution = manifest['solutions'][0]
+            solution['files'][1]['directory'] = 'DataPack'
+            solution['copy_files'][0]['directory'] = 'DataPack'
+        folder = self.inputs / 'DataPack'
+        folder.mkdir()
+        track = folder / 'track17.bin'
+        (self.inputs / 'renamed17.bin').rename(track)
+        (self.inputs / 'audio.bin').rename(folder / 'audio.bin')
+        (self.inputs / 'track17.bin').write_bytes(content(17, 'original'))
+        catalog = Catalog(data)
+        for selected in (self.inputs, self.inputs / 'renamed3.bin', track):
+            source, = recognize(selected, catalog)
+            self.assertEqual(source.root, self.inputs)
+            self.assertFalse(source.problems)
+        result = apply_plan(track, self.root / 'out', catalog.plan(source), catalog, self.client, self.root / 'cache')
+        self.assertEqual({p.relative_to(result).as_posix() for p in result.rglob('*') if p.is_file()},
+                         {'track3.bin', 'DataPack/track17.bin', 'DataPack/audio.bin', 'disc.cue'})
+        self.assertEqual((result / 'DataPack/track17.bin').read_bytes(), content(17, '1.2'))
+        self.assertEqual((result / 'DataPack/audio.bin').read_bytes(), (folder / 'audio.bin').read_bytes())
+        self.assertEqual(track.read_bytes(), content(17, 'original'))
+        self.assertEqual(catalog.plan(recognize(result, catalog)[0]).edges, ())
+        track.rename(folder / 'renamed.bin')
+        source, = recognize(self.inputs, catalog)
+        self.assertEqual(source.problems, ('Missing or unrecognized: DataPack/track17.bin',))
 
     def test_second_component_failure_and_cancel_leave_no_partial_folder(self):
         from retro_trans.core import decode

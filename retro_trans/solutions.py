@@ -6,12 +6,15 @@ import os
 from pathlib import Path
 import re
 import shutil
+import stat
 import sys
 import tempfile
 
 from .core import (CHUNK, GitHubClient, PatchError, cache_directory, check_cancel,
                    decode, engine_context, output_path, publish_output, report,
                    safe_name, valid_hash, valid_size)
+
+DIRECTORY_MIN_VERSION = '0.5.28'
 
 
 def output_name(value):
@@ -21,8 +24,47 @@ def output_name(value):
     return value
 
 
+def solution_path(item, key):
+    name = output_name(item[key])
+    if 'directory' not in item:
+        return name
+    directory = item['directory']
+    if not isinstance(directory, str) or len(directory) + len(name) + 1 > 200:
+        raise PatchError('Invalid solution directory.')
+    return '/'.join([*(output_name(part) for part in directory.split('/')), name])
+
+
+def add_solution_path(paths, name):
+    folded = name.casefold()
+    if any(folded == path or folded.startswith(path + '/') or path.startswith(folded + '/')
+           for path in paths):
+        raise PatchError('Solution output paths must be unique and cannot overlap.')
+    paths.add(folded)
+
+
+def local_file(root, path):
+    """Reject linked components and directories below the selected folder."""
+    try:
+        relative = path.relative_to(root)
+        member = path
+        for _ in relative.parts:
+            info = member.lstat()
+            if (stat.S_ISLNK(info.st_mode) or
+                    getattr(info, 'st_file_attributes', 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT):
+                return False
+            member = member.parent
+        return bool(relative.parts) and path.is_file()
+    except (OSError, ValueError):
+        return False
+
+
+def missing_copies(root, copies):
+    return [item.name for item in copies if not local_file(root, root / item.name)
+            or (root / item.name).stat().st_size != item.size]
+
+
 def validate_solutions(manifest, legacy=False):
-    from .catalog import text_field
+    from .catalog import text_field, version_key
     schema = manifest.get('schema_version', 1)
     if schema != 2 and not (schema == 3 and 'solutions' in manifest):
         if 'solutions' in manifest:
@@ -52,11 +94,11 @@ def validate_solutions(manifest, legacy=False):
                 raise PatchError("A multi-file solution needs at least two components.")
             names, editions = set(), set()
             for component in files:
-                name = output_name(component['output_name'])
+                name = solution_path(component, 'output_name')
                 edition = text_field(component['edition'], 'component edition')
-                if name.casefold() in names or edition in editions:
-                    raise PatchError("Solution filenames and component editions must be unique.")
-                names.add(name.casefold())
+                if edition in editions:
+                    raise PatchError("Solution component editions must be unique.")
+                add_solution_path(names, name)
                 editions.add(edition)
                 patches = [p for p in manifest['patches'] if p['edition'] == edition and
                            p['language'] == solution['language']]
@@ -69,14 +111,15 @@ def validate_solutions(manifest, legacy=False):
             if not isinstance(copies, list):
                 raise PatchError("Invalid unchanged-file list.")
             for item in copies:
-                name = output_name(item['name'])
-                if name.casefold() in names:
-                    raise PatchError("Solution output filenames must be unique.")
-                names.add(name.casefold())
+                add_solution_path(names, solution_path(item, 'name'))
                 valid_hash(item['sha256'])
                 valid_size(item['bytes'])
                 if 'source' in item:
                     raise PatchError("Private file paths must not appear in a published solution.")
+            if any('/' in name for name in names) and (
+                    'min_app_version' not in manifest or
+                    version_key(manifest['min_app_version']) < version_key(DIRECTORY_MIN_VERSION)):
+                raise PatchError('Solution subfolders require Retro Trans ' + DIRECTORY_MIN_VERSION + ' or later.')
         except (KeyError, TypeError) as exc:
             raise PatchError("Incomplete patch solution metadata.") from exc
 
@@ -175,9 +218,9 @@ def load_solutions(catalog):
             for row in manifest.get('solutions', []):
                 version = clean_version(manifest['version'])
                 key = (manifest['game_id'], row['id'], row['language'], version)
-                files = tuple(Component(c['output_name'], (manifest['game_id'], c['edition'], row['language'], version))
+                files = tuple(Component(solution_path(c, 'output_name'), (manifest['game_id'], c['edition'], row['language'], version))
                               for c in row['files'])
-                copies = tuple(CopyFile(c['name'], c['bytes'], c['sha256'].lower()) for c in row.get('copy_files', []))
+                copies = tuple(CopyFile(solution_path(c, 'name'), c['bytes'], c['sha256'].lower()) for c in row.get('copy_files', []))
                 solution = Solution(key, manifest['game_name'], row['name'], row['edition'], row['language'], version, files, copies)
                 if key in catalog.solutions and catalog.solutions[key] != solution:
                     raise PatchError("Conflicting published patch solutions.")
@@ -208,9 +251,12 @@ def scan_folder(root, catalog, cancel=None, progress=None, selected=None, known=
     if not root.is_dir():
         raise PatchError("Choose a folder containing the original files.")
     matches, singles = {}, []
-    for path in sorted(root.iterdir()):
+    executable = Path(sys.executable).resolve()
+    nested_paths = {root / component.name for key in catalog.active_solutions
+                    for component in catalog.solutions[key].files if '/' in component.name}
+    for path in sorted(root.iterdir()) + sorted(nested_paths):
         check_cancel(cancel)
-        if not path.is_file() or path.is_symlink() or path.resolve() == Path(sys.executable).resolve():
+        if not local_file(root, path) or path == executable:
             continue
         try:
             nodes = known[path] if known is not None and path in known else _recognize_binary(
@@ -218,12 +264,13 @@ def scan_folder(root, catalog, cancel=None, progress=None, selected=None, known=
             compressed = bool(nodes) and (is_chd(path) or is_rvz(path))
             for node in nodes:
                 if isinstance(node, (ChdSource, RvzSource)):
-                    singles.append((path, node))
+                    if path.parent == root:
+                        singles.append((path, node))
                     continue
                 if node.id[:3] in catalog.grouped_families:
                     if not compressed:  # A group is an explicit set of raw files.
                         matches.setdefault(node.id[:3], []).append((path, node))
-                else:
+                elif path.parent == root:
                     singles.append((path, node))
         except OSError:
             continue
@@ -235,13 +282,20 @@ def scan_folder(root, catalog, cancel=None, progress=None, selected=None, known=
         if solution.id not in catalog.active_solutions or family in seen:
             continue
         seen.add(family)
-        if not any(matches.get(c.target[:3]) for c in solution.files):
+        required = []
+        for component in solution.files:
+            candidates = matches.get(component.target[:3], ())
+            if '/' in component.name:
+                candidates = [(p, n) for p, n in candidates if p == root / component.name]
+            else:
+                candidates = [(p, n) for p, n in candidates if p.parent == root]
+            required.append((component, candidates))
+        if not any(candidates for _, candidates in required):
             continue
-        if selected and not any(p == selected for c in solution.files for p, _ in matches.get(c.target[:3], [])):
+        if selected and not any(p == selected for _, candidates in required for p, _ in candidates):
             continue
         found, problems = {}, []
-        for component in solution.files:
-            candidates = matches.get(component.target[:3], [])
+        for component, candidates in required:
             # Equal bytes can be valid under several published version labels.
             by_path = {}
             for path, node in sorted(candidates, key=lambda item: version_key(item[1].version)):
@@ -266,7 +320,15 @@ def recognize_selection(path, catalog, cancel=None, progress=None, *, defer_chd=
     if any(isinstance(n, (ChdSource, RvzSource)) for n in nodes):
         return nodes
     if any(n.id[:3] in catalog.grouped_families for n in nodes):
-        return [n for _, n in scan_folder(path.parent, catalog, cancel, progress, path, {path: nodes}, defer_chd=defer_chd)]
+        roots = {path.parent}
+        for key in catalog.active_solutions:
+            for component in catalog.solutions[key].files:
+                parts = Path(component.name).parts
+                if len(parts) > 1 and tuple(part.casefold() for part in path.parts[-len(parts):]) == tuple(
+                        part.casefold() for part in parts) and len(path.parts) > len(parts):
+                    roots.add(path.parents[len(parts) - 1])
+        return [n for root in sorted(roots) for _, n in scan_folder(
+            root, catalog, cancel, progress, path, {path: nodes}, defer_chd=defer_chd)]
     if path.suffix.lower() in ('.cue', '.gdi') and not nodes:
         if not catalog.active_solutions:
             raise PatchError('The current catalog has no complete disc patches. Click Refresh catalog, then select the CUE/GDI again.')
@@ -301,9 +363,7 @@ def plan_solution(catalog, source, target='Latest'):
                 break
             parts.append((component.name, path, plan))
         else:
-            missing = [c.name for c in solution.copy_files if not (source.root / c.name).is_file() or
-                       (source.root / c.name).is_symlink() or (source.root / c.name).stat().st_size != c.size]
-            if not missing:
+            if not missing_copies(source.root, solution.copy_files):
                 reachable[solution.id] = tuple(parts)
     def no_reverse(parts):
         return all(not p.edges or version_key(p.target.version) >= version_key(p.source.version) for _, _, p in parts)
@@ -315,8 +375,7 @@ def plan_solution(catalog, source, target='Latest'):
     else:
         candidates = [s for s in versions if s.version == clean_version(target) and s.id in reachable]
     if not candidates:
-        missing = [c.name for c in versions[0].copy_files if not (source.root / c.name).is_file() or
-                   (source.root / c.name).is_symlink() or (source.root / c.name).stat().st_size != c.size]
+        missing = missing_copies(source.root, versions[0].copy_files)
         reason = (' Missing or changed unchanged files: ' + ', '.join(missing)) if missing else ''
         raise PatchError('No complete compatible route to this version.' + reason)
     destination = candidates[0]
@@ -348,7 +407,10 @@ def publish_directory(stage, output):
     output.mkdir()  # Reserve exclusively on platforms where rename replaces folders.
     try:
         for path in stage.iterdir():
-            publish_output(path, output / path.name)
+            if path.is_dir():
+                publish_directory(path, output / path.name)
+            else:
+                publish_output(path, output / path.name)
     except BaseException:
         shutil.rmtree(output)
         raise
@@ -361,13 +423,13 @@ def apply_solution(source, output, plan, catalog, client=None, cache=None, cance
         raise PatchError('All files are already at the selected version.')
     root = plan.source.root
     selected = Path(source).resolve()
-    if selected != root and selected.parent != root:
-        raise PatchError('The selected folder changed. Identify the file set again.')
     inputs = [p for _, p, _ in plan.parts] + [root / c.name for c in plan.target.copy_files]
+    if selected != root and selected.parent != root and selected not in inputs:
+        raise PatchError('The selected folder changed. Identify the file set again.')
     if len({p.resolve() for p in inputs}) != len(inputs):
         raise PatchError('Each solution component needs a separate source file.')
     for path in inputs:
-        if not path.is_file() or path.is_symlink() or path.parent.resolve() != root:
+        if not local_file(root, path):
             raise PatchError('A required file is missing or outside the selected folder: ' + path.name)
     sizes = [catalog.nodes[e.target].size for e in plan.edges]
     if any(size is None for size in sizes):
@@ -388,7 +450,9 @@ def apply_solution(source, output, plan, catalog, client=None, cache=None, cance
         result.mkdir()
         # Copy only explicitly declared unchanged files, never unrelated folder contents.
         for item in plan.target.copy_files:
-            copy_verified(root / item.name, result / item.name, item.size, item.sha256, cancel, progress)
+            destination = result / item.name
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            copy_verified(root / item.name, destination, item.size, item.sha256, cancel, progress)
         downloads = {e.asset.url: client.download(e.asset, cache, cancel, progress) for e in plan.edges}
         with engine_context(client, cache, cancel, progress) as engine:
             step = 0
@@ -407,10 +471,12 @@ def apply_solution(source, output, plan, catalog, client=None, cache=None, cance
                     if previous != path:
                         previous.unlink()
                     previous = intermediate
+                destination = result / name
+                destination.parent.mkdir(parents=True, exist_ok=True)
                 if previous == path:
-                    copy_verified(path, result / name, part.target.size, part.target.hashes['sha256'], cancel, progress)
+                    copy_verified(path, destination, part.target.size, part.target.hashes['sha256'], cancel, progress)
                 else:
-                    os.rename(previous, result / name)
+                    os.rename(previous, destination)
         check_cancel(cancel)
         publish_directory(result, output)
     report(progress, 'Saved and verified complete patch solution ' + plan.target.version, 1)

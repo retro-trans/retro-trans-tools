@@ -1,5 +1,11 @@
 # Changelog
 
+## Catalog maintenance — 2026-12-07
+
+- Register Narugami Steam app 2939490 and verify multi-file patch manifests
+  with declared subfolders. Support a separate checksum and validation pair
+  for an Automatic integration added to an existing release.
+
 ## 0.5.24 — 2026-11-26
 
 - Use native Windows certificate-chain verification for GitHub downloads,

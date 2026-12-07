@@ -12,12 +12,15 @@
     "platform": {"$ref": "#/$defs/text"},
     "version": {"$ref": "game-release-v1.schema.json#/$defs/version"},
     "source_commit": {"type": "string", "pattern": "^[a-fA-F0-9]{40}$"},
+    "min_app_version": {"$ref": "game-release-v1.schema.json#/$defs/version"},
+    "verification_assets": {"const": "automatic"},
     "patches": {"type": "array", "minItems": 1, "items": {"$ref": "game-release-v1.schema.json#/$defs/patch"}},
     "solutions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/solution"}}
   },
   "$defs": {
     "text": {"type": "string", "minLength": 1, "maxLength": 200},
     "filename": {"type": "string", "minLength": 1, "maxLength": 200, "pattern": "^[^<>:\"/\\\\|?*\\u0000-\\u001f]+$"},
+    "directory": {"type": "string", "minLength": 1, "maxLength": 198, "pattern": "^[^/]+(?:/[^/]+)*$"},
     "solution": {
       "type": "object",
       "required": ["id", "name", "edition", "language", "files"],
@@ -32,7 +35,8 @@
             "type": "object", "required": ["edition", "output_name"],
             "properties": {
               "edition": {"$ref": "#/$defs/text"},
-              "output_name": {"$ref": "#/$defs/filename"}
+              "output_name": {"$ref": "#/$defs/filename"},
+              "directory": {"$ref": "#/$defs/directory"}
             }
           }
         },
@@ -43,6 +47,7 @@
             "not": {"required": ["source"]},
             "properties": {
               "name": {"$ref": "#/$defs/filename"},
+              "directory": {"$ref": "#/$defs/directory"},
               "bytes": {"$ref": "game-release-v1.schema.json#/$defs/bytes"},
               "sha256": {"$ref": "game-release-v1.schema.json#/$defs/hash"}
             }

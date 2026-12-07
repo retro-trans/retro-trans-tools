@@ -81,4 +81,32 @@ class CatalogTest {
         val withdrawnOnly=c.nodes.values.filter { it.key !in c.available }
         for(n in withdrawnOnly) assertTrue(c.recognize(Input("x","unknown",n.identity.size ?: 1,n.identity.hashes)).none { it.key==n.key })
     }
+    @Test fun nestedSolutionsKeepTheirIdentityAndStayDesktopOnly() {
+        val data=Json.parseToJsonElement(resource("catalog.json")).jsonObject
+        val releases=data.getValue("releases").jsonArray.map { record->
+            val row=record.jsonObject
+            val manifest=row.getValue("manifest").jsonObject
+            val solutions=manifest["solutions"]?.jsonArray ?: return@map record
+            val nested=solutions.map { entry->
+                val solution=entry.jsonObject
+                val files=solution.getValue("files").jsonArray.map { JsonObject(it.jsonObject+("directory" to JsonPrimitive("DataPack"))) }
+                JsonObject(solution+("files" to JsonArray(files)))
+            }
+            JsonObject(row+("manifest" to JsonObject(manifest+mapOf(
+                "solutions" to JsonArray(nested),"min_app_version" to JsonPrimitive("0.5.28")))))
+        }
+        val c=Catalog(JsonObject(data+("releases" to JsonArray(releases))).toString())
+        val nested=c.solutions.values.first { it.components.first().name.startsWith("DataPack/") }
+        val inputs=nested.components.mapIndexed { i,part->
+            val file=c.nodes.getValue(part.target)
+            Input("$i",part.name.substringAfterLast('/'),file.identity.size!!,file.identity.hashes)
+        }
+        assertFalse(nested.key in c.activeSolutions)
+        assertTrue(nested.components.all { it.target.family in c.groupedFamilies })
+        assertTrue(c.selections(inputs).none { selection ->
+            selection.solution?.key?.family==nested.key.family ||
+                selection.source?.key?.family?.let { it in c.groupedFamilies } == true
+        })
+        c.checkUpdate(Catalog(c.raw))
+    }
 }

@@ -14,7 +14,7 @@ import urllib.parse
 
 from .core import GitHubClient, PatchError, Cancelled, Asset, safe_name, validate_repo, valid_hash
 from .catalog import Catalog, RESOURCE_DIR, assert_immutable, atomic_json, validate_manifest
-from .release import validate_directory
+from .release import validate_directory, verification_names
 
 
 def release_record(repo, release, client, reviewed=None):
@@ -131,7 +131,8 @@ def release_record(repo, release, client, reviewed=None):
         if {p["patch"] for p in manifest["patches"]} | vita_names != {n for n in assets if n.lower().endswith((".xdelta", ".vcdiff"))}:
             raise PatchError("Uploaded patches do not exactly match the manifest.")
         (directory / "BUILD-MANIFEST.json").write_bytes(raw)
-        for name in ("SHA256SUMS.txt", "VALIDATION.json"):
+        sums_name, validation_name = verification_names(manifest)
+        for name in (sums_name, validation_name):
             (directory / name).write_bytes(read_verified(name))
         for patch in manifest["patches"]:
             a, url = fetch(patch["patch"])
@@ -142,10 +143,10 @@ def release_record(repo, release, client, reviewed=None):
         # Supplemental credits/check reports can share the canonical checksum
         # file. Verify them too; never omit lines to make validation pass.
         checksummed = set()
-        for line in (directory / 'SHA256SUMS.txt').read_text(encoding='utf-8').splitlines():
+        for line in (directory / sums_name).read_text(encoding='utf-8').splitlines():
             parts = line.split('  ', 1)
             if len(parts) != 2:
-                raise PatchError('Invalid SHA256SUMS.txt.')
+                raise PatchError('Invalid ' + sums_name + '.')
             digest, name = valid_hash(parts[0]), safe_name(parts[1])
             if name in checksummed:
                 raise PatchError('Duplicate checksum entry.')

@@ -17,6 +17,14 @@ from .core import PatchError, safe_name, sha256_file, engine_context, encode, de
 from .catalog import validate_manifest, atomic_json
 
 
+def verification_names(manifest):
+    if 'verification_assets' not in manifest:
+        return 'SHA256SUMS.txt', 'VALIDATION.json'
+    if manifest.get('schema_version') == 2 and manifest['verification_assets'] == 'automatic':
+        return 'AUTOMATIC-SHA256SUMS.txt', 'AUTOMATIC-VALIDATION.json'
+    raise PatchError('Unsupported release verification asset names.')
+
+
 def build_release(config_path, output, cancel=None, progress=None, cache=None, library=None):
     """Prepare explicit combined sources privately, then use the ordinary builder."""
     from .combined import concatenate
@@ -72,6 +80,9 @@ def _build_release(config_path, output, cancel=None, progress=None, cache=None, 
     manifest.update(schema_version=2 if 'solutions' in config else 1, patches=[])
     if any('combined_source' in row for row in config['patches']):
         manifest.update(schema_version=3, min_app_version='0.5.23')
+    if 'verification_assets' in config:
+        manifest['verification_assets'] = config['verification_assets']
+    sums_name, validation_name = verification_names(manifest)
     manifest['package_ids'] = copy.deepcopy(config['package_ids'])
     inputs = []
     digests = {}
@@ -102,6 +113,9 @@ def _build_release(config_path, output, cancel=None, progress=None, cache=None, 
     if 'solutions' in config:
         manifest['solutions'] = copy.deepcopy(config['solutions'])
         for solution in manifest['solutions']:
+            if any('directory' in item for item in solution['files'] + solution.get('copy_files', [])):
+                from .solutions import DIRECTORY_MIN_VERSION
+                manifest['min_app_version'] = DIRECTORY_MIN_VERSION
             for item in solution.get('copy_files', []):
                 source = (config_path.parent / item.pop('source')).resolve()
                 if not source.is_file():
@@ -138,10 +152,10 @@ def _build_release(config_path, output, cancel=None, progress=None, cache=None, 
             if source.stat().st_size != size or sha256_file(source, cancel) != digest:
                 raise PatchError('An unchanged solution file changed during the build.')
         atomic_json(stage / "BUILD-MANIFEST.json", manifest)
-        atomic_json(stage / "VALIDATION.json", {"schema_version": 1, "manifest_sha256": sha256_file(stage / "BUILD-MANIFEST.json"),
+        atomic_json(stage / validation_name, {"schema_version": 1, "manifest_sha256": sha256_file(stage / "BUILD-MANIFEST.json"),
             "patches": [{"patch": p["patch"], "roundtrip_verified": True, "target_sha256": p["target_sha256"]} for p in manifest["patches"]]})
         checksums = ["{}  {}".format(sha256_file(p), p.name) for p in sorted(stage.iterdir())]
-        (stage / "SHA256SUMS.txt").write_text("\n".join(checksums) + "\n", encoding="utf-8")
+        (stage / sums_name).write_text("\n".join(checksums) + "\n", encoding="utf-8")
         validate_directory(stage)
         check_cancel(cancel)
         for path, (name, size, digest) in originals:
@@ -164,6 +178,7 @@ def validate_directory(directory):
     if len(manifests) != 1 or manifests[0].name != "BUILD-MANIFEST.json":
         raise PatchError("Release requires exactly one BUILD-MANIFEST.json.")
     manifest = validate_manifest(json.loads(manifests[0].read_text(encoding="utf-8")))
+    sums_name, validation_name = verification_names(manifest)
     expected = {p["patch"] for p in manifest["patches"]}
     present = {p.name for p in directory.iterdir() if p.suffix.lower() in (".xdelta", ".vcdiff")}
     if expected != present:
@@ -172,12 +187,12 @@ def validate_directory(directory):
         path = directory / p["patch"]
         if path.is_symlink() or not path.is_file() or path.stat().st_size != p["patch_bytes"] or sha256_file(path) != p["patch_sha256"].lower():
             raise PatchError("Patch integrity check failed: " + p["patch"])
-    sums_path = directory / "SHA256SUMS.txt"
+    sums_path = directory / sums_name
     checksums = {}
     for line in sums_path.read_text(encoding="utf-8").splitlines():
         parts = line.split("  ", 1)
         if len(parts) != 2 or len(parts[0]) != 64:
-            raise PatchError("Invalid SHA256SUMS.txt.")
+            raise PatchError('Invalid ' + sums_name + '.')
         name = safe_name(parts[1])
         if name in checksums:
             raise PatchError("Duplicate checksum entry.")
@@ -185,9 +200,9 @@ def validate_directory(directory):
         path = directory / name
         if not path.is_file() or path.is_symlink() or sha256_file(path) != parts[0]:
             raise PatchError("Release checksum failed: " + name)
-    if not (expected | {"BUILD-MANIFEST.json", "VALIDATION.json"}) <= checksums.keys():
+    if not (expected | {"BUILD-MANIFEST.json", validation_name}) <= checksums.keys():
         raise PatchError("Missing required release checksums.")
-    validation = json.loads((directory / "VALIDATION.json").read_text(encoding="utf-8"))
+    validation = json.loads((directory / validation_name).read_text(encoding="utf-8"))
     rows = validation.get("patches", [])
     if validation.get("manifest_sha256") != sha256_file(manifests[0]) or len(rows) != len(expected):
         raise PatchError("Validation report does not match this manifest.")

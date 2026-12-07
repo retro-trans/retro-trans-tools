@@ -574,6 +574,11 @@
           "platform": "PS3",
           "kind": "project",
           "id": "srw-z3-tengoku-ps3"
+        },
+        {
+          "platform": "PS3",
+          "kind": "title-id",
+          "id": "BLJS10299"
         }
       ]
     },

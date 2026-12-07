@@ -887,6 +887,180 @@
       }
     },
     {
+      "repo": "retro-trans/Apathy-Narugami",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "apathy-narugami",
+        "game_name": "Apathy: The Seven Mysteries of Narugami Academy",
+        "platform": "PC",
+        "version": "0.8.0",
+        "source_commit": "7c945aa22869e6346237d48689d4bd00aa63eae7",
+        "schema_version": 2,
+        "patches": [
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Apathy_7.exe.xdelta",
+            "edition": "Steam build 16005302 / Apathy_7.exe",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "exe",
+            "target_format": "exe",
+            "source_sha256": "e05c28d59585dfd921435df5207ec6c2915562a57d79edee9048d6875b801dac",
+            "source_bytes": 5063168,
+            "target_sha256": "a52d6145696306ff17f67c57e44d1b4d7d2a266aeb4bd96c2d6a5e44eb0d12fe",
+            "target_bytes": 5104640,
+            "patch_sha256": "31337d287006d8eaeb3efc4a9704c50bd98329e87f49a5b2e88945b1ede2f95b",
+            "patch_bytes": 3229
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Data.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Data.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "83e5a6549eb79f210244975393b00446849ac2755b6a7dc9aad9bc1ca2b785e5",
+            "source_bytes": 37973,
+            "target_sha256": "dbbb192cd3fffc92f1d0eafe07068cccf1222edc4909f44ff69d90c301cd75ff",
+            "target_bytes": 33551,
+            "patch_sha256": "eb4cc999899733a9fabbb05ce3c96fa507c55dfb479832a01c6303b65d29cf52",
+            "patch_bytes": 31141
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Font.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Font.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "46036ec410323048e88233205061c42a3caf41233608235997e1818f723bb372",
+            "source_bytes": 1637332,
+            "target_sha256": "7d9897b3c1f2cbda14d9de38cc9bb22fa3dc88adeeaa94fb474f9ff3b86939d1",
+            "target_bytes": 1654354,
+            "patch_sha256": "73160eb7cfd4f900c6a28a5c9db3c15bc27e1b0ffeb4423c9c4128ec4a824f65",
+            "patch_bytes": 47893
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Image_2.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Image_2.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "e2e42f4686c123db56105c57eba8deeca34273ef5c46b71473aaf648d7e496b6",
+            "source_bytes": 681166712,
+            "target_sha256": "a14787425450ebe37c96dc60dfd54d07fc6189dc16d59b7432b98c749ae3ff77",
+            "target_bytes": 681235409,
+            "patch_sha256": "a77788ff1ee1e0acc1ba74dd1b2f011795d09db232919c0a0c4e5e1b3e619b6a",
+            "patch_bytes": 11298224
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Movie.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Movie.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "d07f292a99e075096622c67af255d3b3919e8764b95e5b46f6f29586bf513b78",
+            "source_bytes": 9505041,
+            "target_sha256": "190eb632ee4b6914112a0f5236240e2e933000278a62517c2f7945f706da9477",
+            "target_bytes": 12122385,
+            "patch_sha256": "e067729fa1f56cee5f765d07eddb781e8977f3e4a4447d738c115df29dbbf9bd",
+            "patch_bytes": 5006477
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Script.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Script.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "a8ba256e0ed002970cc9775c761174371c5ee56c6311896e11b83c0625372dc9",
+            "source_bytes": 5878348,
+            "target_sha256": "8fd320344bd4bd48d38034ffba8d340682cc6a1a010f2a2f8e5bddbe1fb6dad7",
+            "target_bytes": 6150966,
+            "patch_sha256": "0915834b97dfdafead761682250fe2fbe61d0f7e36a1d20389a5993f64c4d86b",
+            "patch_bytes": 2464041
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-UI.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/UI.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "55ec5f90fcdac131f82c854a0ef227fd20fd21ce722c802527a8bbcf5bb5e34f",
+            "source_bytes": 10209833,
+            "target_sha256": "089beea6ffabdd9f02d13167603535fc7ec94d57a6db030cb761b3cb8723f959",
+            "target_bytes": 9664174,
+            "patch_sha256": "1d0e8298c0c3b2dc1fbff9f71c69b52e5fc60e440bac426bdd04e6df041ad596",
+            "patch_bytes": 8498884
+          }
+        ],
+        "verification_assets": "automatic",
+        "package_ids": [
+          {
+            "platform": "PC",
+            "kind": "steam-app-id",
+            "id": "2939490"
+          }
+        ],
+        "solutions": [
+          {
+            "id": "narugami-steam-english",
+            "name": "Seven verified English files for Steam",
+            "edition": "Steam build 16005302",
+            "language": "en",
+            "files": [
+              {
+                "edition": "Steam build 16005302 / Apathy_7.exe",
+                "output_name": "Apathy_7.exe"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Data.pak",
+                "output_name": "Data.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Font.pak",
+                "output_name": "Font.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Image_2.pak",
+                "output_name": "Image_2.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Movie.pak",
+                "output_name": "Movie.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Script.pak",
+                "output_name": "Script.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/UI.pak",
+                "output_name": "UI.pak",
+                "directory": "DataPack"
+              }
+            ]
+          }
+        ],
+        "min_app_version": "0.5.28"
+      },
+      "assets": {
+        "Narugami-Steam-original-to-v0.8.0-Apathy_7.exe.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Apathy_7.exe.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Data.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Data.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Font.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Font.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Image_2.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Image_2.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Movie.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Movie.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Script.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Script.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-UI.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-UI.pak.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Bounty-Sword-Double-Edge",
       "tag": "v0.3.19",
       "manifest": {

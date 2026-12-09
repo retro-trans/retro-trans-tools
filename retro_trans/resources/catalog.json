@@ -7853,6 +7853,95 @@
     },
     {
       "repo": "retro-trans/SRW-Z3",
+      "tag": "v0.9.10",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "srw-z3-jigoku-ps3",
+        "game_name": "Super Robot Taisen Z3: Jigoku-hen (PS3)",
+        "platform": "PS3",
+        "version": "0.9.10",
+        "application_version": "01.02",
+        "prerelease": false,
+        "patches": [
+          {
+            "patch": "SRW-Z3-PS3-English-0.9.10-from-original.xdelta",
+            "edition": "jp-bljs10256",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "1b45cdd1651b98fe24b544223488289790ae87d5f82f1db272285fb4e4dffa89",
+            "source_bytes": 4431872000,
+            "target_sha256": "2d5188a56ce9e1ea4d35413c2eb0f85645a81190d96f4ac1438963622956af61",
+            "target_bytes": 5057871872,
+            "patch_sha256": "6a65968dde9fa73151f938d64e6107263b0cb4452cf46073d31b1f5045890aa2",
+            "patch_bytes": 155368187
+          },
+          {
+            "patch": "SRW-Z3-PS3-English-0.9.9-to-0.9.10.xdelta",
+            "edition": "jp-bljs10256",
+            "language": "en",
+            "source_version": "0.9.9",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "e7b222a2c8973bf7837ff0594782fbe66f6e709d2bfdb12dfd5e13d1278b52da",
+            "source_bytes": 5045354496,
+            "target_sha256": "2d5188a56ce9e1ea4d35413c2eb0f85645a81190d96f4ac1438963622956af61",
+            "target_bytes": 5057871872,
+            "patch_sha256": "a95277dace959ff9062020274913c4a0b0dd35a5dd577691ef8af142a2127689",
+            "patch_bytes": 25537021
+          }
+        ],
+        "source_commit": "2d2566d070f0129765a540f2be6a44f668069224",
+        "public_tag_commit": "4da86b0bac2a664d97d3cd969ef734f2485a92fd",
+        "shared_content": {
+          "schema": 1,
+          "language": "en",
+          "sha256": "3fe0757c6b67ee6105485ce8412598b9c541739e5e05c126982b86b89893f0a9",
+          "file_count": 1347
+        },
+        "package_ids": [
+          {
+            "platform": "PS3",
+            "kind": "title-id",
+            "id": "BLJS10256"
+          }
+        ],
+        "translation_source_manifest_sha256": "56065186526646abcd7a2b4a4abd7723231d5cafbe41383171d8a8dbd50e5a3e"
+      },
+      "assets": {
+        "SRW-Z3-PS3-English-0.9.10-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/SRW-Z3-PS3-English-0.9.10-from-original.xdelta",
+        "SRW-Z3-PS3-English-0.9.9-to-0.9.10.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/SRW-Z3-PS3-English-0.9.9-to-0.9.10.xdelta"
+      },
+      "vita_repatch": {
+        "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/VITA-REPATCH.json",
+        "bytes": 59353,
+        "sha256": "3a4b4d6d1390cbf849e493ab6f8e4c25d5eba815a08bb28c07e6d6896ab3ae30",
+        "title_id": "PCSG00264",
+        "app_version": "01.00",
+        "build": "0.9.10"
+      },
+      "ps3_dlc": {
+        "profile": {
+          "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/PS3-DLC.json",
+          "bytes": 16448,
+          "sha256": "b1e6810aff635b045abcf4c503dd985726e3ebd6b51ee9fb970e7f8ac10c6cdc"
+        },
+        "archive": {
+          "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/SRW-Z3-v0.9.10-PS3-DLC-patches.zip",
+          "bytes": 2308100,
+          "sha256": "3f8ec853af15f66945ce4cd7866a2548c3a32ae12facdb7756fc56f5ba4184d3"
+        }
+      },
+      "vita_archive": {
+        "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/SRW-Z3-v0.9.10-Vita-rePatch-patches.zip",
+        "bytes": 16299990,
+        "sha256": "5c4bbe8186246858208ef1344685391ed5d1af47ec921f5ba67875d03cd8f3a5"
+      },
+      "vita_min_app_version": "0.5.16"
+    },
+    {
+      "repo": "retro-trans/SRW-Z3",
       "tag": "v0.9.2",
       "manifest": {
         "game_id": "srw-z3-jigoku-ps3",

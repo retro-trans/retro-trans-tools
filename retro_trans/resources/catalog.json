@@ -3294,6 +3294,20 @@
             "target_bytes": 3531116544,
             "patch_sha256": "0072ae681c054944d6dc2e87560c68264c6765fb3adb678be7e9709e0dc8d1be",
             "patch_bytes": 109787526
+          },
+          {
+            "patch": "Kengo3-English-v0.8.0-to-v0.8.1.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.8.0",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "05c3ba0812e347da719474b3e0bd1108937f03a6941e58fcad2777d78315c843",
+            "source_bytes": 3531116544,
+            "target_sha256": "efa1fa15e72a722256b71b4c0b3e5fe1b57202d22c13446daec2862fe6b687a2",
+            "target_bytes": 3531116544,
+            "patch_sha256": "3f726037d6d7d42760d09599441ea227368ee008b5ff9fa49d02f962b566be40",
+            "patch_bytes": 20249
           }
         ],
         "package_ids": [
@@ -3305,7 +3319,8 @@
         ]
       },
       "assets": {
-        "Kengo3-English-v0.8.1.xdelta": "https://github.com/retro-trans/Kengo-3/releases/download/v0.8.1/Kengo3-English-v0.8.1.xdelta"
+        "Kengo3-English-v0.8.1.xdelta": "https://github.com/retro-trans/Kengo-3/releases/download/v0.8.1/Kengo3-English-v0.8.1.xdelta",
+        "Kengo3-English-v0.8.0-to-v0.8.1.xdelta": "https://github.com/retro-trans/Kengo-3/releases/download/v0.8.1/Kengo3-English-v0.8.0-to-v0.8.1.xdelta"
       }
     },
     {

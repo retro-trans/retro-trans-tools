@@ -3271,6 +3271,44 @@
       }
     },
     {
+      "repo": "retro-trans/Kengo-3",
+      "tag": "v0.8.1",
+      "manifest": {
+        "game_id": "kengo-3",
+        "game_name": "Kengo 3",
+        "platform": "PS2",
+        "version": "0.8.1",
+        "source_commit": "3afec18961a1191128599762c6e4722bf0f0e9a4",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Kengo3-English-v0.8.1.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "81404c00f2f493f7b17b0af5970f96746ff209d07bb74c7593a1e6552187d784",
+            "source_bytes": 3528556544,
+            "target_sha256": "efa1fa15e72a722256b71b4c0b3e5fe1b57202d22c13446daec2862fe6b687a2",
+            "target_bytes": 3531116544,
+            "patch_sha256": "0072ae681c054944d6dc2e87560c68264c6765fb3adb678be7e9709e0dc8d1be",
+            "patch_bytes": 109787526
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SLPM-65700"
+          }
+        ]
+      },
+      "assets": {
+        "Kengo3-English-v0.8.1.xdelta": "https://github.com/retro-trans/Kengo-3/releases/download/v0.8.1/Kengo3-English-v0.8.1.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Lost-Heroes",
       "tag": "v0.1.12",
       "manifest": {

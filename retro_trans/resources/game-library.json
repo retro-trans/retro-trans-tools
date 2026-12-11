@@ -233,6 +233,18 @@
       ]
     },
     {
+      "game_id": "gundam-battlefield-record",
+      "name": "Mobile Suit Gundam Battlefield Record U.C. 0081",
+      "repo": "retro-trans/Gundam-Battlefield-Record",
+      "package_ids": [
+        {
+          "platform": "PS3",
+          "kind": "title-id",
+          "id": "BLJS10050"
+        }
+      ]
+    },
+    {
       "game_id": "gundam-climax-uc",
       "name": "Mobile Suit Gundam: Climax U.C.",
       "repo": "retro-trans/Gundam-Climax-UC",

@@ -2860,6 +2860,62 @@
       }
     },
     {
+      "repo": "retro-trans/Gundam-Battlefield-Record",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gundam-battlefield-record",
+        "game_name": "Mobile Suit Gundam Battlefield Record U.C. 0081",
+        "platform": "PS3",
+        "version": "0.8.0",
+        "source_commit": "252b6eb7950287e15e4b4a29b1f4631579477c77",
+        "package_ids": [
+          {
+            "platform": "PS3",
+            "kind": "title-id",
+            "id": "BLJS10050"
+          }
+        ],
+        "source_build": "0.1.53",
+        "patches": [
+          {
+            "patch": "Gundam-Battlefield-Record-English-v0.8.0-RPCS3.xdelta",
+            "edition": "BLJS-10050 (RPCS3)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_bytes": 11612782592,
+            "source_sha256": "d7a374cba3f358d4645eaff6af4c8285a802e34a6758190f8eff8928b94c0b35",
+            "source_sha1": "b42e5ea09ab2e98d602a47e6303a260d8c48847a",
+            "target_bytes": 12087853056,
+            "target_sha256": "da47b97210baf4196a2cdc34e284bdc5849b6dcd0ab1518490c011c8322ccf6a",
+            "patch_sha256": "7faa002a0c04cece01b03ffa093aaf6dc783899e346bf6f5131c17d3637b49c4",
+            "patch_bytes": 158407242
+          },
+          {
+            "patch": "Gundam-Battlefield-Record-English-v0.8.0-PS3-fSELF.xdelta",
+            "edition": "BLJS-10050 (PS3 fSELF test)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_bytes": 11612782592,
+            "source_sha256": "d7a374cba3f358d4645eaff6af4c8285a802e34a6758190f8eff8928b94c0b35",
+            "source_sha1": "b42e5ea09ab2e98d602a47e6303a260d8c48847a",
+            "target_bytes": 12087853056,
+            "target_sha256": "aac52c55e0a7e6b99dc3c0c194d9e4fe16f1dbe765b228d6ae08a22ba684aef6",
+            "patch_sha256": "e50948bd7d435b548d49ad0d106fe044289a03f41bf34fa2fc9675ce96c9eb1c",
+            "patch_bytes": 158407246
+          }
+        ]
+      },
+      "assets": {
+        "Gundam-Battlefield-Record-English-v0.8.0-RPCS3.xdelta": "https://github.com/retro-trans/Gundam-Battlefield-Record/releases/download/v0.8.0/Gundam-Battlefield-Record-English-v0.8.0-RPCS3.xdelta",
+        "Gundam-Battlefield-Record-English-v0.8.0-PS3-fSELF.xdelta": "https://github.com/retro-trans/Gundam-Battlefield-Record/releases/download/v0.8.0/Gundam-Battlefield-Record-English-v0.8.0-PS3-fSELF.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gundam-Climax-UC",
       "tag": "v0.8.0",
       "manifest": {

@@ -7726,6 +7726,63 @@
       }
     },
     {
+      "repo": "retro-trans/SRW-Z-Special-Disc",
+      "tag": "v0.9.0",
+      "manifest": {
+        "game_id": "srw-z-special-disc",
+        "game_name": "Super Robot Taisen Z Special Disc",
+        "platform": "PS2",
+        "version": "0.9.0",
+        "source_commit": "e8020c4fefae96cc4de8798954f09864aeb4ae6f",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "SRWZ-SP-English-v0.9.0.xdelta",
+            "edition": "Japan (SLPS-25920)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "c3bd8c1af4e411e5ab2ae2d4be877170b6ab1ea9b51fa62bc0b91a51ba1a2952",
+            "source_bytes": 3791781888,
+            "target_sha256": "d6f89d23a7956b56aac16464eb77b8f07bf2475c4f315b7f63c0535758544244",
+            "target_bytes": 3791781888,
+            "patch_sha256": "46ed1170cc069b0756b469d0d4d664b5d620a3a169aa8a4f69fcd7a24b498976",
+            "patch_bytes": 46622612,
+            "source_sha1": "e1e484ff65688313b6acaea117b115d7ba6bfbc4",
+            "target_sha1": "bfdbd7effa95bbc56781882be121e4e20bef92a6"
+          },
+          {
+            "patch": "SRWZ-SP-English-v0.3.20-to-v0.9.0.xdelta",
+            "edition": "Japan (SLPS-25920)",
+            "language": "en",
+            "source_version": "0.3.20",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "414c0228a9bf23caeeb697aacda6cf69a9bfc95d2fb88dc6ab0a2b31309053f6",
+            "source_bytes": 3791781888,
+            "target_sha256": "d6f89d23a7956b56aac16464eb77b8f07bf2475c4f315b7f63c0535758544244",
+            "target_bytes": 3791781888,
+            "patch_sha256": "59c33ef658ad523120967f2814f6ae09b0ddfd4d7cfa90fc7dafc76a9d26e35c",
+            "patch_bytes": 24007254,
+            "source_sha1": "0794ecd0543c512458514af62e6cd6269a8be23c",
+            "target_sha1": "bfdbd7effa95bbc56781882be121e4e20bef92a6"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-z-special-disc"
+          }
+        ]
+      },
+      "assets": {
+        "SRWZ-SP-English-v0.9.0.xdelta": "https://github.com/retro-trans/SRW-Z-Special-Disc/releases/download/v0.9.0/SRWZ-SP-English-v0.9.0.xdelta",
+        "SRWZ-SP-English-v0.3.20-to-v0.9.0.xdelta": "https://github.com/retro-trans/SRW-Z-Special-Disc/releases/download/v0.9.0/SRWZ-SP-English-v0.3.20-to-v0.9.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-Z3",
       "tag": "v0.6.21",
       "manifest": {

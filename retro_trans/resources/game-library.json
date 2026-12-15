@@ -732,6 +732,18 @@
       ]
     },
     {
+      "game_id": "winning-post-7-2013",
+      "name": "Winning Post 7 2013",
+      "repo": "retro-trans/Winning-Post-7-2013",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "NPJH50747"
+        }
+      ]
+    },
+    {
       "game_id": "wizardry-perfect-pack",
       "name": "Wizardry Perfect Pack: Prisoners of the Lost City",
       "repo": "retro-trans/Wizardry-Perfect-Pack",
@@ -752,18 +764,6 @@
           "platform": "Windows PC",
           "kind": "project",
           "id": "cross-hermit"
-        }
-      ]
-    },
-    {
-      "game_id": "winning-post-7-2013",
-      "name": "Winning Post 7 2013",
-      "repo": "retro-trans/Winning-Post-7-2013",
-      "package_ids": [
-        {
-          "platform": "PSP",
-          "kind": "disc-id",
-          "id": "NPJH50747"
         }
       ]
     }

@@ -11281,6 +11281,44 @@
       }
     },
     {
+      "repo": "retro-trans/Winning-Post-7-2013",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "winning-post-7-2013",
+        "game_name": "Winning Post 7 2013",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "902f54a9002089cc643e1063e18def8e3f631fc5",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Winning-Post-7-2013-English-v0.8.0-PPSSPP-HD.xdelta",
+            "edition": "Japan v1.02 (NPJH50747) PPSSPP HD",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "ceb972e02db46b2ddcecfac94061ce637d648502c78ecec5c896cc2f6df0d106",
+            "source_bytes": 1358626816,
+            "target_sha256": "6c8b2ab62a6e4c0c7dc5df802b83cd52a521b169166be7cba815e7942545f362",
+            "target_bytes": 1400006656,
+            "patch_sha256": "5bb0cd9468713faecf4e3e4e4ea2a722526a5ed2cf44e94a9d1fb6cbc53c4f93",
+            "patch_bytes": 12898159
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "NPJH50747"
+          }
+        ]
+      },
+      "assets": {
+        "Winning-Post-7-2013-English-v0.8.0-PPSSPP-HD.xdelta": "https://github.com/retro-trans/Winning-Post-7-2013/releases/download/v0.8.0/Winning-Post-7-2013-English-v0.8.0-PPSSPP-HD.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Wizardry-Perfect-Pack",
       "tag": "v0.1.11",
       "manifest": {

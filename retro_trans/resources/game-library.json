@@ -766,6 +766,18 @@
           "id": "cross-hermit"
         }
       ]
+    },
+    {
+      "game_id": "gunparade-orchestra-white-chapter",
+      "name": "Gunparade Orchestra White Chapter",
+      "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SCPS-15104"
+        }
+      ]
     }
   ],
   "vita_releases": [

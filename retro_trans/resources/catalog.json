@@ -3237,6 +3237,59 @@
       }
     },
     {
+      "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
+      "tag": "v0.8.2",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gunparade-orchestra-white-chapter",
+        "game_name": "Gunparade Orchestra White Chapter",
+        "platform": "PS2",
+        "version": "0.8.2",
+        "source_commit": "7d506c2c9fe99c17a402c9099ef4e5d3a92ba664",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SCPS-15104"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "GPO-White-v0.8.2.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "20799c6442b488670798abe882c4250a17dcd51f8cfb94c98848ecfa74a6a096",
+            "source_bytes": 2468544512,
+            "target_sha256": "dc07813063cbbbf9dba6a88b76f72e78c10b85df250dfc0d3de0ba3f441f2dd8",
+            "target_bytes": 2468544512,
+            "patch_sha256": "5188f0f480ad198424c6378acb0e989575e3df605af556446a9260b3deb88a12",
+            "patch_bytes": 8631906
+          },
+          {
+            "patch": "GPO-White-v0.8.1-to-v0.8.2.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "0.8.1",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "1f6aeb69d5934f32104c284665d51d183702a7cc8eba67a778727f6583b475ed",
+            "source_bytes": 2468544512,
+            "target_sha256": "dc07813063cbbbf9dba6a88b76f72e78c10b85df250dfc0d3de0ba3f441f2dd8",
+            "target_bytes": 2468544512,
+            "patch_sha256": "a3812dce55395215028b529ba917e420a3a8fe0d4f52e8f880e76e4e0627c1c3",
+            "patch_bytes": 8733
+          }
+        ]
+      },
+      "assets": {
+        "GPO-White-v0.8.2.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.2/GPO-White-v0.8.2.xdelta",
+        "GPO-White-v0.8.1-to-v0.8.2.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.2/GPO-White-v0.8.1-to-v0.8.2.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Heroes-Phantasia",
       "tag": "v0.1.45",
       "manifest": {

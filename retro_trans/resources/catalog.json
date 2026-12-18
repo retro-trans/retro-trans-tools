@@ -1748,6 +1748,59 @@
       }
     },
     {
+      "repo": "retro-trans/Elminage-II",
+      "tag": "v0.8.5",
+      "manifest": {
+        "game_id": "elminage-ii",
+        "game_name": "Elminage II",
+        "platform": "PSP",
+        "version": "0.8.5",
+        "source_commit": "42bba37a2a516f85a5da0a9ec572bc208a0103fa",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Elminage2-English-v0.8.5.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "c65bc955dc92d447efa6633dc6356937487b433635a5d4abf4b63c98ec98d4f9",
+            "source_bytes": 536608768,
+            "target_sha256": "008151b3ab10fe8c3d4b512241d3d5c0aaed6a17102694d1e3ff3273b57b01d7",
+            "target_bytes": 550746112,
+            "patch_sha256": "5e0bdc7d3f8eba6eefda77a099ffa3e19a92f304e4e97d3297b5219231233e92",
+            "patch_bytes": 12238914
+          },
+          {
+            "patch": "Elminage2-English-v0.8.3-to-v0.8.5.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.8.3",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "2f8664ea9a2c51bed51b4cbf7dd334c51db61469ce47dc633fdaf292a07c4479",
+            "source_bytes": 550746112,
+            "target_sha256": "008151b3ab10fe8c3d4b512241d3d5c0aaed6a17102694d1e3ff3273b57b01d7",
+            "target_bytes": 550746112,
+            "patch_sha256": "bcd54217e5c638ae6de8f4741bb450633bf80ac102f9ab119a06d526e4415ccf",
+            "patch_bytes": 2225
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJM-05488"
+          }
+        ]
+      },
+      "assets": {
+        "Elminage2-English-v0.8.5.xdelta": "https://github.com/retro-trans/Elminage-II/releases/download/v0.8.5/Elminage2-English-v0.8.5.xdelta",
+        "Elminage2-English-v0.8.3-to-v0.8.5.xdelta": "https://github.com/retro-trans/Elminage-II/releases/download/v0.8.5/Elminage2-English-v0.8.3-to-v0.8.5.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Elminage-III",
       "tag": "v0.8.0",
       "manifest": {

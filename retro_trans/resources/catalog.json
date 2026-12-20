@@ -12407,6 +12407,152 @@
         "Rayblade-English-v0.7.51.dcp": "https://github.com/retro-trans/Seireiki-Rayblade/releases/download/v0.7.51/Rayblade-English-v0.7.51.dcp",
         "Rayblade-English-v0.7.50-to-v0.7.51-upgrade.dcp": "https://github.com/retro-trans/Seireiki-Rayblade/releases/download/v0.7.51/Rayblade-English-v0.7.50-to-v0.7.51-upgrade.dcp"
       }
+    },
+    {
+      "repo": "retro-trans/Seireiki-Rayblade",
+      "tag": "v0.7.56",
+      "manifest": {
+        "schema_version": 1,
+        "format": "DCP",
+        "game_id": "seireiki-rayblade",
+        "game_name": "Seireiki Rayblade",
+        "platform": "Dreamcast",
+        "language": "en",
+        "version": "0.7.56",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "149ba777d6f9d733fe6ac03ee510a9480cb34369",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "project",
+            "id": "seireiki-rayblade"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "Rayblade-English-v0.7.56.dcp",
+            "bytes": 4622779,
+            "sha256": "567e6a1b6e0611d23d9acf7853d4ddc56fbf7fb34c29f04f3f6985f4138d5441",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "seireiki-rayblade",
+              "game_name": "Seireiki Rayblade",
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.7.56",
+              "version": "0.7.56",
+              "source_tree_sha256": "81addd42981923ba95636d06e912598b61f275069082cef62938add7d0416db3",
+              "target_tree_sha256": "6879490c8da3ebfdef3595861971b65d2672d5070900c7a3bb8ff3b8f2baf1fd",
+              "bootsector_invariant_sha256": "05aadce6ab93f677cb121cbb1c7135d34ef516848976e66d4fdad81597148853",
+              "game_files": 140,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "upstream_commit": "8b352f959bcc56ab39174c9e311b7ab7f0d522a2",
+              "font": "Original Skies Native 1x only",
+              "diagnostic": false,
+              "public_release": true,
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "project",
+                  "id": "seireiki-rayblade"
+                }
+              ],
+              "hardware_result": "The project owner confirmed the 0.7.56 ranged attack fix on Dreamcast. Individual test cases were not itemized.",
+              "known_issues": [
+                "Stage 9 CG issue #5, Chapter 6 save label overlap and one unidentified room tag.",
+                "503 held story rows, independent proofreading, full routes and extended sessions remain open."
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "7b1aa484d8182e4cde8df5e9d7027d15e653528948c1c4ad5f62e940124f2664"
+              },
+              {
+                "bytes": 2389632,
+                "sha256": "4e62562304cd5995cf525d0edead622f1286195d43dc9ba613a443d57536474b"
+              },
+              {
+                "bytes": 26535264,
+                "sha256": "6513b0292f67ddf25ae53db6157deabce46c0bc1abc5dd261b5884ce2a242886"
+              },
+              {
+                "bytes": 2036832,
+                "sha256": "0f417136fb40bb897fd90c7185312133bbba5c94f1e99f8ec3739bb9909eadfa"
+              },
+              {
+                "bytes": 1157188704,
+                "sha256": "b8a0c55de28b1a486183ba11da0677ccb30c48d98d13a02bab636a8022b2841d"
+              }
+            ]
+          },
+          {
+            "patch": "Rayblade-English-v0.7.51-to-v0.7.56-upgrade.dcp",
+            "bytes": 14626,
+            "sha256": "ce7863825f9e7a5d2d33b1f0ad2bca3c8472d3faadc7ec605e8e8efb753e974c",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "seireiki-rayblade",
+              "game_name": "Seireiki Rayblade",
+              "disc": 1,
+              "source_version": "0.7.51",
+              "target_version": "0.7.56",
+              "version": "0.7.56",
+              "source_tree_sha256": "4d5dffb17075eb5aa8685e93119de8609395b8ec0d02def89c92e022b28b1d4f",
+              "target_tree_sha256": "6879490c8da3ebfdef3595861971b65d2672d5070900c7a3bb8ff3b8f2baf1fd",
+              "bootsector_invariant_sha256": "05aadce6ab93f677cb121cbb1c7135d34ef516848976e66d4fdad81597148853",
+              "game_files": 140,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "upstream_commit": "8b352f959bcc56ab39174c9e311b7ab7f0d522a2",
+              "font": "Original Skies Native 1x only",
+              "diagnostic": false,
+              "public_release": true,
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "project",
+                  "id": "seireiki-rayblade"
+                }
+              ],
+              "hardware_result": "The project owner confirmed the 0.7.56 ranged attack fix on Dreamcast. Individual test cases were not itemized.",
+              "known_issues": [
+                "Stage 9 CG issue #5, Chapter 6 save label overlap and one unidentified room tag.",
+                "503 held story rows, independent proofreading, full routes and extended sessions remain open."
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "7b1aa484d8182e4cde8df5e9d7027d15e653528948c1c4ad5f62e940124f2664"
+              },
+              {
+                "bytes": 2036832,
+                "sha256": "6048a4e8afe13531b53581b879be8f157687f64d590bfaced522a8908d2b2d50"
+              },
+              {
+                "bytes": 26497632,
+                "sha256": "3a2c0de1e9425ac747016dba54cfe9fdee579ca8c43b78fb4ebad348b408cd7c"
+              },
+              {
+                "bytes": 1860432,
+                "sha256": "66de529d83c27de27f54a54b41487e04cff061b2d19269da51f7682893f15fdf"
+              },
+              {
+                "bytes": 1156697136,
+                "sha256": "03b4e7e5b1f166c545252b60633efcdd18185033d98f5a3b9f02bd1008948dc1"
+              }
+            ]
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "26f5ffa4c583f946a6a54c1ab74c9cb4742189231a36cc74f99afd61a55a0bce",
+      "assets": {
+        "Rayblade-English-v0.7.56.dcp": "https://github.com/retro-trans/Seireiki-Rayblade/releases/download/v0.7.56/Rayblade-English-v0.7.56.dcp",
+        "Rayblade-English-v0.7.51-to-v0.7.56-upgrade.dcp": "https://github.com/retro-trans/Seireiki-Rayblade/releases/download/v0.7.56/Rayblade-English-v0.7.51-to-v0.7.56-upgrade.dcp"
+      }
     }
   ],
   "withdrawn_releases": [

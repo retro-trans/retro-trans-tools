@@ -221,18 +221,6 @@
       ]
     },
     {
-      "game_id": "es",
-      "name": "es",
-      "repo": "retro-trans/es",
-      "package_ids": [
-        {
-          "platform": "Dreamcast",
-          "kind": "product-id",
-          "id": "T45501M"
-        }
-      ]
-    },
-    {
       "game_id": "gakkou-de-atta-kowai-hanashi-s",
       "name": "Gakkou de Atta Kowai Hanashi S",
       "repo": "retro-trans/Gakkou-de-Atta-Kowai-Hanashi-S",
@@ -800,6 +788,18 @@
           "platform": "Windows PC",
           "kind": "project",
           "id": "cross-hermit"
+        }
+      ]
+    },
+    {
+      "game_id": "es",
+      "name": "es",
+      "repo": "retro-trans/es",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "product-id",
+          "id": "T45501M"
         }
       ]
     }

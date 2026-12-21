@@ -778,6 +778,18 @@
           "id": "cross-hermit"
         }
       ]
+    },
+    {
+      "game_id": "assault-suits-valken-2",
+      "name": "Assault Suits Valken 2",
+      "repo": "retro-trans/Assault-Suits-Valken-2",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00854"
+        }
+      ]
     }
   ],
   "vita_releases": [

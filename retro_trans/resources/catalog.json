@@ -8065,6 +8065,107 @@
       }
     },
     {
+      "repo": "retro-trans/SRW-Z",
+      "tag": "v0.9.95",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "srw-z",
+        "game_name": "Super Robot Wars Z",
+        "platform": "PS2",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-z"
+          }
+        ],
+        "version": "0.9.95",
+        "source_commit": "0104eec854a7d01787d2841f89bc0a4e48251dae",
+        "patches": [
+          {
+            "patch": "SRWZ-English-v0.9.95.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "ddbedefc0061213c50928fb213a7fb277c0345f01dab7386adc0383638a78cd2",
+            "source_sha1": "e8dbe37e88afe8f82d48889b0775274ccde3cf99",
+            "source_bytes": 3758358528,
+            "target_sha256": "efdd65ab103908d45da0d0c3f245e0ff34756a4d4ba73c1a051de8cdb3174f08",
+            "target_sha1": "8dc788843cbee2e42e59bff542032f57f4a69849",
+            "target_bytes": 3763404800,
+            "patch_sha256": "80d3ffabdc36cfb62612669aa1beb3aef2a1fef61d57128c0efc1d35bfb06321",
+            "patch_bytes": 192976869
+          },
+          {
+            "patch": "SRWZ-English-v0.9.94-to-v0.9.95.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.9.94",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "fa4c7765bef044bc3c13af31a8949c6b838e1ec752290c05323a2d609b2e74c8",
+            "source_sha1": "36144aa5dbb614232972d732b0824e9f76a2d91f",
+            "source_bytes": 3763404800,
+            "target_sha256": "efdd65ab103908d45da0d0c3f245e0ff34756a4d4ba73c1a051de8cdb3174f08",
+            "target_sha1": "8dc788843cbee2e42e59bff542032f57f4a69849",
+            "target_bytes": 3763404800,
+            "patch_sha256": "2f16ef57c1f0dd2500f283f67b613fbe9e8fbeb6deff75006cc5739c2ca2e20e",
+            "patch_bytes": 228510
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.95.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "950e2759d0d7482387d97d6df31325d9e352097a23e0bb4724073d1538d8cf77",
+            "source_sha1": "2ebadb5c8fa764135206eaec2044ea5482dd4d6b",
+            "source_bytes": 3755081728,
+            "target_sha256": "e62ab124825ebb6419d754154b7fa33eced00a2e151639e8fc068b94d369df90",
+            "target_sha1": "903fded7b2f5873f3ac7f834422b05355efb9279",
+            "target_bytes": 3760525312,
+            "patch_sha256": "bc496dc771e3cd31aa32291d389edae678e97b0ed14581cd48324768cc72fce0",
+            "patch_bytes": 190545535
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.94-to-v0.9.95.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "0.9.94",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "e7d6681f188818ddad8d4f83c54086f9aba453388e4491a754896d354d138814",
+            "source_sha1": "60913cf90badca03de30e1d7c5f797f95875bec1",
+            "source_bytes": 3760525312,
+            "target_sha256": "e62ab124825ebb6419d754154b7fa33eced00a2e151639e8fc068b94d369df90",
+            "target_sha1": "903fded7b2f5873f3ac7f834422b05355efb9279",
+            "target_bytes": 3760525312,
+            "patch_sha256": "fa0027e27ccf72ae17bad069a6b5ce78c5cf03b0de1cd263536912431ce24970",
+            "patch_bytes": 225429
+          }
+        ],
+        "build_provenance": {
+          "repository_snapshot_note": "Upstream source snapshot and locally verified Scenario Chart repair.",
+          "previous_release_manifest_sha256": "b2d900527e890942bd8e2f96efeee255f91fe0b8c39a0e430691750c7a1e3de1",
+          "repair_verification_sha256": "b8092b0e7a16bcc5b6413131fc9fe16b569a4b0341e3a058bb4b1a69d1708da2",
+          "release_script_sha256": "10678024e5fea7e48f64b60eb6253fff472a0ce9ba516fc9c412cfc59333cc53",
+          "repaired_pre_stamp_sha256": {
+            "original": "b09c8f2c37fd5a6f54db562a6094a456f21a6a22fadc106de8c71eee0ac0bca6",
+            "best": "cfe4ffa0a530040cbe0a85a8e20ceee6aaddeda1d250709b4f5c94382e72a01b"
+          }
+        }
+      },
+      "assets": {
+        "SRWZ-English-v0.9.95.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.95/SRWZ-English-v0.9.95.xdelta",
+        "SRWZ-English-v0.9.94-to-v0.9.95.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.95/SRWZ-English-v0.9.94-to-v0.9.95.xdelta",
+        "SRWZ-English-Best-v0.9.95.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.95/SRWZ-English-Best-v0.9.95.xdelta",
+        "SRWZ-English-Best-v0.9.94-to-v0.9.95.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.95/SRWZ-English-Best-v0.9.94-to-v0.9.95.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-Z-Special-Disc",
       "tag": "v0.3.0",
       "manifest": {

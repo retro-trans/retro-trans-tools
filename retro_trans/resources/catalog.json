@@ -1061,6 +1061,103 @@
       }
     },
     {
+      "repo": "retro-trans/Assault-Suits-Valken-2",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "assault-suits-valken-2",
+        "game_name": "Assault Suits Valken 2",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "4d2ee9b97328241ffd7ea56e1691663853009b4e",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "AssaultSuitsValken2-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "49daf70182b06aae51d4f927bb2df4a1738e3fdbaffb4e8d67bbb20cc942cc76",
+            "source_bytes": 416849664,
+            "target_sha256": "a36bd82a41d8d8b5ffd5e56464922bcc487b826fb9e26ffb677b1cb9159a5e56",
+            "target_bytes": 416849664,
+            "patch_sha256": "4f483e367b703508a1234206bdbf35c9f896c8b9d6a0d01d846e1751507c05ea",
+            "patch_bytes": 37147889,
+            "source_sha1": "69be46529c17a398e8d64a7d4fe0def2959d8329",
+            "target_sha1": "ed3a56fb7b55503ec59622237f8e2e5a5812b766"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00854"
+          }
+        ]
+      },
+      "assets": {
+        "AssaultSuitsValken2-English-v0.8.0.xdelta": "https://github.com/retro-trans/Assault-Suits-Valken-2/releases/download/v0.8.0/AssaultSuitsValken2-English-v0.8.0.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Assault-Suits-Valken-2",
+      "tag": "v0.8.4",
+      "manifest": {
+        "game_id": "assault-suits-valken-2",
+        "game_name": "Assault Suits Valken 2",
+        "platform": "PS1",
+        "version": "0.8.4",
+        "source_commit": "f9757886f22b39037bab0c7bf223e14d8d18610d",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "AssaultSuitsValken2-English-v0.8.0-to-v0.8.4.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.8.0",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "a36bd82a41d8d8b5ffd5e56464922bcc487b826fb9e26ffb677b1cb9159a5e56",
+            "source_bytes": 416849664,
+            "target_sha256": "4c6ab53c1270d7fbe12dbd19b8861a32aa2a87c2410bc9f002c0b402709f48aa",
+            "target_bytes": 416849664,
+            "patch_sha256": "d054f2f839c0cf472a5ab0329f37123bd623fe3a30c02e5f7ed33ae3c3b15f31",
+            "patch_bytes": 2172,
+            "source_sha1": "ed3a56fb7b55503ec59622237f8e2e5a5812b766",
+            "target_sha1": "a60338c784004f565d6453b42cc26d970a651a78"
+          },
+          {
+            "patch": "AssaultSuitsValken2-English-v0.8.4.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "49daf70182b06aae51d4f927bb2df4a1738e3fdbaffb4e8d67bbb20cc942cc76",
+            "source_bytes": 416849664,
+            "target_sha256": "4c6ab53c1270d7fbe12dbd19b8861a32aa2a87c2410bc9f002c0b402709f48aa",
+            "target_bytes": 416849664,
+            "patch_sha256": "0623d6ec598aee15fff3bfb50267bf0a31a7f044ff219653a16c549c1a8e39a6",
+            "patch_bytes": 37593615,
+            "source_sha1": "69be46529c17a398e8d64a7d4fe0def2959d8329",
+            "target_sha1": "a60338c784004f565d6453b42cc26d970a651a78"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00854"
+          }
+        ]
+      },
+      "assets": {
+        "AssaultSuitsValken2-English-v0.8.0-to-v0.8.4.xdelta": "https://github.com/retro-trans/Assault-Suits-Valken-2/releases/download/v0.8.4/AssaultSuitsValken2-English-v0.8.0-to-v0.8.4.xdelta",
+        "AssaultSuitsValken2-English-v0.8.4.xdelta": "https://github.com/retro-trans/Assault-Suits-Valken-2/releases/download/v0.8.4/AssaultSuitsValken2-English-v0.8.4.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Bounty-Sword-Double-Edge",
       "tag": "v0.3.19",
       "manifest": {

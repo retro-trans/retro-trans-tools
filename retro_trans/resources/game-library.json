@@ -74,6 +74,18 @@
       ]
     },
     {
+      "game_id": "assault-suits-valken-2",
+      "name": "Assault Suits Valken 2",
+      "repo": "retro-trans/Assault-Suits-Valken-2",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00854"
+        }
+      ]
+    },
+    {
       "game_id": "black-matrix-ad-dreamcast",
       "name": "Black/Matrix AD",
       "repo": "retro-trans/Black-Matrix-AD",
@@ -776,18 +788,6 @@
           "platform": "Windows PC",
           "kind": "project",
           "id": "cross-hermit"
-        }
-      ]
-    },
-    {
-      "game_id": "assault-suits-valken-2",
-      "name": "Assault Suits Valken 2",
-      "repo": "retro-trans/Assault-Suits-Valken-2",
-      "package_ids": [
-        {
-          "platform": "PS1",
-          "kind": "disc-id",
-          "id": "SLPS-00854"
         }
       ]
     }

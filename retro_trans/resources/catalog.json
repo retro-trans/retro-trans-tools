@@ -13238,6 +13238,286 @@
         "es-English-v0.5.1-Disc3.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.1/es-English-v0.5.1-Disc3.dcp",
         "es-English-v0.5.1-Disc3-from-v0.5.0.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.1/es-English-v0.5.1-Disc3-from-v0.5.0.dcp"
       }
+    },
+    {
+      "repo": "retro-trans/es",
+      "tag": "v0.5.2",
+      "manifest": {
+        "schema_version": 1,
+        "format": "DCP",
+        "game_id": "es",
+        "game_name": "es",
+        "platform": "Dreamcast",
+        "language": "en",
+        "version": "0.5.2",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "a02ca54ca7275d94089577d5aeb07dff25e147de",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T45501M"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "es-English-v0.5.2-Disc1.dcp",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.5.2",
+              "version": "0.5.2",
+              "source_tree_sha256": "62c48025ab02fa7af9de06d2c6afdf5734de2180d9b2e12dd1e94449abe995b2",
+              "target_tree_sha256": "34e5fb29c879baadd1bfd3058767d5464ab4061578eb02b52bcc29e027b81e8e",
+              "bootsector_invariant_sha256": "cbff1c210b5402f44790ae3db75e2736dae87d73a95921edd4f3e7d599ee677c",
+              "game_files": 15,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "2512a2a2c90ae0805c30cfe4d9a88833cb54696b42d76db877e684bcfd17c6c1"
+              },
+              {
+                "bytes": 3043488,
+                "sha256": "b4907896549efbe09bf54f3cf3bd3b06e70375c4ec4214bae5111e21a73d0550"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "e1fc0d1fb0ed3a1acc7ef3ded38693567ea4f6ac3e3dcaa6a3a796094db0a142"
+              }
+            ],
+            "bytes": 1553594,
+            "sha256": "0a04c4a647730e396b5dd442bff4f780c459c3cb6e7a74c1fca2a08149e22d61"
+          },
+          {
+            "patch": "es-English-v0.5.2-Disc1-from-v0.5.1.dcp",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 1,
+              "source_version": "0.5.1",
+              "target_version": "0.5.2",
+              "version": "0.5.2",
+              "source_tree_sha256": "3003d63a4db57bda14f0f0f92b3292055fca56289dcc39f6bf13c9978801ba39",
+              "target_tree_sha256": "34e5fb29c879baadd1bfd3058767d5464ab4061578eb02b52bcc29e027b81e8e",
+              "bootsector_invariant_sha256": "cbff1c210b5402f44790ae3db75e2736dae87d73a95921edd4f3e7d599ee677c",
+              "game_files": 15,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "2512a2a2c90ae0805c30cfe4d9a88833cb54696b42d76db877e684bcfd17c6c1"
+              },
+              {
+                "bytes": 2690688,
+                "sha256": "c62055908c5661b426859eee34363a56ed5aa8fea90aedeb789a2db85829243f"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "570909e37e516ea1d4102384a664d03a8fa9110da7a58ddb52ec62225d6f839e"
+              }
+            ],
+            "bytes": 515209,
+            "sha256": "dc6880eefac6944ef31719f70be07a4904a419b45c026241ac1e8394801bd4af"
+          },
+          {
+            "patch": "es-English-v0.5.2-Disc2.dcp",
+            "edition": "jp-disc2",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 2,
+              "source_version": "original",
+              "target_version": "0.5.2",
+              "version": "0.5.2",
+              "source_tree_sha256": "1fc0d0b03305432d5fd6e1de7b5323d15a0f14bd82dfe0bde393ed39a960dd51",
+              "target_tree_sha256": "176ec6866f2eea168f8d584b553d080fb13857b382b6c458bd4f085762ee358e",
+              "bootsector_invariant_sha256": "e22b87cd89107bd065d085e5ed628bc4b7a0e72e1ca18572bd4df1a899d81b38",
+              "game_files": 18,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "9675e05172d3fcd6ec58582c8277779569dff0530d4aae30486e296a06ef714d"
+              },
+              {
+                "bytes": 2344944,
+                "sha256": "7e996fbde439a63eabb30998ba3cfb662aed5faf9d76c005d4ffc7840b91cdb8"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "c040d8d1644668a70cced30716d90f6fe342e0d1681c624f241ea30037acbf38"
+              }
+            ],
+            "bytes": 1599739,
+            "sha256": "34e5c9d70f915288366aa250daa0fc199c7c1d219bed2f6281124359b9f29d70"
+          },
+          {
+            "patch": "es-English-v0.5.2-Disc2-from-v0.5.1.dcp",
+            "edition": "jp-disc2",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 2,
+              "source_version": "0.5.1",
+              "target_version": "0.5.2",
+              "version": "0.5.2",
+              "source_tree_sha256": "7c1cb79ca706d791b3272ec3bd834501ff077e8ad70e5c01403c7dd32a892e3b",
+              "target_tree_sha256": "176ec6866f2eea168f8d584b553d080fb13857b382b6c458bd4f085762ee358e",
+              "bootsector_invariant_sha256": "e22b87cd89107bd065d085e5ed628bc4b7a0e72e1ca18572bd4df1a899d81b38",
+              "game_files": 18,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "9675e05172d3fcd6ec58582c8277779569dff0530d4aae30486e296a06ef714d"
+              },
+              {
+                "bytes": 1992144,
+                "sha256": "8f2372063be1124673f1bb3a4bc54c0c646a41c68f46a5264430197c746fff0c"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "470f74e13943d2e87b219743f15ae4b670e94399a8afba4bc36fcfab64f277be"
+              }
+            ],
+            "bytes": 512773,
+            "sha256": "bbc150618ccd8fd99231fe8fb5a9ba984415b7ca86912ca4c6219d7326aaf5fa"
+          },
+          {
+            "patch": "es-English-v0.5.2-Disc3.dcp",
+            "edition": "jp-disc3",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 3,
+              "source_version": "original",
+              "target_version": "0.5.2",
+              "version": "0.5.2",
+              "source_tree_sha256": "64a956950da111cd34d536a98a412bdc6ae8d8f7dfa818f91ba45addec234d00",
+              "target_tree_sha256": "2814d60ff59ee552aa9c453f436749dbdd2b658371d9f4aaa7d3b6cd7366d7af",
+              "bootsector_invariant_sha256": "5a003dd5decbe06b42d8233829aae39f97515ab2249019e8b2f9a8e53a12f9f9",
+              "game_files": 17,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "fc2f1bc727b1759fe955e571960e78e730594eafbb32c081fc14bf15df3dd808"
+              },
+              {
+                "bytes": 2234400,
+                "sha256": "df029cd504dc756bb7a43f808b0d62821540693f9f937b5ea33a9728a600bb46"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "cd2c92fff4a5ba77d4510a632247242645abab08afdc42f731515650cb2470c3"
+              }
+            ],
+            "bytes": 1339436,
+            "sha256": "2bc74aabc6267420e460c474ba79d727982b4dae37e703d01a2a2fa251418e3f"
+          },
+          {
+            "patch": "es-English-v0.5.2-Disc3-from-v0.5.1.dcp",
+            "edition": "jp-disc3",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 3,
+              "source_version": "0.5.1",
+              "target_version": "0.5.2",
+              "version": "0.5.2",
+              "source_tree_sha256": "8c3fb7d4302f2d8e786314aad5acdd0e7530ac378d2f5d324f7329397c2ed39e",
+              "target_tree_sha256": "2814d60ff59ee552aa9c453f436749dbdd2b658371d9f4aaa7d3b6cd7366d7af",
+              "bootsector_invariant_sha256": "5a003dd5decbe06b42d8233829aae39f97515ab2249019e8b2f9a8e53a12f9f9",
+              "game_files": 17,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "fc2f1bc727b1759fe955e571960e78e730594eafbb32c081fc14bf15df3dd808"
+              },
+              {
+                "bytes": 1881600,
+                "sha256": "8a2aed887f19879ee3ec4fcfd89fbcd0a537a0a7c5f01b3b05fb1228be00cfa5"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "df0238cecc0ec6af7f4e420d855a0a38f47ede46d9115eecd3bc5bc3914331a1"
+              }
+            ],
+            "bytes": 511931,
+            "sha256": "55fe328629ff6c918df44058e7f762a164506216364af5edd0261ea2e5663b60"
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "bfb44aaa12ad5ac19ef6045ca74a2c528bb4f90f5083e4cff97027b82f216180",
+      "assets": {
+        "es-English-v0.5.2-Disc1.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.2/es-English-v0.5.2-Disc1.dcp",
+        "es-English-v0.5.2-Disc1-from-v0.5.1.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.2/es-English-v0.5.2-Disc1-from-v0.5.1.dcp",
+        "es-English-v0.5.2-Disc2.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.2/es-English-v0.5.2-Disc2.dcp",
+        "es-English-v0.5.2-Disc2-from-v0.5.1.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.2/es-English-v0.5.2-Disc2-from-v0.5.1.dcp",
+        "es-English-v0.5.2-Disc3.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.2/es-English-v0.5.2-Disc3.dcp",
+        "es-English-v0.5.2-Disc3-from-v0.5.1.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.2/es-English-v0.5.2-Disc3-from-v0.5.1.dcp"
+      }
     }
   ],
   "withdrawn_releases": [

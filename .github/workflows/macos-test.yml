@@ -11,10 +11,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        runner: [macos-15, macos-15-intel]
+        runner: [macos-15-intel]
     runs-on: ${{ matrix.runner }}
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+      HOMEBREW_NO_INSTALL_FROM_API: '1'
+      HOMEBREW_NO_INSTALL_CLEANUP: '1'
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 48b395fe58d8f84731f2a1cf90f25e437dcfd76d
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -23,6 +30,15 @@ jobs:
           dotnet-version: '8.0.426'
       - name: Install build-only dependencies
         run: |
+          test "$(git rev-parse HEAD)" = 48b395fe58d8f84731f2a1cf90f25e437dcfd76d
+          # The last release's Intel bottles are available in this core snapshot.
+          core="$(brew --repository)/Library/Taps/homebrew/homebrew-core"
+          if [ ! -d "$core/.git" ]; then
+            git init "$core"
+            git -C "$core" remote add origin https://github.com/Homebrew/homebrew-core.git
+          fi
+          git -C "$core" fetch --depth=1 https://github.com/Homebrew/homebrew-core.git 480989589022e714726a2b480ee6d006dee9b60c
+          git -C "$core" checkout --detach 480989589022e714726a2b480ee6d006dee9b60c
           brew install rom-tools libsndfile
           python -m pip install pyinstaller==6.22.3 certifi==2026.7.22
           python -m pip install -e .

@@ -417,7 +417,7 @@ def publish_directory(stage, output):
 
 
 def apply_solution(source, output, plan, catalog, client=None, cache=None, cancel=None, progress=None):
-    from .catalog import file_hashes, matches, required_hashes
+    from .catalog import file_hashes, matches, required_hashes, verify_source
     output = output_path(output)
     if not plan.edges:
         raise PatchError('All files are already at the selected version.')
@@ -439,10 +439,7 @@ def apply_solution(source, output, plan, catalog, client=None, cache=None, cance
     peak = final_size + 2 * max(sizes) + 64 * 1024 * 1024
     if shutil.disk_usage(output.parent).free < peak:
         raise PatchError('Not enough free space for the complete patched folder and intermediate files.')
-    for _, path, part in plan.parts:
-        hashes = file_hashes(path, required_hashes([part.source]), cancel, progress)
-        if not matches(part.source, hashes, path.stat().st_size):
-            raise PatchError('A selected source changed: ' + path.name)
+    identities = {path: verify_source(path, part.source, cancel, progress) for _, path, part in plan.parts}
     client, cache = client or GitHubClient(), Path(cache) if cache else cache_directory()
     with tempfile.TemporaryDirectory(prefix='.retro-trans-solution-', dir=str(output.parent)) as temporary:
         stage = Path(temporary)
@@ -465,8 +462,14 @@ def apply_solution(source, output, plan, catalog, client=None, cache=None, cance
                     intermediate = stage / ('step-{}.part'.format(step))
                     def step_progress(message, fraction):
                         report(progress, '{} • Step {}/{}: {}'.format(name, step, len(plan.edges), message), fraction)
+                    if previous == path:
+                        identities[path].check()
                     decode(engine, previous, downloads[edge.asset.url], intermediate, target.size, cancel, step_progress)
-                    if not matches(target, file_hashes(intermediate, required_hashes([target]), cancel, step_progress), intermediate.stat().st_size):
+                    if previous == path:
+                        identities[path].check()
+                    hashes = file_hashes(intermediate, required_hashes([target]), cancel, step_progress,
+                                         label='Verifying patched output ' + target.version)
+                    if not matches(target, hashes, intermediate.stat().st_size):
                         raise PatchError('Intermediate output failed verification: ' + name + ' / ' + target.version)
                     if previous != path:
                         previous.unlink()

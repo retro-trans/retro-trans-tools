@@ -74,6 +74,18 @@
       ]
     },
     {
+      "game_id": "assault-suits-valken-2",
+      "name": "Assault Suits Valken 2",
+      "repo": "retro-trans/Assault-Suits-Valken-2",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00854"
+        }
+      ]
+    },
+    {
       "game_id": "black-matrix-ad-dreamcast",
       "name": "Black/Matrix AD",
       "repo": "retro-trans/Black-Matrix-AD",
@@ -233,6 +245,18 @@
       ]
     },
     {
+      "game_id": "gundam-battlefield-record",
+      "name": "Mobile Suit Gundam Battlefield Record U.C. 0081",
+      "repo": "retro-trans/Gundam-Battlefield-Record",
+      "package_ids": [
+        {
+          "platform": "PS3",
+          "kind": "title-id",
+          "id": "BLJS10050"
+        }
+      ]
+    },
+    {
       "game_id": "gundam-climax-uc",
       "name": "Mobile Suit Gundam: Climax U.C.",
       "repo": "retro-trans/Gundam-Climax-UC",
@@ -241,6 +265,18 @@
           "platform": "PS2",
           "kind": "disc-id",
           "id": "SLPS-25627"
+        }
+      ]
+    },
+    {
+      "game_id": "gunparade-orchestra-white-chapter",
+      "name": "Gunparade Orchestra White Chapter",
+      "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SCPS-15104"
         }
       ]
     },
@@ -574,6 +610,11 @@
           "platform": "PS3",
           "kind": "project",
           "id": "srw-z3-tengoku-ps3"
+        },
+        {
+          "platform": "PS3",
+          "kind": "title-id",
+          "id": "BLJS10299"
         }
       ]
     },
@@ -715,6 +756,18 @@
       ]
     },
     {
+      "game_id": "winning-post-7-2013",
+      "name": "Winning Post 7 2013",
+      "repo": "retro-trans/Winning-Post-7-2013",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "NPJH50747"
+        }
+      ]
+    },
+    {
       "game_id": "wizardry-perfect-pack",
       "name": "Wizardry Perfect Pack: Prisoners of the Lost City",
       "repo": "retro-trans/Wizardry-Perfect-Pack",
@@ -735,6 +788,18 @@
           "platform": "Windows PC",
           "kind": "project",
           "id": "cross-hermit"
+        }
+      ]
+    },
+    {
+      "game_id": "es",
+      "name": "es",
+      "repo": "retro-trans/es",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "product-id",
+          "id": "T45501M"
         }
       ]
     }
@@ -830,6 +895,52 @@
         "name": "Cross-Ange-English-0.1.16-Vita-rePatch-patches.zip",
         "bytes": 5435403,
         "sha256": "4aaa4589ae0b3011d595c7efd25c2eb477f4c701b0066839ba28ddf6a7b1f38f"
+      }
+    },
+    {
+      "game_id": "srw-z3-jigoku-ps3",
+      "repo": "retro-trans/SRW-Z3",
+      "version": "0.9.10",
+      "mode": "pkg",
+      "content_id": "JP0700-PCSG00264_00-SRWZ3OF1DLGPKG00",
+      "package": {
+        "bytes": 2338423472,
+        "sha256": "3a13c11c0097ea8faa864c03add89cf7fb6e9c10bce352396ce105df884ac2fd"
+      },
+      "profile": {
+        "id": 856169335,
+        "name": "VITA-PKG.json",
+        "bytes": 135579,
+        "sha256": "218ae38f6e6e9357923b6d6eecf3c50d25323041f9d228ed82e0e21fecae34ad"
+      },
+      "archive": {
+        "id": 856168651,
+        "name": "SRW-Z3-v0.9.10-Vita-PKG-patches.zip",
+        "bytes": 18222347,
+        "sha256": "28df09d9e209ffedd0171e603ec50268744b58142c0382a7f249c228e0f65d45"
+      }
+    },
+    {
+      "game_id": "srw-z3-jigoku-ps3",
+      "repo": "retro-trans/SRW-Z3",
+      "version": "0.9.10",
+      "mode": "repatch",
+      "content_id": "JP0700-PCSG00264_00-SRWZ3OF1DLGPKG00",
+      "package": {
+        "bytes": 2338423472,
+        "sha256": "3a13c11c0097ea8faa864c03add89cf7fb6e9c10bce352396ce105df884ac2fd"
+      },
+      "profile": {
+        "id": 856169515,
+        "name": "VITA-REPATCH.json",
+        "bytes": 59353,
+        "sha256": "3a4b4d6d1390cbf849e493ab6f8e4c25d5eba815a08bb28c07e6d6896ab3ae30"
+      },
+      "archive": {
+        "id": 856168956,
+        "name": "SRW-Z3-v0.9.10-Vita-rePatch-patches.zip",
+        "bytes": 16299990,
+        "sha256": "5c4bbe8186246858208ef1344685391ed5d1af47ec921f5ba67875d03cd8f3a5"
       }
     },
     {

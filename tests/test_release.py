@@ -58,7 +58,12 @@ class ReleaseTests(unittest.TestCase):
             def download(self, asset, *args):
                 return files[asset.name]
         output = self.root / "chained.vpk"
-        apply_plan(source, output, cat.plan(original), cat, Local(), cache=self.root / "cache")
+        messages = []
+        apply_plan(source, output, cat.plan(original), cat, Local(), cache=self.root / "cache",
+                   progress=lambda text, fraction: messages.append(text))
+        self.assertFalse(any('Identifying' in text or 'Verifying source' in text for text in messages))
+        for version in ('1.1', '1.2'):
+            self.assertTrue(any('Verifying patched output ' + version in text for text in messages))
         self.assertEqual(output.read_bytes(), (self.root / "1.2.vpk").read_bytes())
         self.assertEqual(source.read_bytes(), self.base)
         self.assertEqual(list(self.root.glob(".retro-trans-*")), [])

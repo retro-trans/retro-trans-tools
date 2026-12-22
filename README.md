@@ -63,8 +63,10 @@ folder, or browse to one of its tracks or its CUE/GDI. The app selects the
 complete patch solution and checks every required component.
 
 - **Automatic:** choose Latest, Next version only, or a specific published version.
-  Review the route, choose a new output filename, and click Patch. Every required
-  patch is downloaded and verified, and every output in the chain is checked.
+  Review the route, choose a new output filename, and click Patch. Desktop
+  xdelta routes reuse the selected file's hash while its path, file identity,
+  size and timestamps match. If those change, the app hashes the source again.
+  Every downloaded patch and every output in the chain is verified.
   Multi-file solutions save a new folder containing all verified patched tracks
   and the declared unchanged tracks and descriptor. **Route details** shows each
   file's patch sequence. Missing or duplicate required files block the operation.

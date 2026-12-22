@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.29 — Faster Automatic patching
+
+- Reuse verified source hashes for unchanged desktop xdelta inputs when
+  clicking Patch, including ISO files and multi-file game folders.
+- Recheck changed sources and distinguish output verification from initial
+  identification in the progress display.
+
 ## 0.5.28 — Automatic game folders
 
 - Recognize and patch required files in declared subfolders on desktop.

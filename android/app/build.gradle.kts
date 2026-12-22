@@ -11,8 +11,8 @@ android {
         applicationId = "org.retrotrans.tools"
         minSdk = 26
         targetSdk = 36
-        versionCode = 528
-        versionName = "0.5.28-preview"
+        versionCode = 529
+        versionName = "0.5.29-preview"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
     }

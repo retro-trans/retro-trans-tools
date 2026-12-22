@@ -887,6 +887,277 @@
       }
     },
     {
+      "repo": "retro-trans/Apathy-Narugami",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "apathy-narugami",
+        "game_name": "Apathy: The Seven Mysteries of Narugami Academy",
+        "platform": "PC",
+        "version": "0.8.0",
+        "source_commit": "7c945aa22869e6346237d48689d4bd00aa63eae7",
+        "schema_version": 2,
+        "patches": [
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Apathy_7.exe.xdelta",
+            "edition": "Steam build 16005302 / Apathy_7.exe",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "exe",
+            "target_format": "exe",
+            "source_sha256": "e05c28d59585dfd921435df5207ec6c2915562a57d79edee9048d6875b801dac",
+            "source_bytes": 5063168,
+            "target_sha256": "a52d6145696306ff17f67c57e44d1b4d7d2a266aeb4bd96c2d6a5e44eb0d12fe",
+            "target_bytes": 5104640,
+            "patch_sha256": "31337d287006d8eaeb3efc4a9704c50bd98329e87f49a5b2e88945b1ede2f95b",
+            "patch_bytes": 3229
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Data.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Data.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "83e5a6549eb79f210244975393b00446849ac2755b6a7dc9aad9bc1ca2b785e5",
+            "source_bytes": 37973,
+            "target_sha256": "dbbb192cd3fffc92f1d0eafe07068cccf1222edc4909f44ff69d90c301cd75ff",
+            "target_bytes": 33551,
+            "patch_sha256": "eb4cc999899733a9fabbb05ce3c96fa507c55dfb479832a01c6303b65d29cf52",
+            "patch_bytes": 31141
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Font.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Font.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "46036ec410323048e88233205061c42a3caf41233608235997e1818f723bb372",
+            "source_bytes": 1637332,
+            "target_sha256": "7d9897b3c1f2cbda14d9de38cc9bb22fa3dc88adeeaa94fb474f9ff3b86939d1",
+            "target_bytes": 1654354,
+            "patch_sha256": "73160eb7cfd4f900c6a28a5c9db3c15bc27e1b0ffeb4423c9c4128ec4a824f65",
+            "patch_bytes": 47893
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Image_2.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Image_2.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "e2e42f4686c123db56105c57eba8deeca34273ef5c46b71473aaf648d7e496b6",
+            "source_bytes": 681166712,
+            "target_sha256": "a14787425450ebe37c96dc60dfd54d07fc6189dc16d59b7432b98c749ae3ff77",
+            "target_bytes": 681235409,
+            "patch_sha256": "a77788ff1ee1e0acc1ba74dd1b2f011795d09db232919c0a0c4e5e1b3e619b6a",
+            "patch_bytes": 11298224
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Movie.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Movie.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "d07f292a99e075096622c67af255d3b3919e8764b95e5b46f6f29586bf513b78",
+            "source_bytes": 9505041,
+            "target_sha256": "190eb632ee4b6914112a0f5236240e2e933000278a62517c2f7945f706da9477",
+            "target_bytes": 12122385,
+            "patch_sha256": "e067729fa1f56cee5f765d07eddb781e8977f3e4a4447d738c115df29dbbf9bd",
+            "patch_bytes": 5006477
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-Script.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/Script.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "a8ba256e0ed002970cc9775c761174371c5ee56c6311896e11b83c0625372dc9",
+            "source_bytes": 5878348,
+            "target_sha256": "8fd320344bd4bd48d38034ffba8d340682cc6a1a010f2a2f8e5bddbe1fb6dad7",
+            "target_bytes": 6150966,
+            "patch_sha256": "0915834b97dfdafead761682250fe2fbe61d0f7e36a1d20389a5993f64c4d86b",
+            "patch_bytes": 2464041
+          },
+          {
+            "patch": "Narugami-Steam-original-to-v0.8.0-UI.pak.xdelta",
+            "edition": "Steam build 16005302 / DataPack/UI.pak",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "pak",
+            "target_format": "pak",
+            "source_sha256": "55ec5f90fcdac131f82c854a0ef227fd20fd21ce722c802527a8bbcf5bb5e34f",
+            "source_bytes": 10209833,
+            "target_sha256": "089beea6ffabdd9f02d13167603535fc7ec94d57a6db030cb761b3cb8723f959",
+            "target_bytes": 9664174,
+            "patch_sha256": "1d0e8298c0c3b2dc1fbff9f71c69b52e5fc60e440bac426bdd04e6df041ad596",
+            "patch_bytes": 8498884
+          }
+        ],
+        "verification_assets": "automatic",
+        "package_ids": [
+          {
+            "platform": "PC",
+            "kind": "steam-app-id",
+            "id": "2939490"
+          }
+        ],
+        "solutions": [
+          {
+            "id": "narugami-steam-english",
+            "name": "Seven verified English files for Steam",
+            "edition": "Steam build 16005302",
+            "language": "en",
+            "files": [
+              {
+                "edition": "Steam build 16005302 / Apathy_7.exe",
+                "output_name": "Apathy_7.exe"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Data.pak",
+                "output_name": "Data.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Font.pak",
+                "output_name": "Font.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Image_2.pak",
+                "output_name": "Image_2.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Movie.pak",
+                "output_name": "Movie.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/Script.pak",
+                "output_name": "Script.pak",
+                "directory": "DataPack"
+              },
+              {
+                "edition": "Steam build 16005302 / DataPack/UI.pak",
+                "output_name": "UI.pak",
+                "directory": "DataPack"
+              }
+            ]
+          }
+        ],
+        "min_app_version": "0.5.28"
+      },
+      "assets": {
+        "Narugami-Steam-original-to-v0.8.0-Apathy_7.exe.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Apathy_7.exe.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Data.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Data.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Font.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Font.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Image_2.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Image_2.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Movie.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Movie.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-Script.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-Script.pak.xdelta",
+        "Narugami-Steam-original-to-v0.8.0-UI.pak.xdelta": "https://github.com/retro-trans/Apathy-Narugami/releases/download/v0.8.0/Narugami-Steam-original-to-v0.8.0-UI.pak.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Assault-Suits-Valken-2",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "assault-suits-valken-2",
+        "game_name": "Assault Suits Valken 2",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "4d2ee9b97328241ffd7ea56e1691663853009b4e",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "AssaultSuitsValken2-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "49daf70182b06aae51d4f927bb2df4a1738e3fdbaffb4e8d67bbb20cc942cc76",
+            "source_bytes": 416849664,
+            "target_sha256": "a36bd82a41d8d8b5ffd5e56464922bcc487b826fb9e26ffb677b1cb9159a5e56",
+            "target_bytes": 416849664,
+            "patch_sha256": "4f483e367b703508a1234206bdbf35c9f896c8b9d6a0d01d846e1751507c05ea",
+            "patch_bytes": 37147889,
+            "source_sha1": "69be46529c17a398e8d64a7d4fe0def2959d8329",
+            "target_sha1": "ed3a56fb7b55503ec59622237f8e2e5a5812b766"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00854"
+          }
+        ]
+      },
+      "assets": {
+        "AssaultSuitsValken2-English-v0.8.0.xdelta": "https://github.com/retro-trans/Assault-Suits-Valken-2/releases/download/v0.8.0/AssaultSuitsValken2-English-v0.8.0.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Assault-Suits-Valken-2",
+      "tag": "v0.8.4",
+      "manifest": {
+        "game_id": "assault-suits-valken-2",
+        "game_name": "Assault Suits Valken 2",
+        "platform": "PS1",
+        "version": "0.8.4",
+        "source_commit": "f9757886f22b39037bab0c7bf223e14d8d18610d",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "AssaultSuitsValken2-English-v0.8.0-to-v0.8.4.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.8.0",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "a36bd82a41d8d8b5ffd5e56464922bcc487b826fb9e26ffb677b1cb9159a5e56",
+            "source_bytes": 416849664,
+            "target_sha256": "4c6ab53c1270d7fbe12dbd19b8861a32aa2a87c2410bc9f002c0b402709f48aa",
+            "target_bytes": 416849664,
+            "patch_sha256": "d054f2f839c0cf472a5ab0329f37123bd623fe3a30c02e5f7ed33ae3c3b15f31",
+            "patch_bytes": 2172,
+            "source_sha1": "ed3a56fb7b55503ec59622237f8e2e5a5812b766",
+            "target_sha1": "a60338c784004f565d6453b42cc26d970a651a78"
+          },
+          {
+            "patch": "AssaultSuitsValken2-English-v0.8.4.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "49daf70182b06aae51d4f927bb2df4a1738e3fdbaffb4e8d67bbb20cc942cc76",
+            "source_bytes": 416849664,
+            "target_sha256": "4c6ab53c1270d7fbe12dbd19b8861a32aa2a87c2410bc9f002c0b402709f48aa",
+            "target_bytes": 416849664,
+            "patch_sha256": "0623d6ec598aee15fff3bfb50267bf0a31a7f044ff219653a16c549c1a8e39a6",
+            "patch_bytes": 37593615,
+            "source_sha1": "69be46529c17a398e8d64a7d4fe0def2959d8329",
+            "target_sha1": "a60338c784004f565d6453b42cc26d970a651a78"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00854"
+          }
+        ]
+      },
+      "assets": {
+        "AssaultSuitsValken2-English-v0.8.0-to-v0.8.4.xdelta": "https://github.com/retro-trans/Assault-Suits-Valken-2/releases/download/v0.8.4/AssaultSuitsValken2-English-v0.8.0-to-v0.8.4.xdelta",
+        "AssaultSuitsValken2-English-v0.8.4.xdelta": "https://github.com/retro-trans/Assault-Suits-Valken-2/releases/download/v0.8.4/AssaultSuitsValken2-English-v0.8.4.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Bounty-Sword-Double-Edge",
       "tag": "v0.3.19",
       "manifest": {
@@ -1571,6 +1842,59 @@
       "assets": {
         "Elminage2-English-v0.8.3.xdelta": "https://github.com/retro-trans/Elminage-II/releases/download/v0.8.3/Elminage2-English-v0.8.3.xdelta",
         "Elminage2-English-v0.8.1-to-v0.8.3.xdelta": "https://github.com/retro-trans/Elminage-II/releases/download/v0.8.3/Elminage2-English-v0.8.1-to-v0.8.3.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Elminage-II",
+      "tag": "v0.8.5",
+      "manifest": {
+        "game_id": "elminage-ii",
+        "game_name": "Elminage II",
+        "platform": "PSP",
+        "version": "0.8.5",
+        "source_commit": "42bba37a2a516f85a5da0a9ec572bc208a0103fa",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Elminage2-English-v0.8.5.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "c65bc955dc92d447efa6633dc6356937487b433635a5d4abf4b63c98ec98d4f9",
+            "source_bytes": 536608768,
+            "target_sha256": "008151b3ab10fe8c3d4b512241d3d5c0aaed6a17102694d1e3ff3273b57b01d7",
+            "target_bytes": 550746112,
+            "patch_sha256": "5e0bdc7d3f8eba6eefda77a099ffa3e19a92f304e4e97d3297b5219231233e92",
+            "patch_bytes": 12238914
+          },
+          {
+            "patch": "Elminage2-English-v0.8.3-to-v0.8.5.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.8.3",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "2f8664ea9a2c51bed51b4cbf7dd334c51db61469ce47dc633fdaf292a07c4479",
+            "source_bytes": 550746112,
+            "target_sha256": "008151b3ab10fe8c3d4b512241d3d5c0aaed6a17102694d1e3ff3273b57b01d7",
+            "target_bytes": 550746112,
+            "patch_sha256": "bcd54217e5c638ae6de8f4741bb450633bf80ac102f9ab119a06d526e4415ccf",
+            "patch_bytes": 2225
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJM-05488"
+          }
+        ]
+      },
+      "assets": {
+        "Elminage2-English-v0.8.5.xdelta": "https://github.com/retro-trans/Elminage-II/releases/download/v0.8.5/Elminage2-English-v0.8.5.xdelta",
+        "Elminage2-English-v0.8.3-to-v0.8.5.xdelta": "https://github.com/retro-trans/Elminage-II/releases/download/v0.8.5/Elminage2-English-v0.8.3-to-v0.8.5.xdelta"
       }
     },
     {
@@ -2686,6 +3010,148 @@
       }
     },
     {
+      "repo": "retro-trans/Gundam-Battlefield-Record",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gundam-battlefield-record",
+        "game_name": "Mobile Suit Gundam Battlefield Record U.C. 0081",
+        "platform": "PS3",
+        "version": "0.8.0",
+        "source_commit": "252b6eb7950287e15e4b4a29b1f4631579477c77",
+        "package_ids": [
+          {
+            "platform": "PS3",
+            "kind": "title-id",
+            "id": "BLJS10050"
+          }
+        ],
+        "source_build": "0.1.53",
+        "patches": [
+          {
+            "patch": "Gundam-Battlefield-Record-English-v0.8.0-RPCS3.xdelta",
+            "edition": "BLJS-10050 (RPCS3)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_bytes": 11612782592,
+            "source_sha256": "d7a374cba3f358d4645eaff6af4c8285a802e34a6758190f8eff8928b94c0b35",
+            "source_sha1": "b42e5ea09ab2e98d602a47e6303a260d8c48847a",
+            "target_bytes": 12087853056,
+            "target_sha256": "da47b97210baf4196a2cdc34e284bdc5849b6dcd0ab1518490c011c8322ccf6a",
+            "patch_sha256": "7faa002a0c04cece01b03ffa093aaf6dc783899e346bf6f5131c17d3637b49c4",
+            "patch_bytes": 158407242
+          },
+          {
+            "patch": "Gundam-Battlefield-Record-English-v0.8.0-PS3-fSELF.xdelta",
+            "edition": "BLJS-10050 (PS3 fSELF test)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_bytes": 11612782592,
+            "source_sha256": "d7a374cba3f358d4645eaff6af4c8285a802e34a6758190f8eff8928b94c0b35",
+            "source_sha1": "b42e5ea09ab2e98d602a47e6303a260d8c48847a",
+            "target_bytes": 12087853056,
+            "target_sha256": "aac52c55e0a7e6b99dc3c0c194d9e4fe16f1dbe765b228d6ae08a22ba684aef6",
+            "patch_sha256": "e50948bd7d435b548d49ad0d106fe044289a03f41bf34fa2fc9675ce96c9eb1c",
+            "patch_bytes": 158407246
+          }
+        ]
+      },
+      "assets": {
+        "Gundam-Battlefield-Record-English-v0.8.0-RPCS3.xdelta": "https://github.com/retro-trans/Gundam-Battlefield-Record/releases/download/v0.8.0/Gundam-Battlefield-Record-English-v0.8.0-RPCS3.xdelta",
+        "Gundam-Battlefield-Record-English-v0.8.0-PS3-fSELF.xdelta": "https://github.com/retro-trans/Gundam-Battlefield-Record/releases/download/v0.8.0/Gundam-Battlefield-Record-English-v0.8.0-PS3-fSELF.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Gundam-Battlefield-Record",
+      "tag": "v0.8.1",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gundam-battlefield-record",
+        "game_name": "Mobile Suit Gundam Battlefield Record U.C. 0081",
+        "platform": "PS3",
+        "version": "0.8.1",
+        "source_commit": "a796a9860e4a0bae944bf53b600c4613b6d1a073",
+        "package_ids": [
+          {
+            "platform": "PS3",
+            "kind": "title-id",
+            "id": "BLJS10050"
+          }
+        ],
+        "source_build": "0.1.54",
+        "patches": [
+          {
+            "patch": "Gundam-Battlefield-Record-English-v0.8.1-RPCS3.xdelta",
+            "edition": "BLJS-10050 (RPCS3)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "patch_bytes": 84285576,
+            "patch_sha256": "074744511616d5b4d24d69f66c17b47d42c6f35ea304029e777fc23aa61f8efb",
+            "source_bytes": 11612782592,
+            "source_sha256": "d7a374cba3f358d4645eaff6af4c8285a802e34a6758190f8eff8928b94c0b35",
+            "source_sha1": "b42e5ea09ab2e98d602a47e6303a260d8c48847a",
+            "target_bytes": 12013731840,
+            "target_sha256": "f2d59eb4daa24d52910c158fee2fbb8d304e97e9936aeb51b456036b649c1f11"
+          },
+          {
+            "patch": "Gundam-Battlefield-Record-English-v0.8.1-RPCS3-from-v0.8.0.xdelta",
+            "edition": "BLJS-10050 (RPCS3)",
+            "language": "en",
+            "source_version": "0.8.0",
+            "source_format": "iso",
+            "target_format": "iso",
+            "patch_bytes": 4138684,
+            "patch_sha256": "77755617ecbab8868d49259984f7c454af69d4ba4e356813fc7d1d9ac9fb51d8",
+            "source_bytes": 12087853056,
+            "source_sha256": "da47b97210baf4196a2cdc34e284bdc5849b6dcd0ab1518490c011c8322ccf6a",
+            "target_bytes": 12013731840,
+            "target_sha256": "f2d59eb4daa24d52910c158fee2fbb8d304e97e9936aeb51b456036b649c1f11"
+          },
+          {
+            "patch": "Gundam-Battlefield-Record-English-v0.8.1-PS3-fSELF.xdelta",
+            "edition": "BLJS-10050 (PS3 fSELF test)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "patch_bytes": 84285580,
+            "patch_sha256": "89f25a6fdd5296a75a399ad99c734b1493bdf4c88172cb19698705fa7c5e68b1",
+            "source_bytes": 11612782592,
+            "source_sha256": "d7a374cba3f358d4645eaff6af4c8285a802e34a6758190f8eff8928b94c0b35",
+            "source_sha1": "b42e5ea09ab2e98d602a47e6303a260d8c48847a",
+            "target_bytes": 12013731840,
+            "target_sha256": "bfa5e2995510000f03ed5ba4cf210fd86c2473ef967ed265f06b03bf9759fb1c"
+          },
+          {
+            "patch": "Gundam-Battlefield-Record-English-v0.8.1-PS3-fSELF-from-v0.8.0.xdelta",
+            "edition": "BLJS-10050 (PS3 fSELF test)",
+            "language": "en",
+            "source_version": "0.8.0",
+            "source_format": "iso",
+            "target_format": "iso",
+            "patch_bytes": 4134591,
+            "patch_sha256": "2c791e5b2d6077136e02c45fa493d46e9e0ddcbdf1905bba942dc5a3c1a096e4",
+            "source_bytes": 12087853056,
+            "source_sha256": "aac52c55e0a7e6b99dc3c0c194d9e4fe16f1dbe765b228d6ae08a22ba684aef6",
+            "target_bytes": 12013731840,
+            "target_sha256": "bfa5e2995510000f03ed5ba4cf210fd86c2473ef967ed265f06b03bf9759fb1c"
+          }
+        ]
+      },
+      "assets": {
+        "Gundam-Battlefield-Record-English-v0.8.1-RPCS3.xdelta": "https://github.com/retro-trans/Gundam-Battlefield-Record/releases/download/v0.8.1/Gundam-Battlefield-Record-English-v0.8.1-RPCS3.xdelta",
+        "Gundam-Battlefield-Record-English-v0.8.1-RPCS3-from-v0.8.0.xdelta": "https://github.com/retro-trans/Gundam-Battlefield-Record/releases/download/v0.8.1/Gundam-Battlefield-Record-English-v0.8.1-RPCS3-from-v0.8.0.xdelta",
+        "Gundam-Battlefield-Record-English-v0.8.1-PS3-fSELF.xdelta": "https://github.com/retro-trans/Gundam-Battlefield-Record/releases/download/v0.8.1/Gundam-Battlefield-Record-English-v0.8.1-PS3-fSELF.xdelta",
+        "Gundam-Battlefield-Record-English-v0.8.1-PS3-fSELF-from-v0.8.0.xdelta": "https://github.com/retro-trans/Gundam-Battlefield-Record/releases/download/v0.8.1/Gundam-Battlefield-Record-English-v0.8.1-PS3-fSELF-from-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gundam-Climax-UC",
       "tag": "v0.8.0",
       "manifest": {
@@ -2774,6 +3240,256 @@
       "assets": {
         "GundamClimaxUC-English-v0.8.1.xdelta": "https://github.com/retro-trans/Gundam-Climax-UC/releases/download/v0.8.1/GundamClimaxUC-English-v0.8.1.xdelta",
         "GundamClimaxUC-English-v0.8.0-to-v0.8.1.xdelta": "https://github.com/retro-trans/Gundam-Climax-UC/releases/download/v0.8.1/GundamClimaxUC-English-v0.8.0-to-v0.8.1.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gunparade-orchestra-white-chapter",
+        "game_name": "Gunparade Orchestra White Chapter",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "41488b8c2ad888a9e81a8117d61cd349938832cc",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SCPS-15104"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "GPO-White-v0.8.0.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "20799c6442b488670798abe882c4250a17dcd51f8cfb94c98848ecfa74a6a096",
+            "source_bytes": 2468544512,
+            "target_sha256": "fa0695b06f8d3695bde3d362b3dd7e4cd492cd014e2c12c95c96e1a39e26eb7a",
+            "target_bytes": 2468544512,
+            "patch_sha256": "23ad4877b7a74eef69252727a3267f6102761e93b7e9d4f86357fa3ccbe222b2",
+            "patch_bytes": 8904394
+          }
+        ]
+      },
+      "assets": {
+        "GPO-White-v0.8.0.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.0/GPO-White-v0.8.0.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
+      "tag": "v0.8.1",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gunparade-orchestra-white-chapter",
+        "game_name": "Gunparade Orchestra White Chapter",
+        "platform": "PS2",
+        "version": "0.8.1",
+        "source_commit": "b4e60c885eade8a88e05537c6c2663bc5076d47e",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SCPS-15104"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "GPO-White-v0.8.1.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "20799c6442b488670798abe882c4250a17dcd51f8cfb94c98848ecfa74a6a096",
+            "source_bytes": 2468544512,
+            "target_sha256": "1f6aeb69d5934f32104c284665d51d183702a7cc8eba67a778727f6583b475ed",
+            "target_bytes": 2468544512,
+            "patch_sha256": "94f2f96c5b388e4eafba9cf95751568ea438ec7eaa7d3cb426fd8fb2c2f1a29b",
+            "patch_bytes": 8907817
+          },
+          {
+            "patch": "GPO-White-v0.8.0-to-v0.8.1.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "0.8.0",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "fa0695b06f8d3695bde3d362b3dd7e4cd492cd014e2c12c95c96e1a39e26eb7a",
+            "source_bytes": 2468544512,
+            "target_sha256": "1f6aeb69d5934f32104c284665d51d183702a7cc8eba67a778727f6583b475ed",
+            "target_bytes": 2468544512,
+            "patch_sha256": "dc54cb1bb3caabd07c7648c19e5ee43ab0601c0ad90f120654d3827d64eb6eaf",
+            "patch_bytes": 12893
+          }
+        ]
+      },
+      "assets": {
+        "GPO-White-v0.8.1.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.1/GPO-White-v0.8.1.xdelta",
+        "GPO-White-v0.8.0-to-v0.8.1.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.1/GPO-White-v0.8.0-to-v0.8.1.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
+      "tag": "v0.8.2",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gunparade-orchestra-white-chapter",
+        "game_name": "Gunparade Orchestra White Chapter",
+        "platform": "PS2",
+        "version": "0.8.2",
+        "source_commit": "7d506c2c9fe99c17a402c9099ef4e5d3a92ba664",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SCPS-15104"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "GPO-White-v0.8.2.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "20799c6442b488670798abe882c4250a17dcd51f8cfb94c98848ecfa74a6a096",
+            "source_bytes": 2468544512,
+            "target_sha256": "dc07813063cbbbf9dba6a88b76f72e78c10b85df250dfc0d3de0ba3f441f2dd8",
+            "target_bytes": 2468544512,
+            "patch_sha256": "5188f0f480ad198424c6378acb0e989575e3df605af556446a9260b3deb88a12",
+            "patch_bytes": 8631906
+          },
+          {
+            "patch": "GPO-White-v0.8.1-to-v0.8.2.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "0.8.1",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "1f6aeb69d5934f32104c284665d51d183702a7cc8eba67a778727f6583b475ed",
+            "source_bytes": 2468544512,
+            "target_sha256": "dc07813063cbbbf9dba6a88b76f72e78c10b85df250dfc0d3de0ba3f441f2dd8",
+            "target_bytes": 2468544512,
+            "patch_sha256": "a3812dce55395215028b529ba917e420a3a8fe0d4f52e8f880e76e4e0627c1c3",
+            "patch_bytes": 8733
+          }
+        ]
+      },
+      "assets": {
+        "GPO-White-v0.8.2.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.2/GPO-White-v0.8.2.xdelta",
+        "GPO-White-v0.8.1-to-v0.8.2.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.2/GPO-White-v0.8.1-to-v0.8.2.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
+      "tag": "v0.8.5",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gunparade-orchestra-white-chapter",
+        "game_name": "Gunparade Orchestra White Chapter",
+        "platform": "PS2",
+        "version": "0.8.5",
+        "source_commit": "1ed4c639d3f1a59876eff5844e96d09d353a166f",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SCPS-15104"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "GPO-White-v0.8.5.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "20799c6442b488670798abe882c4250a17dcd51f8cfb94c98848ecfa74a6a096",
+            "source_bytes": 2468544512,
+            "target_sha256": "0530eb8e7675faa930168386e13bf7ca357f9a7084462a43fa73ab4d6b31df9b",
+            "target_bytes": 2468544512,
+            "patch_sha256": "e6994a4d658fca5545bf27c8a0d2ce996d82bee25a95059a001c282a3650b67e",
+            "patch_bytes": 8914914
+          },
+          {
+            "patch": "GPO-White-v0.8.2-to-v0.8.5.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "0.8.2",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "dc07813063cbbbf9dba6a88b76f72e78c10b85df250dfc0d3de0ba3f441f2dd8",
+            "source_bytes": 2468544512,
+            "target_sha256": "0530eb8e7675faa930168386e13bf7ca357f9a7084462a43fa73ab4d6b31df9b",
+            "target_bytes": 2468544512,
+            "patch_sha256": "92b6b793d623fc25f17b9f02d9f172ab2e56b8a791ef7a9c41f74d347b7af03e",
+            "patch_bytes": 25337
+          }
+        ]
+      },
+      "assets": {
+        "GPO-White-v0.8.5.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.5/GPO-White-v0.8.5.xdelta",
+        "GPO-White-v0.8.2-to-v0.8.5.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.5/GPO-White-v0.8.2-to-v0.8.5.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
+      "tag": "v0.8.6",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "gunparade-orchestra-white-chapter",
+        "game_name": "Gunparade Orchestra White Chapter",
+        "platform": "PS2",
+        "version": "0.8.6",
+        "source_commit": "890ad8868aa62a90c97f920276c7e29588988e96",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SCPS-15104"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "GPO-White-v0.8.6.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "20799c6442b488670798abe882c4250a17dcd51f8cfb94c98848ecfa74a6a096",
+            "source_bytes": 2468544512,
+            "target_sha256": "d02f39d7457dfa889f69af051f08b7fa3d505e0993f21bbd4cf066a8b2288c2c",
+            "target_bytes": 2468544512,
+            "patch_sha256": "eb028b7f300fa37494fe303e773ea2caefbc46ea8f7cd489b3502d22fea874d5",
+            "patch_bytes": 8638342
+          },
+          {
+            "patch": "GPO-White-v0.8.5-to-v0.8.6.xdelta",
+            "edition": "SCPS-15104",
+            "language": "en",
+            "source_version": "0.8.5",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "0530eb8e7675faa930168386e13bf7ca357f9a7084462a43fa73ab4d6b31df9b",
+            "source_bytes": 2468544512,
+            "target_sha256": "d02f39d7457dfa889f69af051f08b7fa3d505e0993f21bbd4cf066a8b2288c2c",
+            "target_bytes": 2468544512,
+            "patch_sha256": "839e70e41df2a1918100d0a337caae9396c9085606e8c8c1afcc38fd79f1a890",
+            "patch_bytes": 8599
+          }
+        ]
+      },
+      "assets": {
+        "GPO-White-v0.8.6.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.6/GPO-White-v0.8.6.xdelta",
+        "GPO-White-v0.8.5-to-v0.8.6.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-White-Chapter/releases/download/v0.8.6/GPO-White-v0.8.5-to-v0.8.6.xdelta"
       }
     },
     {
@@ -3059,6 +3775,59 @@
       }
     },
     {
+      "repo": "retro-trans/Heroes-Phantasia",
+      "tag": "v0.1.71",
+      "manifest": {
+        "game_id": "heroes-phantasia",
+        "game_name": "Heroes Phantasia",
+        "platform": "PSP",
+        "version": "0.1.71",
+        "source_commit": "c92a348e447099bd12ae81923f84cde91f499430",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Heroes-Phantasia-English-0.1.71.xdelta",
+            "edition": "English",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "2c3583f377cdaa9132d349a0039d7f6ffe21cac093476c7746705e8af2b03b40",
+            "source_bytes": 1415020544,
+            "target_sha256": "29f9a3c6dbe8cb69df1b67b42a5c76e1b4714aa8198044f0fb830218a5bfa227",
+            "target_bytes": 2908162048,
+            "patch_sha256": "b633d727a7c6143247e6ef44eba69bfbb2a52b4a7e27bcc69a25ee57d540c9a8",
+            "patch_bytes": 410703471
+          },
+          {
+            "patch": "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta",
+            "edition": "English",
+            "language": "en",
+            "source_version": "0.1.69",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "870f0919d92ece4224d1e6bfda7ab4b844ab7024054e6a284385dbe0cb3c861a",
+            "source_bytes": 2905112576,
+            "target_sha256": "29f9a3c6dbe8cb69df1b67b42a5c76e1b4714aa8198044f0fb830218a5bfa227",
+            "target_bytes": 2908162048,
+            "patch_sha256": "cbf6d8e43fa9a7cb7e9795d7588d50e81cd8ffe10abe8f0bc235462d935380d4",
+            "patch_bytes": 420154
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "project",
+            "id": "heroes-phantasia"
+          }
+        ]
+      },
+      "assets": {
+        "Heroes-Phantasia-English-0.1.71.xdelta": "https://github.com/retro-trans/Heroes-Phantasia/releases/download/v0.1.71/Heroes-Phantasia-English-0.1.71.xdelta",
+        "Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta": "https://github.com/retro-trans/Heroes-Phantasia/releases/download/v0.1.71/Heroes-Phantasia-English-0.1.69-to-0.1.71.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Kengo-3",
       "tag": "v0.8.0",
       "manifest": {
@@ -3094,6 +3863,59 @@
       },
       "assets": {
         "Kengo3-English-v0.8.0.xdelta": "https://github.com/retro-trans/Kengo-3/releases/download/v0.8.0/Kengo3-English-v0.8.0.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Kengo-3",
+      "tag": "v0.8.1",
+      "manifest": {
+        "game_id": "kengo-3",
+        "game_name": "Kengo 3",
+        "platform": "PS2",
+        "version": "0.8.1",
+        "source_commit": "3afec18961a1191128599762c6e4722bf0f0e9a4",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Kengo3-English-v0.8.1.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "81404c00f2f493f7b17b0af5970f96746ff209d07bb74c7593a1e6552187d784",
+            "source_bytes": 3528556544,
+            "target_sha256": "efa1fa15e72a722256b71b4c0b3e5fe1b57202d22c13446daec2862fe6b687a2",
+            "target_bytes": 3531116544,
+            "patch_sha256": "0072ae681c054944d6dc2e87560c68264c6765fb3adb678be7e9709e0dc8d1be",
+            "patch_bytes": 109787526
+          },
+          {
+            "patch": "Kengo3-English-v0.8.0-to-v0.8.1.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.8.0",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "05c3ba0812e347da719474b3e0bd1108937f03a6941e58fcad2777d78315c843",
+            "source_bytes": 3531116544,
+            "target_sha256": "efa1fa15e72a722256b71b4c0b3e5fe1b57202d22c13446daec2862fe6b687a2",
+            "target_bytes": 3531116544,
+            "patch_sha256": "3f726037d6d7d42760d09599441ea227368ee008b5ff9fa49d02f962b566be40",
+            "patch_bytes": 20249
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SLPM-65700"
+          }
+        ]
+      },
+      "assets": {
+        "Kengo3-English-v0.8.1.xdelta": "https://github.com/retro-trans/Kengo-3/releases/download/v0.8.1/Kengo3-English-v0.8.1.xdelta",
+        "Kengo3-English-v0.8.0-to-v0.8.1.xdelta": "https://github.com/retro-trans/Kengo-3/releases/download/v0.8.1/Kengo3-English-v0.8.0-to-v0.8.1.xdelta"
       }
     },
     {
@@ -5229,6 +6051,102 @@
       }
     },
     {
+      "repo": "retro-trans/SRW-MX-Portable",
+      "tag": "v0.9.8",
+      "manifest": {
+        "game_id": "srw-mx-portable",
+        "game_name": "Super Robot Taisen MX Portable",
+        "platform": "PSP",
+        "version": "0.9.8",
+        "source_commit": "8e91736990caa43fb8bacbc31131d36647588427",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "SRWMX-English-v0.9.8.xdelta",
+            "edition": "ULJS-00041",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "0d76732108a9ecc20645ef388f41ffeaeb2c02f203b922c9bc2352a9e271c18b",
+            "source_bytes": 1295122432,
+            "target_sha256": "20dc9a9a88251d19a50155f533229fbba83caf10ddd9ad8ea8661f48cd7cd528",
+            "target_bytes": 1367922688,
+            "patch_sha256": "1c00a0ca53f7301b14345d32e588b43dad1a574b9ce87dc14344c0f1acb7e07d",
+            "patch_bytes": 3029095,
+            "platform": "PSP",
+            "game_name": "Super Robot Taisen MX Portable"
+          },
+          {
+            "patch": "SRWMX-English-v0.9.7-to-v0.9.8.xdelta",
+            "edition": "ULJS-00041",
+            "language": "en",
+            "source_version": "0.9.7",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "2680827cc610537986da807f48a96a698f68c580c06bd8456da042f0d729b6e1",
+            "source_bytes": 1367922688,
+            "target_sha256": "20dc9a9a88251d19a50155f533229fbba83caf10ddd9ad8ea8661f48cd7cd528",
+            "target_bytes": 1367922688,
+            "patch_sha256": "1bee0a18dd6d97a11cd5749ed3518abc23e131f342c4029d400f7eda5fa6b6e1",
+            "patch_bytes": 5050,
+            "platform": "PSP",
+            "game_name": "Super Robot Taisen MX Portable"
+          },
+          {
+            "patch": "SRWMX-PS2-English-v0.9.8.xdelta",
+            "edition": "SLPS-25345",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "bcc9a6c5e20ffe4afc02aae482819de7b18c8bb1437a6d7a0feff096801934ce",
+            "source_bytes": 3777167360,
+            "target_sha256": "64e90f1f55359d659c62566c89d3a4537e45aeb75cca426cc383b7f7061dc5ce",
+            "target_bytes": 4678762496,
+            "patch_sha256": "119ef142c4bdac71cac433c36da4554ba0a543e216cd681cd7024699589b99c4",
+            "patch_bytes": 130382349,
+            "platform": "PS2",
+            "game_name": "Super Robot Taisen MX"
+          },
+          {
+            "patch": "SRWMX-PS2-English-v0.9.7-to-v0.9.8.xdelta",
+            "edition": "SLPS-25345",
+            "language": "en",
+            "source_version": "0.9.7",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "e78bf25e36ebfeb6a4ffccfdd67cf6fd8aa84c996043b809122772416358c33f",
+            "source_bytes": 4678762496,
+            "target_sha256": "64e90f1f55359d659c62566c89d3a4537e45aeb75cca426cc383b7f7061dc5ce",
+            "target_bytes": 4678762496,
+            "patch_sha256": "3c8d558f84c56549d45bbe14e6f5382ea96bb043239a5553d64b91526993e685",
+            "patch_bytes": 16272,
+            "platform": "PS2",
+            "game_name": "Super Robot Taisen MX"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "project",
+            "id": "srw-mx-portable"
+          },
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-mx-portable"
+          }
+        ]
+      },
+      "assets": {
+        "SRWMX-English-v0.9.8.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.8/SRWMX-English-v0.9.8.xdelta",
+        "SRWMX-English-v0.9.7-to-v0.9.8.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.8/SRWMX-English-v0.9.7-to-v0.9.8.xdelta",
+        "SRWMX-PS2-English-v0.9.8.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.8/SRWMX-PS2-English-v0.9.8.xdelta",
+        "SRWMX-PS2-English-v0.9.7-to-v0.9.8.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.8/SRWMX-PS2-English-v0.9.7-to-v0.9.8.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-Z",
       "tag": "v0.9.0",
       "legacy": true,
@@ -6965,6 +7883,342 @@
       }
     },
     {
+      "repo": "retro-trans/SRW-Z",
+      "tag": "v0.9.93",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "srw-z",
+        "game_name": "Super Robot Wars Z",
+        "platform": "PS2",
+        "version": "0.9.93",
+        "source_commit": "c57869ae05068546844c1f367331c551885223f1",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-z"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "SRWZ-English-v0.9.93.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "ddbedefc0061213c50928fb213a7fb277c0345f01dab7386adc0383638a78cd2",
+            "source_sha1": "e8dbe37e88afe8f82d48889b0775274ccde3cf99",
+            "source_bytes": 3758358528,
+            "target_sha256": "d2c14f86f8f61935779261bba1da9c21593c91a89f4a5056e0484c9e66b1c94c",
+            "target_sha1": "7c1574ef325ad5644e75fd8e6e00c6d1f2d0b52f",
+            "target_bytes": 3763404800,
+            "patch_sha256": "43f056b5d79e602194c2d4eb596fe60a0bdc0b8f557691b486c9af471484f16d",
+            "patch_bytes": 171196693
+          },
+          {
+            "patch": "SRWZ-English-v0.9.92-to-v0.9.93.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.9.92",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "9d9a66e4354557daf16d46505b400427e1c7d03477ba54e142445e9e2ad49852",
+            "source_sha1": "62af7c8c933555a51e513fd020fdb2c669234951",
+            "source_bytes": 3763404800,
+            "target_sha256": "d2c14f86f8f61935779261bba1da9c21593c91a89f4a5056e0484c9e66b1c94c",
+            "target_sha1": "7c1574ef325ad5644e75fd8e6e00c6d1f2d0b52f",
+            "target_bytes": 3763404800,
+            "patch_sha256": "ee938a70e72154f0c1a1db420c10492791753595423d69f71af87a9b74b30167",
+            "patch_bytes": 151013436
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.93.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "950e2759d0d7482387d97d6df31325d9e352097a23e0bb4724073d1538d8cf77",
+            "source_sha1": "2ebadb5c8fa764135206eaec2044ea5482dd4d6b",
+            "source_bytes": 3755081728,
+            "target_sha256": "02160fbf14b788ff5b726b26f4ef16cd82f693b9612974ebca0e146ac0789110",
+            "target_sha1": "53467a623a9c8f7700a1bf1623ea16e80bd7330e",
+            "target_bytes": 3760525312,
+            "patch_sha256": "1962c575c259a3ac52be5d2d6093f412a4296dc6108e2684c3f18e780849113e",
+            "patch_bytes": 170181951
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.92-to-v0.9.93.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "0.9.92",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "f9e01be3f50906f02e6e66dc1557d6cfc3cea17d5226a3a707ab79bf4757f7b6",
+            "source_sha1": "2e16f97668ec46cd0e5934c5311990ba21486f5d",
+            "source_bytes": 3760525312,
+            "target_sha256": "02160fbf14b788ff5b726b26f4ef16cd82f693b9612974ebca0e146ac0789110",
+            "target_sha1": "53467a623a9c8f7700a1bf1623ea16e80bd7330e",
+            "target_bytes": 3760525312,
+            "patch_sha256": "a88854abdb9963839d32819c1406bb23bd357e61b69446a7b3f40feedb499176",
+            "patch_bytes": 151013480
+          }
+        ],
+        "build_provenance": {
+          "repository_snapshot_note": "source_commit pins the upstream snapshot, not a complete recipe for cumulative local changes. Local inputs, validators and review evidence are fingerprinted below.",
+          "base_images": [
+            {
+              "edition": "original",
+              "output": "E:\\Projects\\SRW Z\\SRW Z English Original v0.9.92 - Roger choice 2026-12-06.iso",
+              "sha256": "6bec64cf3ea771be942af17b3d0d7d2c8ebe14e3e4a97b736b0e3facdbca678b"
+            },
+            {
+              "edition": "best",
+              "output": "E:\\Projects\\SRW Z\\SRW Z English Best v0.9.92 - Roger choice 2026-12-06.iso",
+              "sha256": "4ed1b73fe95cf707de875f681c27e90a07f71225da29f389eef3c0df236c91ce"
+            }
+          ],
+          "previous_release_manifest_sha256": "223f42122e08ca6f76160216575d694d0befa4bea52cec185f027072072882be",
+          "official_naming": {
+            "source": "https://gundam-official.com/",
+            "precedence": "Dedicated English series profiles",
+            "retained_from": "0.9.92"
+          },
+          "catalog_registration": {
+            "registry_file_sha": "31d8195c1421ad70419ae9887c37362c5406bbd1",
+            "identifier_source": "retro_trans/resources/game-library.json"
+          },
+          "local_tool_sha256": {
+            "_work/release-v0.9.93/release_build.py": "11ac8326bbc82c344d4b0f77c30565fabd553ada5b992b1f5d42df05429052f3",
+            "_work/release-v0.9.93/validation_scope.py": "6cc89585d29ae6ef8bd79cf9641ba0d8b36b51a709f7330f167d4bf7f65313c9",
+            "_work/release-v0.9.93/package.py": "36e6b8eb62f9fcf59b48b54d8c7ee5426dd217db1df42844ffc5d9802daa28ee",
+            "_work/roger-choice-2026-12-06/build.py": "73b1bc81f8d2760827b5cda464fbbcf712280543b4d3e37dc3bd22da19120721",
+            "_work/roger-choice-2026-12-06/prepare.py": "1b873a873c2884c2448dd4fa7f5cc1edb90cf23ab459ff8ea6a70578cfd1f5c8",
+            "_work/auto-circuit-2026-12-02/build.py": "48001c54702ab4c475d7aae4fc96346dd3c3d6fe75446c14c568ba9ee24f9498",
+            "_work/six-reports-2026-12-02/prepare_art.py": "2241ea934f1d2cd4546fae884923e0c0287043e536a4b2d99cb57976a9fd0f63",
+            "best_adapter/stage.py": "9be109c4831d7cfad95ee1fe89b6d61aa5339ea05a073acdd52c28a5ad3c3bb3"
+          },
+          "review_evidence_sha256": {
+            "_work/mode-credits-2026-12-01/REPORT.md": "0c63694f4d038a1c4c9c8f751753f72cfbf376802859f1742745353110f8f594",
+            "_work/mesa-names-2026-12-02/REPORT.md": "19464bb9623d938f61bd1bd90ae4d9da7e68c01752fa3569cfc5f45c8f2963a7",
+            "_work/six-reports-2026-12-02/REPORT.md": "fb247d48f9e95444d9e810d21409e7c8afd87ba02433a76749a5bb8ccb1316a2",
+            "_work/auto-circuit-2026-12-02/REPORT.md": "cfeb1eb5c633962753daeb4dcd69b585503f35b06a12f709790e3182a97ca5f1",
+            "_work/roger-choice-2026-12-06/REPORT.md": "22496bb9fd5407ab106e3f190ed2989ab4f5b20b2ad8db9e3d8453bf5cf7e69b"
+          },
+          "pending": "Fresh in-game UI/scene audio confirmation and a full playthrough remain pending. Best remains experimental."
+        }
+      },
+      "assets": {
+        "SRWZ-English-v0.9.93.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.93/SRWZ-English-v0.9.93.xdelta",
+        "SRWZ-English-v0.9.92-to-v0.9.93.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.93/SRWZ-English-v0.9.92-to-v0.9.93.xdelta",
+        "SRWZ-English-Best-v0.9.93.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.93/SRWZ-English-Best-v0.9.93.xdelta",
+        "SRWZ-English-Best-v0.9.92-to-v0.9.93.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.93/SRWZ-English-Best-v0.9.92-to-v0.9.93.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/SRW-Z",
+      "tag": "v0.9.94",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "srw-z",
+        "game_name": "Super Robot Wars Z",
+        "platform": "PS2",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-z"
+          }
+        ],
+        "version": "0.9.94",
+        "source_commit": "e62a817667b3724a5bbb4a7bebc08ac554fbbad1",
+        "patches": [
+          {
+            "patch": "SRWZ-English-v0.9.94.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "ddbedefc0061213c50928fb213a7fb277c0345f01dab7386adc0383638a78cd2",
+            "source_sha1": "e8dbe37e88afe8f82d48889b0775274ccde3cf99",
+            "source_bytes": 3758358528,
+            "target_sha256": "fa4c7765bef044bc3c13af31a8949c6b838e1ec752290c05323a2d609b2e74c8",
+            "target_sha1": "36144aa5dbb614232972d732b0824e9f76a2d91f",
+            "target_bytes": 3763404800,
+            "patch_sha256": "980c37e61f83d9bdbbc1c0e10f436382af17b21e0b2363e8292b113c07f02495",
+            "patch_bytes": 170994609
+          },
+          {
+            "patch": "SRWZ-English-v0.9.93-to-v0.9.94.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.9.93",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "d2c14f86f8f61935779261bba1da9c21593c91a89f4a5056e0484c9e66b1c94c",
+            "source_sha1": "7c1574ef325ad5644e75fd8e6e00c6d1f2d0b52f",
+            "source_bytes": 3763404800,
+            "target_sha256": "fa4c7765bef044bc3c13af31a8949c6b838e1ec752290c05323a2d609b2e74c8",
+            "target_sha1": "36144aa5dbb614232972d732b0824e9f76a2d91f",
+            "target_bytes": 3763404800,
+            "patch_sha256": "938cb388cf3c5888bcbc3107cacd3fffe8cd9fff1983d4e870c95b322c3f84a0",
+            "patch_bytes": 557436
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.94.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "950e2759d0d7482387d97d6df31325d9e352097a23e0bb4724073d1538d8cf77",
+            "source_sha1": "2ebadb5c8fa764135206eaec2044ea5482dd4d6b",
+            "source_bytes": 3755081728,
+            "target_sha256": "e7d6681f188818ddad8d4f83c54086f9aba453388e4491a754896d354d138814",
+            "target_sha1": "60913cf90badca03de30e1d7c5f797f95875bec1",
+            "target_bytes": 3760525312,
+            "patch_sha256": "fca548e9b9fa09a0537c243d335822d7ef7f7abb781e63332a24927c7c7a18c4",
+            "patch_bytes": 170052056
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.93-to-v0.9.94.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "0.9.93",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "02160fbf14b788ff5b726b26f4ef16cd82f693b9612974ebca0e146ac0789110",
+            "source_sha1": "53467a623a9c8f7700a1bf1623ea16e80bd7330e",
+            "source_bytes": 3760525312,
+            "target_sha256": "e7d6681f188818ddad8d4f83c54086f9aba453388e4491a754896d354d138814",
+            "target_sha1": "60913cf90badca03de30e1d7c5f797f95875bec1",
+            "target_bytes": 3760525312,
+            "patch_sha256": "460517f1055451d9774606d313ef1c9e42ea8948ceabdf042476a5020d739638",
+            "patch_bytes": 550854
+          }
+        ],
+        "build_provenance": {
+          "repository_snapshot_note": "The commit pins the upstream repository. The Library review and disc inputs were prepared locally.",
+          "previous_release_manifest_sha256": "2e79ab44074615ee18da24e2d2158ad21365a83cb67833bd21c0dba191bc9258",
+          "unstamped_image_sha256": {
+            "original": "1cb2e1d496ec754f4d44f0af052ac1a7e620b3821e21c028349e23562a9e426b",
+            "best": "514e50eb5487f7a43ad137239fd1f7ee1d79d29e5ca37a12f2be7eaaad034712"
+          },
+          "library_draft_sha256": "3de3f5abb948ce3d9ef9ffd2d8f5340fd4d8de6a95f9b0ec8d2e94bc4f0aa522",
+          "library_proof_sha256": "118fce2a6bf8369244256d60f8cb4a9b505e74a2926fc7d066c0d2483eae0e5e"
+        }
+      },
+      "assets": {
+        "SRWZ-English-v0.9.94.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.94/SRWZ-English-v0.9.94.xdelta",
+        "SRWZ-English-v0.9.93-to-v0.9.94.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.94/SRWZ-English-v0.9.93-to-v0.9.94.xdelta",
+        "SRWZ-English-Best-v0.9.94.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.94/SRWZ-English-Best-v0.9.94.xdelta",
+        "SRWZ-English-Best-v0.9.93-to-v0.9.94.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.94/SRWZ-English-Best-v0.9.93-to-v0.9.94.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/SRW-Z",
+      "tag": "v0.9.95",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "srw-z",
+        "game_name": "Super Robot Wars Z",
+        "platform": "PS2",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-z"
+          }
+        ],
+        "version": "0.9.95",
+        "source_commit": "0104eec854a7d01787d2841f89bc0a4e48251dae",
+        "patches": [
+          {
+            "patch": "SRWZ-English-v0.9.95.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "ddbedefc0061213c50928fb213a7fb277c0345f01dab7386adc0383638a78cd2",
+            "source_sha1": "e8dbe37e88afe8f82d48889b0775274ccde3cf99",
+            "source_bytes": 3758358528,
+            "target_sha256": "efdd65ab103908d45da0d0c3f245e0ff34756a4d4ba73c1a051de8cdb3174f08",
+            "target_sha1": "8dc788843cbee2e42e59bff542032f57f4a69849",
+            "target_bytes": 3763404800,
+            "patch_sha256": "80d3ffabdc36cfb62612669aa1beb3aef2a1fef61d57128c0efc1d35bfb06321",
+            "patch_bytes": 192976869
+          },
+          {
+            "patch": "SRWZ-English-v0.9.94-to-v0.9.95.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.9.94",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "fa4c7765bef044bc3c13af31a8949c6b838e1ec752290c05323a2d609b2e74c8",
+            "source_sha1": "36144aa5dbb614232972d732b0824e9f76a2d91f",
+            "source_bytes": 3763404800,
+            "target_sha256": "efdd65ab103908d45da0d0c3f245e0ff34756a4d4ba73c1a051de8cdb3174f08",
+            "target_sha1": "8dc788843cbee2e42e59bff542032f57f4a69849",
+            "target_bytes": 3763404800,
+            "patch_sha256": "2f16ef57c1f0dd2500f283f67b613fbe9e8fbeb6deff75006cc5739c2ca2e20e",
+            "patch_bytes": 228510
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.95.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "950e2759d0d7482387d97d6df31325d9e352097a23e0bb4724073d1538d8cf77",
+            "source_sha1": "2ebadb5c8fa764135206eaec2044ea5482dd4d6b",
+            "source_bytes": 3755081728,
+            "target_sha256": "e62ab124825ebb6419d754154b7fa33eced00a2e151639e8fc068b94d369df90",
+            "target_sha1": "903fded7b2f5873f3ac7f834422b05355efb9279",
+            "target_bytes": 3760525312,
+            "patch_sha256": "bc496dc771e3cd31aa32291d389edae678e97b0ed14581cd48324768cc72fce0",
+            "patch_bytes": 190545535
+          },
+          {
+            "patch": "SRWZ-English-Best-v0.9.94-to-v0.9.95.xdelta",
+            "edition": "best",
+            "language": "en",
+            "source_version": "0.9.94",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "e7d6681f188818ddad8d4f83c54086f9aba453388e4491a754896d354d138814",
+            "source_sha1": "60913cf90badca03de30e1d7c5f797f95875bec1",
+            "source_bytes": 3760525312,
+            "target_sha256": "e62ab124825ebb6419d754154b7fa33eced00a2e151639e8fc068b94d369df90",
+            "target_sha1": "903fded7b2f5873f3ac7f834422b05355efb9279",
+            "target_bytes": 3760525312,
+            "patch_sha256": "fa0027e27ccf72ae17bad069a6b5ce78c5cf03b0de1cd263536912431ce24970",
+            "patch_bytes": 225429
+          }
+        ],
+        "build_provenance": {
+          "repository_snapshot_note": "Upstream source snapshot and locally verified Scenario Chart repair.",
+          "previous_release_manifest_sha256": "b2d900527e890942bd8e2f96efeee255f91fe0b8c39a0e430691750c7a1e3de1",
+          "repair_verification_sha256": "b8092b0e7a16bcc5b6413131fc9fe16b569a4b0341e3a058bb4b1a69d1708da2",
+          "release_script_sha256": "10678024e5fea7e48f64b60eb6253fff472a0ce9ba516fc9c412cfc59333cc53",
+          "repaired_pre_stamp_sha256": {
+            "original": "b09c8f2c37fd5a6f54db562a6094a456f21a6a22fadc106de8c71eee0ac0bca6",
+            "best": "cfe4ffa0a530040cbe0a85a8e20ceee6aaddeda1d250709b4f5c94382e72a01b"
+          }
+        }
+      },
+      "assets": {
+        "SRWZ-English-v0.9.95.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.95/SRWZ-English-v0.9.95.xdelta",
+        "SRWZ-English-v0.9.94-to-v0.9.95.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.95/SRWZ-English-v0.9.94-to-v0.9.95.xdelta",
+        "SRWZ-English-Best-v0.9.95.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.95/SRWZ-English-Best-v0.9.95.xdelta",
+        "SRWZ-English-Best-v0.9.94-to-v0.9.95.xdelta": "https://github.com/retro-trans/SRW-Z/releases/download/v0.9.95/SRWZ-English-Best-v0.9.94-to-v0.9.95.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-Z-Special-Disc",
       "tag": "v0.3.0",
       "manifest": {
@@ -7112,6 +8366,63 @@
         "SRWZ-SP-English-v0.3.20.xdelta": "https://github.com/retro-trans/SRW-Z-Special-Disc/releases/download/v0.3.20/SRWZ-SP-English-v0.3.20.xdelta",
         "SRWZ-SP-English-v0.3.0-to-v0.3.20.xdelta": "https://github.com/retro-trans/SRW-Z-Special-Disc/releases/download/v0.3.20/SRWZ-SP-English-v0.3.0-to-v0.3.20.xdelta",
         "SRWZ-SP-English-v0.3.16-to-v0.3.20.xdelta": "https://github.com/retro-trans/SRW-Z-Special-Disc/releases/download/v0.3.20/SRWZ-SP-English-v0.3.16-to-v0.3.20.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/SRW-Z-Special-Disc",
+      "tag": "v0.9.0",
+      "manifest": {
+        "game_id": "srw-z-special-disc",
+        "game_name": "Super Robot Taisen Z Special Disc",
+        "platform": "PS2",
+        "version": "0.9.0",
+        "source_commit": "e8020c4fefae96cc4de8798954f09864aeb4ae6f",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "SRWZ-SP-English-v0.9.0.xdelta",
+            "edition": "Japan (SLPS-25920)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "c3bd8c1af4e411e5ab2ae2d4be877170b6ab1ea9b51fa62bc0b91a51ba1a2952",
+            "source_bytes": 3791781888,
+            "target_sha256": "d6f89d23a7956b56aac16464eb77b8f07bf2475c4f315b7f63c0535758544244",
+            "target_bytes": 3791781888,
+            "patch_sha256": "46ed1170cc069b0756b469d0d4d664b5d620a3a169aa8a4f69fcd7a24b498976",
+            "patch_bytes": 46622612,
+            "source_sha1": "e1e484ff65688313b6acaea117b115d7ba6bfbc4",
+            "target_sha1": "bfdbd7effa95bbc56781882be121e4e20bef92a6"
+          },
+          {
+            "patch": "SRWZ-SP-English-v0.3.20-to-v0.9.0.xdelta",
+            "edition": "Japan (SLPS-25920)",
+            "language": "en",
+            "source_version": "0.3.20",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "414c0228a9bf23caeeb697aacda6cf69a9bfc95d2fb88dc6ab0a2b31309053f6",
+            "source_bytes": 3791781888,
+            "target_sha256": "d6f89d23a7956b56aac16464eb77b8f07bf2475c4f315b7f63c0535758544244",
+            "target_bytes": 3791781888,
+            "patch_sha256": "59c33ef658ad523120967f2814f6ae09b0ddfd4d7cfa90fc7dafc76a9d26e35c",
+            "patch_bytes": 24007254,
+            "source_sha1": "0794ecd0543c512458514af62e6cd6269a8be23c",
+            "target_sha1": "bfdbd7effa95bbc56781882be121e4e20bef92a6"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-z-special-disc"
+          }
+        ]
+      },
+      "assets": {
+        "SRWZ-SP-English-v0.9.0.xdelta": "https://github.com/retro-trans/SRW-Z-Special-Disc/releases/download/v0.9.0/SRWZ-SP-English-v0.9.0.xdelta",
+        "SRWZ-SP-English-v0.3.20-to-v0.9.0.xdelta": "https://github.com/retro-trans/SRW-Z-Special-Disc/releases/download/v0.9.0/SRWZ-SP-English-v0.3.20-to-v0.9.0.xdelta"
       }
     },
     {
@@ -7388,6 +8699,95 @@
         "sha256": "3427f86b1e0647a74a877564399d63a175c446994e9b4b2ef898f22badfced0f"
       },
       "vita_min_app_version": "0.5.4"
+    },
+    {
+      "repo": "retro-trans/SRW-Z3",
+      "tag": "v0.9.10",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "srw-z3-jigoku-ps3",
+        "game_name": "Super Robot Taisen Z3: Jigoku-hen (PS3)",
+        "platform": "PS3",
+        "version": "0.9.10",
+        "application_version": "01.02",
+        "prerelease": false,
+        "patches": [
+          {
+            "patch": "SRW-Z3-PS3-English-0.9.10-from-original.xdelta",
+            "edition": "jp-bljs10256",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "1b45cdd1651b98fe24b544223488289790ae87d5f82f1db272285fb4e4dffa89",
+            "source_bytes": 4431872000,
+            "target_sha256": "2d5188a56ce9e1ea4d35413c2eb0f85645a81190d96f4ac1438963622956af61",
+            "target_bytes": 5057871872,
+            "patch_sha256": "6a65968dde9fa73151f938d64e6107263b0cb4452cf46073d31b1f5045890aa2",
+            "patch_bytes": 155368187
+          },
+          {
+            "patch": "SRW-Z3-PS3-English-0.9.9-to-0.9.10.xdelta",
+            "edition": "jp-bljs10256",
+            "language": "en",
+            "source_version": "0.9.9",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "e7b222a2c8973bf7837ff0594782fbe66f6e709d2bfdb12dfd5e13d1278b52da",
+            "source_bytes": 5045354496,
+            "target_sha256": "2d5188a56ce9e1ea4d35413c2eb0f85645a81190d96f4ac1438963622956af61",
+            "target_bytes": 5057871872,
+            "patch_sha256": "a95277dace959ff9062020274913c4a0b0dd35a5dd577691ef8af142a2127689",
+            "patch_bytes": 25537021
+          }
+        ],
+        "source_commit": "2d2566d070f0129765a540f2be6a44f668069224",
+        "public_tag_commit": "4da86b0bac2a664d97d3cd969ef734f2485a92fd",
+        "shared_content": {
+          "schema": 1,
+          "language": "en",
+          "sha256": "3fe0757c6b67ee6105485ce8412598b9c541739e5e05c126982b86b89893f0a9",
+          "file_count": 1347
+        },
+        "package_ids": [
+          {
+            "platform": "PS3",
+            "kind": "title-id",
+            "id": "BLJS10256"
+          }
+        ],
+        "translation_source_manifest_sha256": "56065186526646abcd7a2b4a4abd7723231d5cafbe41383171d8a8dbd50e5a3e"
+      },
+      "assets": {
+        "SRW-Z3-PS3-English-0.9.10-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/SRW-Z3-PS3-English-0.9.10-from-original.xdelta",
+        "SRW-Z3-PS3-English-0.9.9-to-0.9.10.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/SRW-Z3-PS3-English-0.9.9-to-0.9.10.xdelta"
+      },
+      "vita_repatch": {
+        "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/VITA-REPATCH.json",
+        "bytes": 59353,
+        "sha256": "3a4b4d6d1390cbf849e493ab6f8e4c25d5eba815a08bb28c07e6d6896ab3ae30",
+        "title_id": "PCSG00264",
+        "app_version": "01.00",
+        "build": "0.9.10"
+      },
+      "ps3_dlc": {
+        "profile": {
+          "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/PS3-DLC.json",
+          "bytes": 16448,
+          "sha256": "b1e6810aff635b045abcf4c503dd985726e3ebd6b51ee9fb970e7f8ac10c6cdc"
+        },
+        "archive": {
+          "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/SRW-Z3-v0.9.10-PS3-DLC-patches.zip",
+          "bytes": 2308100,
+          "sha256": "3f8ec853af15f66945ce4cd7866a2548c3a32ae12facdb7756fc56f5ba4184d3"
+        }
+      },
+      "vita_archive": {
+        "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.10/SRW-Z3-v0.9.10-Vita-rePatch-patches.zip",
+        "bytes": 16299990,
+        "sha256": "5c4bbe8186246858208ef1344685391ed5d1af47ec921f5ba67875d03cd8f3a5"
+      },
+      "vita_min_app_version": "0.5.16"
     },
     {
       "repo": "retro-trans/SRW-Z3",
@@ -8012,6 +9412,59 @@
       "assets": {
         "SRW-Z3-2-PS3-English-0.5.44-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.44/SRW-Z3-2-PS3-English-0.5.44-from-original.xdelta",
         "SRW-Z3-2-PS3-English-0.5.44-from-0.5.40.xdelta": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.44/SRW-Z3-2-PS3-English-0.5.44-from-0.5.40.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/SRW-Z3-2",
+      "tag": "v0.5.60",
+      "manifest": {
+        "game_id": "srw-z3-tengoku-ps3",
+        "game_name": "Super Robot Taisen Z3: Tengoku-hen (PS3)",
+        "platform": "PS3",
+        "version": "0.5.60",
+        "source_commit": "d29b1260e6196ce64f3300c5145499abfe585230",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta",
+            "edition": "jp-bljs10299",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "803df496be059d43a6045bd06e31a7def0d96f721ef8147e0d6efff81d125b99",
+            "source_bytes": 4888199168,
+            "target_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa",
+            "target_bytes": 5290917888,
+            "patch_sha256": "39caa0836387b7cbdde26dfbadec2acd5f59205965d79404ddf9c1d98d61643d",
+            "patch_bytes": 205107893
+          },
+          {
+            "patch": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta",
+            "edition": "jp-bljs10299",
+            "language": "en",
+            "source_version": "0.5.51",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "ece8ec2f3ba945329d13bbf8170703f55b9896622990a04a99437698765fb0f9",
+            "source_bytes": 5289738240,
+            "target_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa",
+            "target_bytes": 5290917888,
+            "patch_sha256": "f2d8e70942e6901a17743937a0df2ee778601d4e8ad6203dcc1109534e47d933",
+            "patch_bytes": 22232942
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS3",
+            "kind": "title-id",
+            "id": "BLJS10299"
+          }
+        ]
+      },
+      "assets": {
+        "SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta",
+        "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta"
       }
     },
     {
@@ -10278,6 +11731,112 @@
       }
     },
     {
+      "repo": "retro-trans/Tengai-Makyou-II",
+      "tag": "v0.8.7",
+      "manifest": {
+        "game_id": "tengai-makyou-ii",
+        "game_name": "Tengai Makyou II: Manji Maru",
+        "platform": "GameCube",
+        "version": "0.8.7",
+        "source_commit": "48a22f7551f86c8a466a8e406f5edb42c43f0a24",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Tengai-Makyou-II-English-v0.8.7.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "0f6840aebaa0cc5ed71ffbef6692037f6a3292d88ae8d338626f96b58bafe470",
+            "source_bytes": 1459978240,
+            "target_sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7",
+            "target_bytes": 1459978240,
+            "patch_sha256": "03b63654de5a323ee9f449a7758bbafda123d9714c4c5bb2635469b514f00baa",
+            "patch_bytes": 2732494
+          },
+          {
+            "patch": "Tengai-Makyou-II-English-v0.8.6-to-v0.8.7.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "0.8.6",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "05478cccc8a09ec692778a54167d42efe69c8d764066dd88dc2ee6ce9aa4c7a6",
+            "source_bytes": 1459978240,
+            "target_sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7",
+            "target_bytes": 1459978240,
+            "patch_sha256": "5e3e610d0f2f737293abfd6bddeb8f0847467df4dfeb85fe3c76fb143fe8d54f",
+            "patch_bytes": 93733
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "GameCube",
+            "kind": "disc-id",
+            "id": "GT2J18"
+          }
+        ]
+      },
+      "assets": {
+        "Tengai-Makyou-II-English-v0.8.7.xdelta": "https://github.com/retro-trans/Tengai-Makyou-II/releases/download/v0.8.7/Tengai-Makyou-II-English-v0.8.7.xdelta",
+        "Tengai-Makyou-II-English-v0.8.6-to-v0.8.7.xdelta": "https://github.com/retro-trans/Tengai-Makyou-II/releases/download/v0.8.7/Tengai-Makyou-II-English-v0.8.6-to-v0.8.7.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Tengai-Makyou-II",
+      "tag": "v0.8.8",
+      "manifest": {
+        "game_id": "tengai-makyou-ii",
+        "game_name": "Tengai Makyou II: Manji Maru",
+        "platform": "GameCube",
+        "version": "0.8.8",
+        "source_commit": "dfba35b82312424d11f5ccf15d80fc21c9a75a45",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Tengai-Makyou-II-English-v0.8.8.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "0f6840aebaa0cc5ed71ffbef6692037f6a3292d88ae8d338626f96b58bafe470",
+            "source_bytes": 1459978240,
+            "target_sha256": "b71d5d9c2e5b438a5482c988718efc663fd7b05ecffe5d9b0281b03be27f140f",
+            "target_bytes": 1459978240,
+            "patch_sha256": "15247392004df7fe8a493a1f3155b30f5984f487e917e679b95dd2fae657c439",
+            "patch_bytes": 2734599
+          },
+          {
+            "patch": "Tengai-Makyou-II-English-v0.8.7-to-v0.8.8.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "0.8.7",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7",
+            "source_bytes": 1459978240,
+            "target_sha256": "b71d5d9c2e5b438a5482c988718efc663fd7b05ecffe5d9b0281b03be27f140f",
+            "target_bytes": 1459978240,
+            "patch_sha256": "0ead7ff6c32c9e8d26d52336abf4b40489a6c2c95869ca1e07c3610844508abf",
+            "patch_bytes": 9640
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "GameCube",
+            "kind": "disc-id",
+            "id": "GT2J18"
+          }
+        ]
+      },
+      "assets": {
+        "Tengai-Makyou-II-English-v0.8.8.xdelta": "https://github.com/retro-trans/Tengai-Makyou-II/releases/download/v0.8.8/Tengai-Makyou-II-English-v0.8.8.xdelta",
+        "Tengai-Makyou-II-English-v0.8.7-to-v0.8.8.xdelta": "https://github.com/retro-trans/Tengai-Makyou-II/releases/download/v0.8.8/Tengai-Makyou-II-English-v0.8.7-to-v0.8.8.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Vampir",
       "tag": "v0.6.0",
       "manifest": {
@@ -10306,6 +11865,44 @@
       },
       "assets": {
         "Vampir-Track1-English-v0.6.0.xdelta": "https://github.com/retro-trans/Vampir/releases/download/v0.6.0/Vampir-Track1-English-v0.6.0.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/Winning-Post-7-2013",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "winning-post-7-2013",
+        "game_name": "Winning Post 7 2013",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "902f54a9002089cc643e1063e18def8e3f631fc5",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Winning-Post-7-2013-English-v0.8.0-PPSSPP-HD.xdelta",
+            "edition": "Japan v1.02 (NPJH50747) PPSSPP HD",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "ceb972e02db46b2ddcecfac94061ce637d648502c78ecec5c896cc2f6df0d106",
+            "source_bytes": 1358626816,
+            "target_sha256": "6c8b2ab62a6e4c0c7dc5df802b83cd52a521b169166be7cba815e7942545f362",
+            "target_bytes": 1400006656,
+            "patch_sha256": "5bb0cd9468713faecf4e3e4e4ea2a722526a5ed2cf44e94a9d1fb6cbc53c4f93",
+            "patch_bytes": 12898159
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "NPJH50747"
+          }
+        ]
+      },
+      "assets": {
+        "Winning-Post-7-2013-English-v0.8.0-PPSSPP-HD.xdelta": "https://github.com/retro-trans/Winning-Post-7-2013/releases/download/v0.8.0/Winning-Post-7-2013-English-v0.8.0-PPSSPP-HD.xdelta"
       }
     },
     {
@@ -11060,6 +12657,306 @@
       "assets": {
         "Rayblade-English-v0.7.51.dcp": "https://github.com/retro-trans/Seireiki-Rayblade/releases/download/v0.7.51/Rayblade-English-v0.7.51.dcp",
         "Rayblade-English-v0.7.50-to-v0.7.51-upgrade.dcp": "https://github.com/retro-trans/Seireiki-Rayblade/releases/download/v0.7.51/Rayblade-English-v0.7.50-to-v0.7.51-upgrade.dcp"
+      }
+    },
+    {
+      "repo": "retro-trans/Seireiki-Rayblade",
+      "tag": "v0.7.56",
+      "manifest": {
+        "schema_version": 1,
+        "format": "DCP",
+        "game_id": "seireiki-rayblade",
+        "game_name": "Seireiki Rayblade",
+        "platform": "Dreamcast",
+        "language": "en",
+        "version": "0.7.56",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "149ba777d6f9d733fe6ac03ee510a9480cb34369",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "project",
+            "id": "seireiki-rayblade"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "Rayblade-English-v0.7.56.dcp",
+            "bytes": 4622779,
+            "sha256": "567e6a1b6e0611d23d9acf7853d4ddc56fbf7fb34c29f04f3f6985f4138d5441",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "seireiki-rayblade",
+              "game_name": "Seireiki Rayblade",
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.7.56",
+              "version": "0.7.56",
+              "source_tree_sha256": "81addd42981923ba95636d06e912598b61f275069082cef62938add7d0416db3",
+              "target_tree_sha256": "6879490c8da3ebfdef3595861971b65d2672d5070900c7a3bb8ff3b8f2baf1fd",
+              "bootsector_invariant_sha256": "05aadce6ab93f677cb121cbb1c7135d34ef516848976e66d4fdad81597148853",
+              "game_files": 140,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "upstream_commit": "8b352f959bcc56ab39174c9e311b7ab7f0d522a2",
+              "font": "Original Skies Native 1x only",
+              "diagnostic": false,
+              "public_release": true,
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "project",
+                  "id": "seireiki-rayblade"
+                }
+              ],
+              "hardware_result": "The project owner confirmed the 0.7.56 ranged attack fix on Dreamcast. Individual test cases were not itemized.",
+              "known_issues": [
+                "Stage 9 CG issue #5, Chapter 6 save label overlap and one unidentified room tag.",
+                "503 held story rows, independent proofreading, full routes and extended sessions remain open."
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "7b1aa484d8182e4cde8df5e9d7027d15e653528948c1c4ad5f62e940124f2664"
+              },
+              {
+                "bytes": 2389632,
+                "sha256": "4e62562304cd5995cf525d0edead622f1286195d43dc9ba613a443d57536474b"
+              },
+              {
+                "bytes": 26535264,
+                "sha256": "6513b0292f67ddf25ae53db6157deabce46c0bc1abc5dd261b5884ce2a242886"
+              },
+              {
+                "bytes": 2036832,
+                "sha256": "0f417136fb40bb897fd90c7185312133bbba5c94f1e99f8ec3739bb9909eadfa"
+              },
+              {
+                "bytes": 1157188704,
+                "sha256": "b8a0c55de28b1a486183ba11da0677ccb30c48d98d13a02bab636a8022b2841d"
+              }
+            ]
+          },
+          {
+            "patch": "Rayblade-English-v0.7.51-to-v0.7.56-upgrade.dcp",
+            "bytes": 14626,
+            "sha256": "ce7863825f9e7a5d2d33b1f0ad2bca3c8472d3faadc7ec605e8e8efb753e974c",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "seireiki-rayblade",
+              "game_name": "Seireiki Rayblade",
+              "disc": 1,
+              "source_version": "0.7.51",
+              "target_version": "0.7.56",
+              "version": "0.7.56",
+              "source_tree_sha256": "4d5dffb17075eb5aa8685e93119de8609395b8ec0d02def89c92e022b28b1d4f",
+              "target_tree_sha256": "6879490c8da3ebfdef3595861971b65d2672d5070900c7a3bb8ff3b8f2baf1fd",
+              "bootsector_invariant_sha256": "05aadce6ab93f677cb121cbb1c7135d34ef516848976e66d4fdad81597148853",
+              "game_files": 140,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "upstream_commit": "8b352f959bcc56ab39174c9e311b7ab7f0d522a2",
+              "font": "Original Skies Native 1x only",
+              "diagnostic": false,
+              "public_release": true,
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "project",
+                  "id": "seireiki-rayblade"
+                }
+              ],
+              "hardware_result": "The project owner confirmed the 0.7.56 ranged attack fix on Dreamcast. Individual test cases were not itemized.",
+              "known_issues": [
+                "Stage 9 CG issue #5, Chapter 6 save label overlap and one unidentified room tag.",
+                "503 held story rows, independent proofreading, full routes and extended sessions remain open."
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "7b1aa484d8182e4cde8df5e9d7027d15e653528948c1c4ad5f62e940124f2664"
+              },
+              {
+                "bytes": 2036832,
+                "sha256": "6048a4e8afe13531b53581b879be8f157687f64d590bfaced522a8908d2b2d50"
+              },
+              {
+                "bytes": 26497632,
+                "sha256": "3a2c0de1e9425ac747016dba54cfe9fdee579ca8c43b78fb4ebad348b408cd7c"
+              },
+              {
+                "bytes": 1860432,
+                "sha256": "66de529d83c27de27f54a54b41487e04cff061b2d19269da51f7682893f15fdf"
+              },
+              {
+                "bytes": 1156697136,
+                "sha256": "03b4e7e5b1f166c545252b60633efcdd18185033d98f5a3b9f02bd1008948dc1"
+              }
+            ]
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "26f5ffa4c583f946a6a54c1ab74c9cb4742189231a36cc74f99afd61a55a0bce",
+      "assets": {
+        "Rayblade-English-v0.7.56.dcp": "https://github.com/retro-trans/Seireiki-Rayblade/releases/download/v0.7.56/Rayblade-English-v0.7.56.dcp",
+        "Rayblade-English-v0.7.51-to-v0.7.56-upgrade.dcp": "https://github.com/retro-trans/Seireiki-Rayblade/releases/download/v0.7.56/Rayblade-English-v0.7.51-to-v0.7.56-upgrade.dcp"
+      }
+    },
+    {
+      "repo": "retro-trans/es",
+      "tag": "v0.5.0",
+      "manifest": {
+        "schema_version": 1,
+        "format": "DCP",
+        "game_id": "es",
+        "game_name": "es",
+        "platform": "Dreamcast",
+        "language": "en",
+        "version": "0.5.0",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "c0b64f427b0d6003a6bf694f0f536b5a91ebd589",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T45501M"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "es-English-v0.5.0-Disc1.dcp",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.5.0",
+              "version": "0.5.0",
+              "source_tree_sha256": "62c48025ab02fa7af9de06d2c6afdf5734de2180d9b2e12dd1e94449abe995b2",
+              "target_tree_sha256": "adb64287e9a38f766a50ffe8246861ac04a1fc0edda60e77d12eb0e575550093",
+              "bootsector_invariant_sha256": "cbff1c210b5402f44790ae3db75e2736dae87d73a95921edd4f3e7d599ee677c",
+              "game_files": 15,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "2512a2a2c90ae0805c30cfe4d9a88833cb54696b42d76db877e684bcfd17c6c1"
+              },
+              {
+                "bytes": 3043488,
+                "sha256": "b4907896549efbe09bf54f3cf3bd3b06e70375c4ec4214bae5111e21a73d0550"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "e1fc0d1fb0ed3a1acc7ef3ded38693567ea4f6ac3e3dcaa6a3a796094db0a142"
+              }
+            ],
+            "bytes": 1549523,
+            "sha256": "4938839e7e00deb6bf457f2f73906108c7f1564a87b9f1cde868c6dacb59f285"
+          },
+          {
+            "patch": "es-English-v0.5.0-Disc2.dcp",
+            "edition": "jp-disc2",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 2,
+              "source_version": "original",
+              "target_version": "0.5.0",
+              "version": "0.5.0",
+              "source_tree_sha256": "1fc0d0b03305432d5fd6e1de7b5323d15a0f14bd82dfe0bde393ed39a960dd51",
+              "target_tree_sha256": "7b565fe04bc92cc27008b3b60ec2b1e7b24751246ed7803ff40c987309644892",
+              "bootsector_invariant_sha256": "e22b87cd89107bd065d085e5ed628bc4b7a0e72e1ca18572bd4df1a899d81b38",
+              "game_files": 18,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "9675e05172d3fcd6ec58582c8277779569dff0530d4aae30486e296a06ef714d"
+              },
+              {
+                "bytes": 2344944,
+                "sha256": "7e996fbde439a63eabb30998ba3cfb662aed5faf9d76c005d4ffc7840b91cdb8"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "c040d8d1644668a70cced30716d90f6fe342e0d1681c624f241ea30037acbf38"
+              }
+            ],
+            "bytes": 1604453,
+            "sha256": "00f20521aed0fb97d4a2dc83bf1c83425b71255f8b3fc81ba2d34b3154050b3d"
+          },
+          {
+            "patch": "es-English-v0.5.0-Disc3.dcp",
+            "edition": "jp-disc3",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "es",
+              "game_name": "es",
+              "disc": 3,
+              "source_version": "original",
+              "target_version": "0.5.0",
+              "version": "0.5.0",
+              "source_tree_sha256": "64a956950da111cd34d536a98a412bdc6ae8d8f7dfa818f91ba45addec234d00",
+              "target_tree_sha256": "87f7732bfdf02ba49d541f466f3882c5d921b2145573e5eb051b632039b522ab",
+              "bootsector_invariant_sha256": "5a003dd5decbe06b42d8233829aae39f97515ab2249019e8b2f9a8e53a12f9f9",
+              "game_files": 17,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T45501M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "fc2f1bc727b1759fe955e571960e78e730594eafbb32c081fc14bf15df3dd808"
+              },
+              {
+                "bytes": 2234400,
+                "sha256": "df029cd504dc756bb7a43f808b0d62821540693f9f937b5ea33a9728a600bb46"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "cd2c92fff4a5ba77d4510a632247242645abab08afdc42f731515650cb2470c3"
+              }
+            ],
+            "bytes": 1278098,
+            "sha256": "d8eed820a1e4e1af3f1a9148868c54891481c0602e6844bf0e0fa5cc4f6cdd9f"
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "19112aa0bafffe6c7bd4ada5d044697108400d327cefbfce680f230e4481e896",
+      "assets": {
+        "es-English-v0.5.0-Disc1.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc1.dcp",
+        "es-English-v0.5.0-Disc2.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc2.dcp",
+        "es-English-v0.5.0-Disc3.dcp": "https://github.com/retro-trans/es/releases/download/v0.5.0/es-English-v0.5.0-Disc3.dcp"
       }
     }
   ],

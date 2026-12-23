@@ -11837,6 +11837,59 @@
       }
     },
     {
+      "repo": "retro-trans/Tengai-Makyou-II",
+      "tag": "v0.8.9",
+      "manifest": {
+        "game_id": "tengai-makyou-ii",
+        "game_name": "Tengai Makyou II: Manji Maru",
+        "platform": "GameCube",
+        "version": "0.8.9",
+        "source_commit": "bbd6830bc9dd559519558da69186f7cca275ab41",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Tengai-Makyou-II-English-v0.8.9.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "0f6840aebaa0cc5ed71ffbef6692037f6a3292d88ae8d338626f96b58bafe470",
+            "source_bytes": 1459978240,
+            "target_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+            "target_bytes": 1459978240,
+            "patch_sha256": "44a44a0cffcc4797046eb84066af199c80d6ed1a9f7d556d35e50fabfb2bdf07",
+            "patch_bytes": 2737345
+          },
+          {
+            "patch": "Tengai-Makyou-II-English-v0.8.8-to-v0.8.9.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "0.8.8",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "b71d5d9c2e5b438a5482c988718efc663fd7b05ecffe5d9b0281b03be27f140f",
+            "source_bytes": 1459978240,
+            "target_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+            "target_bytes": 1459978240,
+            "patch_sha256": "6cf6dad164483fd36be3972797f95924c8e1c80c951a4ac2433150c8aee5e9d0",
+            "patch_bytes": 13134
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "GameCube",
+            "kind": "disc-id",
+            "id": "GT2J18"
+          }
+        ]
+      },
+      "assets": {
+        "Tengai-Makyou-II-English-v0.8.9.xdelta": "https://github.com/retro-trans/Tengai-Makyou-II/releases/download/v0.8.9/Tengai-Makyou-II-English-v0.8.9.xdelta",
+        "Tengai-Makyou-II-English-v0.8.8-to-v0.8.9.xdelta": "https://github.com/retro-trans/Tengai-Makyou-II/releases/download/v0.8.9/Tengai-Makyou-II-English-v0.8.8-to-v0.8.9.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Vampir",
       "tag": "v0.6.0",
       "manifest": {

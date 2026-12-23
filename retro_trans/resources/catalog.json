@@ -1158,6 +1158,44 @@
       }
     },
     {
+      "repo": "retro-trans/Battle-Robot-Damashii",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "battle-robot-damashii",
+        "game_name": "Battle Robot Damashii",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "a885693336293db51cd19710298574331e04baea",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Battle-Robot-Damashii-English-v0.8.0.xdelta",
+            "edition": "Japan v1.01 (NPJH50720)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "3fb335d87797d0b1ee10ef4052363e1227f9d9fd256486fe6a0332b649d848a3",
+            "source_bytes": 660701184,
+            "target_sha256": "473ecaa959e5654cd43a861759e24e3d3f685706948c18106ee0ce32579667a9",
+            "target_bytes": 968953856,
+            "patch_sha256": "39f6ad1e072521a49f8bd30162d948826e386e21d9b72b394bc195569299616f",
+            "patch_bytes": 8710352
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "NPJH50720"
+          }
+        ]
+      },
+      "assets": {
+        "Battle-Robot-Damashii-English-v0.8.0.xdelta": "https://github.com/retro-trans/Battle-Robot-Damashii/releases/download/v0.8.0/Battle-Robot-Damashii-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Bounty-Sword-Double-Edge",
       "tag": "v0.3.19",
       "manifest": {

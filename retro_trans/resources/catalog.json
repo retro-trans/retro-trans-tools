@@ -3243,6 +3243,44 @@
       }
     },
     {
+      "repo": "retro-trans/Gunparade-Orchestra-Green-Chapter",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "gunparade-orchestra-green-chapter",
+        "game_name": "Gunparade Orchestra Green Chapter",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "f0db8cee882d2ccfcf87750e30b3df07d3c2207b",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "GPO-Green-v0.8.0.xdelta",
+            "edition": "SCPS-15108",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "88195df13f228b1f451d1ea9862a6d13116ab6cbbd0111c98a90a35b253ae6be",
+            "source_bytes": 2532507648,
+            "target_sha256": "e97170336b51182ebb83b74a860ab7016296a93378be6f911bcfa6f5399623e6",
+            "target_bytes": 2532507648,
+            "patch_sha256": "d06151b0baeb45474aa5b7599f95b9696d2b1453b11037bb4d4366fb3521ece4",
+            "patch_bytes": 6181839
+          }
+        ],
+        "package_ids": [
+          {
+            "kind": "disc-id",
+            "id": "SCPS-15108",
+            "platform": "PS2"
+          }
+        ]
+      },
+      "assets": {
+        "GPO-Green-v0.8.0.xdelta": "https://github.com/retro-trans/Gunparade-Orchestra-Green-Chapter/releases/download/v0.8.0/GPO-Green-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",
       "tag": "v0.8.0",
       "manifest": {

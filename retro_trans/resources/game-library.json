@@ -679,6 +679,18 @@
       ]
     },
     {
+      "game_id": "scandal",
+      "name": "Scandal",
+      "repo": "retro-trans/Scandal",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SCPS-15001"
+        }
+      ]
+    },
+    {
       "game_id": "seireiki-rayblade",
       "name": "Seireiki Rayblade",
       "repo": "retro-trans/Seireiki-Rayblade",

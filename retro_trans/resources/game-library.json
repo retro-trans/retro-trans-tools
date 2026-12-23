@@ -269,6 +269,18 @@
       ]
     },
     {
+      "game_id": "gunparade-orchestra-green-chapter",
+      "name": "Gunparade Orchestra Green Chapter",
+      "repo": "retro-trans/Gunparade-Orchestra-Green-Chapter",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SCPS-15108"
+        }
+      ]
+    },
+    {
       "game_id": "gunparade-orchestra-white-chapter",
       "name": "Gunparade Orchestra White Chapter",
       "repo": "retro-trans/Gunparade-Orchestra-White-Chapter",

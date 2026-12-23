@@ -9906,6 +9906,44 @@
       }
     },
     {
+      "repo": "retro-trans/Scandal",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "scandal",
+        "game_name": "Scandal",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "8e8e33a3441ffdd26e9e08bdc92d0e9be49fe5db",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SCPS-15001"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "Scandal-en-0.8.0.xdelta",
+            "edition": "Japan (SCPS-15001)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_bytes": 4310269952,
+            "source_sha256": "fd7f88ce39d64afb8b947a6636eb2a36afdc11fb0c058d8653bc1387f45cd695",
+            "target_bytes": 4314136576,
+            "target_sha256": "a9bfef25348de86f7efde4abb2c6bd2fc3e4013adbf9d36425f03061c989cdef",
+            "patch_bytes": 56455492,
+            "patch_sha256": "cfe1870f8ecbdc3f1f5b5d0b52e7bae2257cb70e5c7142f8ed4476fb9177d38d"
+          }
+        ]
+      },
+      "assets": {
+        "Scandal-en-0.8.0.xdelta": "https://github.com/retro-trans/Scandal/releases/download/v0.8.0/Scandal-en-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Seireiki-Rayblade",
       "tag": "v0.7.0",
       "manifest": {

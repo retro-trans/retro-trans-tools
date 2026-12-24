@@ -5974,6 +5974,102 @@
     },
     {
       "repo": "retro-trans/SRW-MX-Portable",
+      "tag": "v0.9.15",
+      "manifest": {
+        "game_id": "srw-mx-portable",
+        "game_name": "Super Robot Taisen MX Portable",
+        "platform": "PSP",
+        "version": "0.9.15",
+        "source_commit": "4830cbea68883ffd263755f0d0913428c7cf118f",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "SRWMX-English-v0.9.15.xdelta",
+            "edition": "ULJS-00041",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "0d76732108a9ecc20645ef388f41ffeaeb2c02f203b922c9bc2352a9e271c18b",
+            "source_bytes": 1295122432,
+            "target_sha256": "3143fa76213a10c0d782a85158a844be757629c85078e9e9d467844808e611ba",
+            "target_bytes": 1367922688,
+            "patch_sha256": "d88cc7892b2a60ca5adba1896d7f106f4e16b435ee3e97086331a019a99ee8fc",
+            "patch_bytes": 3029144,
+            "platform": "PSP",
+            "game_name": "Super Robot Taisen MX Portable"
+          },
+          {
+            "patch": "SRWMX-English-v0.9.8-to-v0.9.15.xdelta",
+            "edition": "ULJS-00041",
+            "language": "en",
+            "source_version": "0.9.8",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "20dc9a9a88251d19a50155f533229fbba83caf10ddd9ad8ea8661f48cd7cd528",
+            "source_bytes": 1367922688,
+            "target_sha256": "3143fa76213a10c0d782a85158a844be757629c85078e9e9d467844808e611ba",
+            "target_bytes": 1367922688,
+            "patch_sha256": "bf3223910e6c21a78ebc204d332296011d3731f589162003bfdc150b6f785161",
+            "patch_bytes": 5367,
+            "platform": "PSP",
+            "game_name": "Super Robot Taisen MX Portable"
+          },
+          {
+            "patch": "SRWMX-PS2-English-v0.9.15.xdelta",
+            "edition": "SLPS-25345",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "bcc9a6c5e20ffe4afc02aae482819de7b18c8bb1437a6d7a0feff096801934ce",
+            "source_bytes": 3777167360,
+            "target_sha256": "992d7e914b5bfd911fb7a71e1f64e01eb33e3a6120aba3056f3daf5e093172c3",
+            "target_bytes": 4688435200,
+            "patch_sha256": "de578da272bfd54687d27fa5fbbf6b7fe2edb769d51bded8c323b8de5f1a5616",
+            "patch_bytes": 131555609,
+            "platform": "PS2",
+            "game_name": "Super Robot Taisen MX"
+          },
+          {
+            "patch": "SRWMX-PS2-English-v0.9.8-to-v0.9.15.xdelta",
+            "edition": "SLPS-25345",
+            "language": "en",
+            "source_version": "0.9.8",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "64e90f1f55359d659c62566c89d3a4537e45aeb75cca426cc383b7f7061dc5ce",
+            "source_bytes": 4678762496,
+            "target_sha256": "992d7e914b5bfd911fb7a71e1f64e01eb33e3a6120aba3056f3daf5e093172c3",
+            "target_bytes": 4688435200,
+            "patch_sha256": "996b9ed200a4603c0ac17cb0a676047e061ca8144bfab69adb3618adad763157",
+            "patch_bytes": 61551,
+            "platform": "PS2",
+            "game_name": "Super Robot Taisen MX"
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "project",
+            "id": "srw-mx-portable"
+          },
+          {
+            "platform": "PS2",
+            "kind": "project",
+            "id": "srw-mx-portable"
+          }
+        ]
+      },
+      "assets": {
+        "SRWMX-English-v0.9.15.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.15/SRWMX-English-v0.9.15.xdelta",
+        "SRWMX-English-v0.9.8-to-v0.9.15.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.15/SRWMX-English-v0.9.8-to-v0.9.15.xdelta",
+        "SRWMX-PS2-English-v0.9.15.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.15/SRWMX-PS2-English-v0.9.15.xdelta",
+        "SRWMX-PS2-English-v0.9.8-to-v0.9.15.xdelta": "https://github.com/retro-trans/SRW-MX-Portable/releases/download/v0.9.15/SRWMX-PS2-English-v0.9.8-to-v0.9.15.xdelta"
+      }
+    },
+    {
+      "repo": "retro-trans/SRW-MX-Portable",
       "tag": "v0.9.5",
       "manifest": {
         "game_id": "srw-mx-portable",

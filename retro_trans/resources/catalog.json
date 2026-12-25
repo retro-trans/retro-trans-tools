@@ -9103,6 +9103,114 @@
     },
     {
       "repo": "retro-trans/SRW-Z3",
+      "tag": "v0.9.11",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "srw-z3-jigoku-ps3",
+        "game_name": "Super Robot Taisen Z3: Jigoku-hen (Vita3K eboot.bin)",
+        "platform": "PS Vita",
+        "version": "0.9.11",
+        "application_version": "01.00",
+        "prerelease": false,
+        "patches": [
+          {
+            "patch": "SRW-Z3-Vita3K-eboot-0.9.10-to-0.9.11.xdelta",
+            "edition": "jp-pcsg00264-vita3k-eboot",
+            "language": "en",
+            "source_version": "0.9.10",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_bytes": 8556148,
+            "source_sha256": "896e3c497e5a6d8a227e749d3c54d8c50bb8f80b2ac4221e9572fbdded6d342b",
+            "target_bytes": 8556148,
+            "target_sha256": "2c3e7ea31d0f9986792b5565a5d05f96df4bd6d62499a2490d8bacae4ddc55df",
+            "patch_bytes": 98,
+            "patch_sha256": "d1a813212f75e648c2b0bea7675a15610ba2e333a61e86f682a1261cecc1dca6"
+          }
+        ],
+        "source_commit": "9c84642c8008632d4d33ef9ea2707c85cc457e83",
+        "public_tag_commit": "26014627013ff28f83a94cd43def9ffdb7cfd8de",
+        "package_ids": [
+          {
+            "platform": "PS Vita",
+            "kind": "vita-content-id",
+            "id": "JP0700-PCSG00264_00-SRWZ3OF1DLGPKG00"
+          }
+        ],
+        "vita3k": {
+          "previous_release": "v0.9.10",
+          "previous_profile_sha256": "218ae38f6e6e9357923b6d6eecf3c50d25323041f9d228ed82e0e21fecae34ad",
+          "builder_sha256": "1dab4abaa8608ec3f80e9eaa7547394a25095c5677ea7e71dfcea76a0095868e",
+          "profile_sha256": "86a41d944cd02cc1eddb4bda0d1945871ecf3dc635031d8a9d822a7e0945dd4c",
+          "unchanged_deltas": 159
+        },
+        "carried_forward": {
+          "ps3": {
+            "version": "0.9.10",
+            "archive": "SRW-Z3-PS3-English-0.9.10-ISO-patches.zip",
+            "manifest_sha256": "7cec5c20273c67fd6443687e5a72da4b1309b844ca5a84b69139f024660d5302",
+            "routes": [
+              {
+                "patch": "SRW-Z3-PS3-English-0.9.10-from-original.xdelta",
+                "edition": "jp-bljs10256",
+                "language": "en",
+                "source_version": "original",
+                "source_format": "iso",
+                "target_format": "iso",
+                "source_sha256": "1b45cdd1651b98fe24b544223488289790ae87d5f82f1db272285fb4e4dffa89",
+                "source_bytes": 4431872000,
+                "target_sha256": "2d5188a56ce9e1ea4d35413c2eb0f85645a81190d96f4ac1438963622956af61",
+                "target_bytes": 5057871872,
+                "patch_sha256": "6a65968dde9fa73151f938d64e6107263b0cb4452cf46073d31b1f5045890aa2",
+                "patch_bytes": 155368187
+              },
+              {
+                "patch": "SRW-Z3-PS3-English-0.9.9-to-0.9.10.xdelta",
+                "edition": "jp-bljs10256",
+                "language": "en",
+                "source_version": "0.9.9",
+                "source_format": "iso",
+                "target_format": "iso",
+                "source_sha256": "e7b222a2c8973bf7837ff0594782fbe66f6e709d2bfdb12dfd5e13d1278b52da",
+                "source_bytes": 5045354496,
+                "target_sha256": "2d5188a56ce9e1ea4d35413c2eb0f85645a81190d96f4ac1438963622956af61",
+                "target_bytes": 5057871872,
+                "patch_sha256": "a95277dace959ff9062020274913c4a0b0dd35a5dd577691ef8af142a2127689",
+                "patch_bytes": 25537021
+              }
+            ]
+          },
+          "dlc": {
+            "base_version": "0.9.10",
+            "archive": "SRW-Z3-v0.9.10-DLC-patches.zip",
+            "packs": 29
+          },
+          "repatch": {
+            "content_version": "0.9.6",
+            "profile_sha256": "aec20fb99a9b644d5a442865577d1aa9ac1e9823f8ccb91215d85d406887506e"
+          }
+        }
+      },
+      "assets": {
+        "SRW-Z3-Vita3K-eboot-0.9.10-to-0.9.11.xdelta": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.11/SRW-Z3-Vita3K-eboot-0.9.10-to-0.9.11.xdelta"
+      },
+      "vita_repatch": {
+        "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.11/VITA-REPATCH.json",
+        "bytes": 59353,
+        "sha256": "aec20fb99a9b644d5a442865577d1aa9ac1e9823f8ccb91215d85d406887506e",
+        "title_id": "PCSG00264",
+        "app_version": "01.00",
+        "build": "0.9.11"
+      },
+      "vita_archive": {
+        "url": "https://github.com/retro-trans/SRW-Z3/releases/download/v0.9.11/SRW-Z3-v0.9.11-Vita-rePatch-patches.zip",
+        "bytes": 16299990,
+        "sha256": "3abdd0dfb7b1a45386038f937f5e3df2f4663b08bf9510aa5ab9c2824d9377f7"
+      },
+      "vita_min_app_version": "0.5.16"
+    },
+    {
+      "repo": "retro-trans/SRW-Z3",
       "tag": "v0.9.2",
       "manifest": {
         "game_id": "srw-z3-jigoku-ps3",

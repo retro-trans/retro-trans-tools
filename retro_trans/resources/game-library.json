@@ -994,6 +994,52 @@
     {
       "game_id": "srw-z3-jigoku-ps3",
       "repo": "retro-trans/SRW-Z3",
+      "version": "0.9.11",
+      "mode": "pkg",
+      "content_id": "JP0700-PCSG00264_00-SRWZ3OF1DLGPKG00",
+      "package": {
+        "bytes": 2338423472,
+        "sha256": "3a13c11c0097ea8faa864c03add89cf7fb6e9c10bce352396ce105df884ac2fd"
+      },
+      "profile": {
+        "id": 938493807,
+        "name": "VITA-PKG.json",
+        "bytes": 135579,
+        "sha256": "86a41d944cd02cc1eddb4bda0d1945871ecf3dc635031d8a9d822a7e0945dd4c"
+      },
+      "archive": {
+        "id": 938493550,
+        "name": "SRW-Z3-v0.9.11-Vita-PKG-patches.zip",
+        "bytes": 18222272,
+        "sha256": "d82319c5832547d07dcb507e60a9768688eebcbc7f87ef7c8c236b0fe3980a3e"
+      }
+    },
+    {
+      "game_id": "srw-z3-jigoku-ps3",
+      "repo": "retro-trans/SRW-Z3",
+      "version": "0.9.11",
+      "mode": "repatch",
+      "content_id": "JP0700-PCSG00264_00-SRWZ3OF1DLGPKG00",
+      "package": {
+        "bytes": 2338423472,
+        "sha256": "3a13c11c0097ea8faa864c03add89cf7fb6e9c10bce352396ce105df884ac2fd"
+      },
+      "profile": {
+        "id": 938493949,
+        "name": "VITA-REPATCH.json",
+        "bytes": 59353,
+        "sha256": "aec20fb99a9b644d5a442865577d1aa9ac1e9823f8ccb91215d85d406887506e"
+      },
+      "archive": {
+        "id": 938493684,
+        "name": "SRW-Z3-v0.9.11-Vita-rePatch-patches.zip",
+        "bytes": 16299990,
+        "sha256": "3abdd0dfb7b1a45386038f937f5e3df2f4663b08bf9510aa5ab9c2824d9377f7"
+      }
+    },
+    {
+      "game_id": "srw-z3-jigoku-ps3",
+      "repo": "retro-trans/SRW-Z3",
       "version": "0.9.2",
       "mode": "pkg",
       "content_id": "JP0700-PCSG00264_00-SRWZ3OF1DLGPKG00",

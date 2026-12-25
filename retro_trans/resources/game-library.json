@@ -850,6 +850,18 @@
           "id": "T45501M"
         }
       ]
+    },
+    {
+      "game_id": "etrian-mystery-dungeon-2",
+      "name": "Etrian Mystery Dungeon 2",
+      "repo": "retro-trans/Etrian-Mystery-Dungeon-2",
+      "package_ids": [
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "00040000001B2500"
+        }
+      ]
     }
   ],
   "vita_releases": [

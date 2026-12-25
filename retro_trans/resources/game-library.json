@@ -727,6 +727,18 @@
       ]
     },
     {
+      "game_id": "sotsugyou-crossworld",
+      "name": "Sotsugyou Crossworld",
+      "repo": "retro-trans/Sotsugyou-Crossworld",
+      "package_ids": [
+        {
+          "platform": "Saturn",
+          "kind": "product-id",
+          "id": "T-10503G"
+        }
+      ]
+    },
+    {
       "game_id": "summon-night-3",
       "name": "Summon Night 3",
       "repo": "retro-trans/Summon-Night-3",
@@ -860,18 +872,6 @@
           "platform": "Dreamcast",
           "kind": "product-id",
           "id": "T45501M"
-        }
-      ]
-    },
-    {
-      "game_id": "sotsugyou-crossworld",
-      "name": "Sotsugyou Crossworld",
-      "repo": "retro-trans/Sotsugyou-Crossworld",
-      "package_ids": [
-        {
-          "platform": "Saturn",
-          "kind": "product-id",
-          "id": "T-10503G"
         }
       ]
     }

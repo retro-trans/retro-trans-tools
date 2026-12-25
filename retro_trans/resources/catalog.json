@@ -10669,6 +10669,44 @@
       }
     },
     {
+      "repo": "retro-trans/Sotsugyou-Crossworld",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "sotsugyou-crossworld",
+        "game_name": "Sotsugyou Crossworld",
+        "platform": "Saturn",
+        "version": "0.8.0",
+        "source_commit": "fd3881eb1c952487fe2b02108a0b526652ce037b",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Sotsugyou-Crossworld-English-v0.8.0.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "894194224c2cd01aa42205ead6a5ff4f34823d956b13746f3e16c4274eb8de9b",
+            "source_bytes": 531888336,
+            "target_sha256": "fdc33447d82b632662ff3ac372033b0048b85bd71a6ea7bf745c333d955a579b",
+            "target_bytes": 533355984,
+            "patch_sha256": "25e02f7b8e58cda6b2a35870b296b85bbc3519821ae3f0a81d36a63ccd8e8420",
+            "patch_bytes": 1650038
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "Saturn",
+            "kind": "product-id",
+            "id": "T-10503G"
+          }
+        ]
+      },
+      "assets": {
+        "Sotsugyou-Crossworld-English-v0.8.0.xdelta": "https://github.com/retro-trans/Sotsugyou-Crossworld/releases/download/v0.8.0/Sotsugyou-Crossworld-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Summon-Night-3",
       "tag": "v0.1.35",
       "manifest": {

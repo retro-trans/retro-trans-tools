@@ -233,6 +233,18 @@
       ]
     },
     {
+      "game_id": "etrian-mystery-dungeon-2",
+      "name": "Etrian Mystery Dungeon 2",
+      "repo": "retro-trans/Etrian-Mystery-Dungeon-2",
+      "package_ids": [
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "00040000001B2500"
+        }
+      ]
+    },
+    {
       "game_id": "gakkou-de-atta-kowai-hanashi-s",
       "name": "Gakkou de Atta Kowai Hanashi S",
       "repo": "retro-trans/Gakkou-de-Atta-Kowai-Hanashi-S",
@@ -848,18 +860,6 @@
           "platform": "Dreamcast",
           "kind": "product-id",
           "id": "T45501M"
-        }
-      ]
-    },
-    {
-      "game_id": "etrian-mystery-dungeon-2",
-      "name": "Etrian Mystery Dungeon 2",
-      "repo": "retro-trans/Etrian-Mystery-Dungeon-2",
-      "package_ids": [
-        {
-          "platform": "3DS",
-          "kind": "title-id",
-          "id": "00040000001B2500"
         }
       ]
     }

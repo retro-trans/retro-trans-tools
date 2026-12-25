@@ -2375,6 +2375,44 @@
       }
     },
     {
+      "repo": "retro-trans/Etrian-Mystery-Dungeon-2",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "etrian-mystery-dungeon-2",
+        "game_name": "Etrian Mystery Dungeon 2",
+        "platform": "3DS",
+        "version": "0.8.0",
+        "source_commit": "a50f4f6d8e4cb7fbceaa412e57455774ee1acef4",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "EMD2-English-v0.8.0.xdelta",
+            "edition": "CTR-P-BD5J (Japan)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "cxi",
+            "target_format": "cxi",
+            "source_sha256": "099ee9e6a96ee3d7d38d2169e9cb764cc9d55905a20095406a627c97967474c2",
+            "source_bytes": 878178304,
+            "target_sha256": "646b722e3fcb943f8f20f941aeaf7359c53f7753f6b199db356799fe55014827",
+            "target_bytes": 879218688,
+            "patch_sha256": "6f46623d2beb6965875874fb17aa0c827504c8b1901837a44c5c974ebebb3cae",
+            "patch_bytes": 7642724
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "3DS",
+            "kind": "title-id",
+            "id": "00040000001B2500"
+          }
+        ]
+      },
+      "assets": {
+        "EMD2-English-v0.8.0.xdelta": "https://github.com/retro-trans/Etrian-Mystery-Dungeon-2/releases/download/v0.8.0/EMD2-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gakkou-de-Atta-Kowai-Hanashi-S",
       "tag": "v0.8.0",
       "manifest": {

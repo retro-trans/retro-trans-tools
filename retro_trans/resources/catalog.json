@@ -9926,6 +9926,71 @@
       }
     },
     {
+      "repo": "retro-trans/SRW-Z3-2",
+      "tag": "v0.5.62",
+      "manifest": {
+        "game_id": "srw-z3-tengoku-ps3",
+        "game_name": "Super Robot Taisen Z3: Tengoku-hen (PS3)",
+        "platform": "PS3",
+        "version": "0.5.62",
+        "source_commit": "90ca7f57ef7db75a98f9d1b6a442c74ad5c02f5c",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "SRW-Z3-2-PS3-English-0.5.62-from-original.xdelta",
+            "edition": "jp-bljs10299",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "803df496be059d43a6045bd06e31a7def0d96f721ef8147e0d6efff81d125b99",
+            "source_bytes": 4888199168,
+            "target_sha256": "dd4ed255043b0d4be49047f1bd29394bf1fcf0c4a9a30f71f3696b45bc214208",
+            "target_bytes": 5290917888,
+            "patch_sha256": "0f8343c0313388c4bd328041a72e7560a7d5b3b3759c303ce0186d59f70dda30",
+            "patch_bytes": 205099219
+          },
+          {
+            "patch": "SRW-Z3-2-PS3-English-0.5.62-from-0.5.60.xdelta",
+            "edition": "jp-bljs10299",
+            "language": "en",
+            "source_version": "0.5.60",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa",
+            "source_bytes": 5290917888,
+            "target_sha256": "dd4ed255043b0d4be49047f1bd29394bf1fcf0c4a9a30f71f3696b45bc214208",
+            "target_bytes": 5290917888,
+            "patch_sha256": "20a0abe5743de0ee54fa9e68c955eaafbe3921c2801e428a37dc3632b7832221",
+            "patch_bytes": 22569
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS3",
+            "kind": "title-id",
+            "id": "BLJS10299"
+          }
+        ]
+      },
+      "assets": {
+        "SRW-Z3-2-PS3-English-0.5.62-from-original.xdelta": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.62/SRW-Z3-2-PS3-English-0.5.62-from-original.xdelta",
+        "SRW-Z3-2-PS3-English-0.5.62-from-0.5.60.xdelta": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.62/SRW-Z3-2-PS3-English-0.5.62-from-0.5.60.xdelta"
+      },
+      "ps3_dlc": {
+        "profile": {
+          "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.62/PS3-DLC.json",
+          "bytes": 18052,
+          "sha256": "628669e9dd2f54f28b343a1c1c2601d0bde0a61a65873bce4f4e778c86b542b2"
+        },
+        "archive": {
+          "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.62/SRW-Z3-2-v0.5.62-PS3-DLC-patches.zip",
+          "bytes": 682161,
+          "sha256": "dd1355a88ecf306429da78fc561d414d09b8c7198601ae03dbe71995a23ee751"
+        }
+      }
+    },
+    {
       "repo": "retro-trans/SRW-Z3-R",
       "tag": "v0.1.1",
       "manifest": {

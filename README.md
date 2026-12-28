@@ -39,10 +39,13 @@ complete patch solution and checks every required component.
   file's patch sequence. Missing or duplicate required files block the operation.
 - **Apply xdelta:** choose any source binary, local xdelta patch, and new output.
   This uses xdelta checks without requiring catalog recognition.
-- **PS3 DLC:** select your original installed DLC folder, matching English base
-  ISO/game folder, and a new output folder. Leave Local patch blank for public
-  Z3 discovery or choose the release's DLC ZIP. Follow the generated INSTALL.txt
-  after verification; the app never changes installed game data or licenses.
+- **Automatic → Folder…** recognizes installed PS3 DLC for Z3 Jigoku-hen
+  (`NPJB00520`) and Tengoku-hen (`NPJB00692`). Choose the game's folder or
+  its `USRDIR/DLC` folder. On **PS3 DLC**, select the matching English ISO or
+  game folder and a new output folder. Leave Local patch blank to find a
+  compatible published bundle or choose a local PS3 DLC ZIP. Click **Create
+  DLC copy** and follow the generated INSTALL.txt. Only owned packs are
+  copied. The app leaves installed data and licenses untouched.
 - **Automatic — Dreamcast DCP:** browse to a recognized original CUE/GDI with
   all companion tracks. After upgrading, click **Refresh catalog** first to
   update any older cached catalog. Then select the version and output format,

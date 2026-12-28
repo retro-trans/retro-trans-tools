@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — PS3 DLC
+
+- Automatic now recognizes installed Jigoku and Tengoku DLC folders and opens
+  the PS3 DLC tab. Select one game at a time and supply its English base.
+- Register Tengoku title NPJB00692 and 32 content IDs. Check the selected
+  game's repository, disc, content IDs and matching base before downloading
+  a patch ZIP. Local ZIP selection remains available.
+
 ## Catalog maintenance — 2026-12-07
 
 - Register Narugami Steam app 2939490 and verify multi-file patch manifests

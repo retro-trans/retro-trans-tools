@@ -5,6 +5,7 @@ import subprocess
 import sys
 from datetime import datetime
 from pathlib import Path
+from typing import NamedTuple
 import queue
 import threading
 import tkinter as tk
@@ -24,6 +25,11 @@ from .vita_automatic import VitaPackage, VitaAutomaticPlan, detect as detect_vit
 from .dcp_automatic import DcpSource, DcpPlan, apply as apply_automatic_dcp
 
 TEXT, MUTED, ACCENT, ERROR = "#202020", "#606060", "#166534", "#a4262c"
+
+
+class DlcFolder(NamedTuple):
+    folder: Path
+    title: str
 
 
 class Application(tk.Tk):
@@ -290,7 +296,7 @@ class Application(tk.Tk):
         self.button(dlc, 'Base game folder…', lambda: self.pick_dlc_folder(self.dlc_base)).grid(
             row=4, column=2, sticky='ew', padx=(8, 0))
         ttk.Label(dlc, text='ISO or extracted game folder must match the DLC patch.\n'
-                  'Leave Local patch blank for published Z3 DLC discovery.\n'
+                  'Leave Local patch blank for Jigoku or Tengoku DLC discovery.\n'
                   'Creates a new folder; never installs or changes licenses.', style='Muted.TLabel').grid(
                       row=4, column=0, columnspan=2, sticky='w', pady=6)
         for value in (self.dlc_source, self.dlc_base, self.dlc_patch, self.dlc_output):
@@ -423,6 +429,10 @@ class Application(tk.Tk):
             options['filetypes'].insert(0, ('Dreamcast patches', '*.dcp'))
         elif variable is self.dcp_source:
             options['filetypes'].insert(0, ('Dreamcast disc images', '*.gdi *.cue *.chd'))
+        elif variable is self.dlc_base:
+            options['filetypes'].insert(0, ('English PS3 ISO', '*.iso'))
+        elif variable is self.dlc_patch:
+            options['filetypes'].insert(0, ('PS3 DLC patch ZIP', '*.zip'))
         elif extension:
             options["filetypes"].insert(0, ("xdelta patches", "*.xdelta *.vcdiff"))
         if save:
@@ -761,8 +771,19 @@ class Application(tk.Tk):
             self.file_label.set(path)
             self.detected.set('Identifying file set…')
             catalog = self.catalog
-            self.start(lambda cancel, progress: append_packages(path,
-                scan_root(path,catalog,cancel,progress,defer_chd=True),cancel), 'identify')
+            def identify_folder(cancel, progress):
+                try:
+                    titles = ps3_dlc.installed_titles(path, cancel)
+                except Cancelled:
+                    raise
+                except (OSError, PatchError):
+                    titles = set()
+                if len(titles) > 1:
+                    raise PatchError('Both Z3 games found. Select the DLC folder for just one game.')
+                if len(titles) == 1:
+                    return DlcFolder(Path(path), titles.pop())
+                return append_packages(path, scan_root(path, catalog, cancel, progress, defer_chd=True), cancel)
+            self.start(identify_folder, 'identify')
 
     def scan(self):
         self.selection, self.plan = None, None
@@ -1232,6 +1253,20 @@ class Application(tk.Tk):
                             self.show_auto_vita_fields(False)
                             self.auto_vita_license.set('')
                             self.update_action()
+                    elif value[0] == 'identify' and isinstance(value[1], DlcFolder):
+                        folder, title = value[1]
+                        self.found = []
+                        self.file_box.configure(values=[])
+                        self.dlc_source.set(str(folder))
+                        self.dlc_base.set('')
+                        self.dlc_patch.set('')
+                        self.dlc_output.set('')
+                        self.notebook.select(5)
+                        self.detected.set('PS3 DLC • ' + title)
+                        self.route.set('Continue on the PS3 DLC tab.')
+                        self.status.set('Select the matching English base and a new output folder.')
+                        self.detail.set('Leave Local patch blank to find a published DLC bundle automatically.')
+                        self.update_action()
                     elif value[0] in ("scan", "identify"):
                         self.found = value[1]
                         self.file_box.configure(values=["{} — {}".format(p.name, n.label) for p, n in self.found])

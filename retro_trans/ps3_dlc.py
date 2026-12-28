@@ -217,22 +217,55 @@ def open_bundle(path, expected=None, cancel=None):
         raise
 
 
-def discover(source, base, client=None, cache=None, cancel=None, progress=None):
-    """Only query the registered Z3 repository, never scan an organization.
+Z3_GAMES = {
+    'srw-z3-jigoku-ps3': ('BLJS10256', 'NPJB00520'),
+    'srw-z3-tengoku-ps3': ('BLJS10299', 'NPJB00692'),
+}
 
-    First implementation: public releases only; a local ZIP is always usable.
-    No catalog schema changes or publication side effects.
-    """
+
+def installed_titles(source, cancel=None):
+    """Read only installed EDAT headers at the same folder depths as select_packs."""
+    source = no_links(source)
+    titles = {title for _, title in Z3_GAMES.values()}
+    roots = [source, source/'USRDIR'/'DLC']
+    roots.extend(source/title/'USRDIR'/'DLC' for title in titles)
+    found = set()
+    for root in roots:
+        if not no_links(root).is_dir():
+            continue
+        for path in root.iterdir():
+            check_cancel(cancel)
+            if not re.fullmatch(r'DLC[0-9]{4}\.EDAT', path.name, re.I) or not no_links(path).is_file():
+                continue
+            with path.open('rb') as stream:
+                header = stream.read(128)
+            if len(header) == 128 and header[:4] == b'NPD\0':
+                title = header[23:32].decode('ascii', errors='replace')
+                if title in titles:
+                    found.add(title)
+    return found
+
+
+def discover(source, base, client=None, cache=None, cancel=None, progress=None):
+    """Select a single registered repository from the local DLC identity."""
     from . import game_library
+    check_cancel(cancel)
+    titles = installed_titles(source, cancel)
+    require(titles, 'No supported Z3 DLC found. Select the installed folder containing original EDAT files.')
+    require(len(titles) == 1, 'Both Z3 games found. Select the DLC folder for just one game.')
+    title = titles.pop()
     client, cache = client or GitHubClient(), cache or cache_directory()
     library = game_library.load(client, cache, cancel, progress)
-    games = [g for g in library['games'] if g['game_id'] == 'srw-z3-jigoku-ps3' and
-             {'platform': 'PS3', 'kind': 'title-id', 'id': 'BLJS10256'} in g['package_ids']]
+    games = [g for g in library['games'] if g['game_id'] in Z3_GAMES and
+             Z3_GAMES[g['game_id']][1] == title and all(
+                 ('PS3', 'title-id', value) in game_library.package_ids(g['package_ids'])
+                 for value in Z3_GAMES[g['game_id']])]
     require(len(games) == 1, 'Z3 PS3 is not uniquely registered. Use a reviewed local DLC patch ZIP.')
     repo = games[0]['repo']
     from .catalog import load_catalog
     known = {(r['repo'], r['tag']): r.get('ps3_dlc') for r in load_catalog(cache).data.get('releases', [])}
-    candidates = [r for r in client.releases(repo, cancel) if re.fullmatch(r'v?0\.\d+\.\d+', r.get('tag_name', ''))]
+    candidates = [r for r in client.releases(repo, cancel) if not r.get('draft') and not r.get('prerelease')
+                  and re.fullmatch(r'v?0\.\d+\.\d+', r.get('tag_name', ''))]
     candidates.sort(key=lambda r: version(r['tag_name'].lstrip('v')), reverse=True)
     reasons = []
     for release in candidates:
@@ -259,8 +292,11 @@ def discover(source, base, client=None, cache=None, cancel=None, progress=None):
                         'Published DLC assets differ from the verified catalog.')
         profile = client.download(profile_asset, cache, cancel, progress)
         raw = profile.read_bytes(); data = read_profile(raw)
-        require(data['game_id'] == games[0]['game_id'] and data['disc_id'] == 'BLJS10256' and
-                data['dlc_title_id'] == 'NPJB00520' and data['version'] == release['tag_name'].lstrip('v'),
+        registered = game_library.package_ids(games[0]['package_ids'])
+        require(data['game_id'] == games[0]['game_id'] and
+                (data['disc_id'], data['dlc_title_id']) == Z3_GAMES[data['game_id']] and
+                data['base']['version'] == data['version'] == release['tag_name'].lstrip('v') and
+                all(('PS3', 'content-id', p['content_id']) in registered for p in data['packs']),
                 'DLC profile/release identity mismatch.')
         try:
             base_files(base, data, cancel, progress)

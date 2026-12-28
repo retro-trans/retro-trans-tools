@@ -24,6 +24,21 @@ from test_vita_downloads import pkg_bytes
 
 @unittest.skipUnless(os.name == 'nt' or sys.platform in ('darwin', 'linux'), 'Native desktop UI')
 class GuiTests(unittest.TestCase):
+    def test_tengoku_dlc_folder(self):
+        from test_ps3_dlc import edat
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / 'NPJB00692'
+            installed = source / 'USRDIR' / 'DLC'
+            installed.mkdir(parents=True)
+            (installed / 'DLC2301.EDAT').write_bytes(edat(2301, b'Japanese'))
+            self.app.dlc_patch.set('old.zip')
+            with patch('retro_trans.gui.filedialog.askdirectory', return_value=str(source)):
+                self.app.choose_folder()
+                self.finish_worker()
+            self.assertEqual(self.app.notebook.index('current'), 5)
+            self.assertEqual(self.app.dlc_source.get(), str(source))
+            self.assertFalse(self.app.dlc_patch.get())
+
     def test_combined_source_selection_details_and_output_worker(self):
         from test_combined import CombinedTests
         fixture = CombinedTests()

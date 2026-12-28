@@ -19,12 +19,13 @@ def identity(raw):
 
 
 def edat(number, body):
-    cid = 'JP0700-NPJB00520_00-SRWZ3OF1DLC%05d' % number
+    cid = ('JP0700-NPJB00692_00-SRWZ3OF2DLC%05d' if number >= 2301 else
+           'JP0700-NPJB00520_00-SRWZ3OF1DLC%05d') % number
     header = bytearray(128); header[:4] = b'NPD\0'; header[16:16 + len(cid)] = cid.encode()
     return bytes(header) + body
 
 
-def fixture(root, count=2):
+def fixture(root, count=2, first=301):
     source = root / 'original'; source.mkdir()
     base = root / 'game'; base.mkdir()
     (base / 'EBOOT.BIN').write_bytes(b'english executable')
@@ -34,11 +35,13 @@ def fixture(root, count=2):
             'disc_id': 'BLJS10256', 'dlc_title_id': 'NPJB00520',
             'base': {'version': '0.9.4', 'iso': identity(iso.read_bytes()),
                      'files': {p.name: identity(p.read_bytes()) for p in base.iterdir()}}, 'packs': []}
-    for n in range(301, 301 + count):
+    if first >= 2301:
+        data.update(game_id='srw-z3-tengoku-ps3', disc_id='BLJS10299', dlc_title_id='NPJB00692')
+    for n in range(first, first + count):
         original, target = edat(n, b'Japanese'), edat(n, b'English translation')
         name = 'DLC%04d' % n
         (source / (name + '.EDAT')).write_bytes(original)
-        data['packs'].append({'file': name + '.EDAT', 'content_id': 'JP0700-NPJB00520_00-SRWZ3OF1DLC%05d' % n,
+        data['packs'].append({'file': name + '.EDAT', 'content_id': original[16:64].rstrip(b'\0').decode(),
                               'source': identity(original), 'target': identity(target),
                               'patch': dict(name=name + '.xdelta', **identity(target))})
     return data, source, base, iso
@@ -190,12 +193,31 @@ class DlcTests(unittest.TestCase):
         self.assertEqual((self.root / 'output/keep').read_text(), 'safe')
 
     def test_published_discovery_is_registered_repo_only(self):
+        self.check_discovery('retro-trans/SRW-Z3')
+
+    def test_tengoku_premium_subset(self):
+        root = self.root / 'tengoku'
+        root.mkdir()
+        self.data, self.source, self.base, _ = fixture(root, 1, 2334)
+        self.check_discovery('retro-trans/SRW-Z3-2')
+        self.data['disc_id'] = 'BLJS10256'
+        with self.assertRaisesRegex(PatchError, 'identity mismatch'):
+            self.check_discovery('retro-trans/SRW-Z3-2')
+
+    def test_mixed_installs_require_selection_before_network(self):
+        (self.source / 'DLC2301.EDAT').write_bytes(edat(2301, b'Japanese'))
+        with patch('retro_trans.game_library.load') as load:
+            with self.assertRaisesRegex(PatchError, 'Both Z3 games'):
+                dlc.discover(self.source, self.base)
+            load.assert_not_called()
+
+    def check_discovery(self, repo):
         z = bundle(self.root, self.data)
         profile = self.root / dlc.PROFILE
         with zipfile.ZipFile(z) as archive:
             raw = archive.read(dlc.PROFILE)
         profile.write_bytes(raw)
-        repo = 'retro-trans/SRW-Z3'; zip_name = 'SRW-Z3-v0.9.4' + dlc.SUFFIX
+        zip_name = repo.split('/')[-1] + '-v0.9.4' + dlc.SUFFIX
         def asset(name, path):
             return {'name': name, 'size': path.stat().st_size, 'digest': 'sha256:' + identity(path.read_bytes())['sha256'],
                     'browser_download_url': 'https://github.com/' + repo + '/releases/download/v0.9.4/' + name}
@@ -205,8 +227,8 @@ class DlcTests(unittest.TestCase):
                 return [{'tag_name': 'v0.9.4', 'assets': [asset(dlc.PROFILE, profile), asset(zip_name, z)]}]
             def download(s, item, *args):
                 return profile if item.name == dlc.PROFILE else z
-        library = {'games': [{'game_id': self.data['game_id'], 'repo': repo,
-                              'package_ids': [{'platform': 'PS3', 'kind': 'title-id', 'id': 'BLJS10256'}]}]}
+        from retro_trans import game_library
+        library = game_library.read(game_library.PATH)
         with patch('retro_trans.game_library.load', return_value=library):
             found, found_raw = dlc.discover(self.source, self.base, client=Client())
         self.assertEqual(found, z); self.assertEqual(found_raw, raw)

@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-05",
+  "status": "local Windows test build; not published",
+  "tests": {
+    "run": 419,
+    "passed": 414,
+    "skipped": 5,
+    "failures": 0,
+    "errors": 0
+  },
+  "audio_formats": [
+    "WAV",
+    "MP3",
+    "FLAC",
+    "M4A",
+    "AAC",
+    "OGG",
+    "Opus",
+    "AIFF",
+    "WMA",
+    "MP4 video audio",
+    "MKV",
+    "WebM",
+    "AVI"
+  ],
+  "target_block_sizes": [
+    192,
+    304,
+    384
+  ],
+  "checks": [
+    "mono 48 kHz to stereo 44.1 kHz",
+    "ATRAC3 passthrough",
+    "custom/whole loops",
+    "short non-aligned PCM input",
+    "oversized rejection without truncation",
+    "corrupt media rejection",
+    "cancellation cleanup",
+    "existing output preservation",
+    "background GUI conversion",
+    "100/150/200 percent DPI layout"
+  ],
+  "actual_iso_checks": [
+    {
+      "output": "Japanese-mp3-bgm.iso",
+      "source_sha256": "0d76732108a9ecc20645ef388f41ffeaeb2c02f203b922c9bc2352a9e271c18b",
+      "output_sha256": "da37021978e5f2bb73aa8ac4f9136e37abc2a90c7c7f42a9b2c97b3e512c0df1",
+      "track_id": 81,
+      "audio_bytes": 133008,
+      "audio_sha256": "7e573c0405b92460c8fc8751c808c1192874a3d392425022e536e5c57a8ec0cf",
+      "decoded_samples": 352800,
+      "loop": [
+        0,
+        352800
+      ],
+      "full_image_comparison": "Only selected music slot and SSTM length changed; original rehashed unchanged."
+    },
+    {
+      "output": "English-0.9.7-mp3-bgm.iso",
+      "source_sha256": "2680827cc610537986da807f48a96a698f68c580c06bd8456da042f0d729b6e1",
+      "output_sha256": "29e68096626390fa7ad1e6ba71f4971a345da50eb9a59421424f360f758728d4",
+      "track_id": 81,
+      "audio_bytes": 133008,
+      "audio_sha256": "7e573c0405b92460c8fc8751c808c1192874a3d392425022e536e5c57a8ec0cf",
+      "decoded_samples": 352800,
+      "loop": [
+        0,
+        352800
+      ],
+      "full_image_comparison": "Only selected music slot and SSTM length changed; original rehashed unchanged."
+    }
+  ],
+  "playback": {
+    "game": {
+      "id": "ULJS00041",
+      "version": "1.04",
+      "title": "Super Robot Wars MX Portable"
+    },
+    "emulator": "PPSSPP 1.20.4, isolated portable profile",
+    "synthetic_tones_hz": [
+      733,
+      1237
+    ],
+    "detected_windows": 134,
+    "tone_span_seconds": 33.25,
+    "capture_seconds": 37.174897959183674,
+    "replacement_seconds": 8.0,
+    "multiple_loops_verified": true,
+    "battle_playback_tested": false,
+    "physical_psp_tested": false
+  },
+  "packaged_check": {
+    "health": {
+      "ok": true,
+      "version": "0.5.24",
+      "stage": "complete",
+      "tls": {
+        "provider": "windows-native",
+        "verification_required": true,
+        "hostname_checked": true
+      },
+      "tk": "8.6.12",
+      "title": "Retro Trans 0.5.24",
+      "window": [
+        700,
+        440
+      ],
+      "patches": 387,
+      "tabs": [
+        "Automatic",
+        "Apply xdelta",
+        "Save conversion",
+        "Vita",
+        "DCP",
+        "PS3 DLC",
+        "MX BGM"
+      ],
+      "z3_save_converter": true,
+      "chd_round_trip": true,
+      "rvz_round_trip": true,
+      "mx_converter": "experimental early Hugo intermission",
+      "mx_cng_self_check": true,
+      "mx_crypto_provider": "Windows CNG",
+      "vita_pkg_profile_engine": true,
+      "vita_pkg_crypto_self_check": true,
+      "whole_pkg_xdelta": false,
+      "installed_cpk_patching": true,
+      "local_pkg_rebuilding": true,
+      "license_required_for_pkg_patching": true,
+      "dreamcast_dcp": true,
+      "dcp_engine_bundled": true,
+      "dcp_engine_started": true,
+      "automatic_dcp": true,
+      "automatic_dcp_profiles": 8,
+      "game_library_games": 43,
+      "vita_library_routes": 14
+    },
+    "standalone_mp3_conversion": true,
+    "system_tools_on_path": false,
+    "unicode_paths": true,
+    "output_verified": true,
+    "original_preserved": true,
+    "frames": 3528,
+    "exe_sha256": "566de5da4a1a498c03ad007f68995b4efc7e655da77c3739ead50810be1ee0ef",
+    "exe_bytes": 94126836
+  },
+  "native_tools": {
+    "schema_version": 1,
+    "sha256": {
+      "atracdenc.exe": "a926f642123b63aae0efe5032c6cc0bac2d3a475697c8f3a3f309f968b83aa32",
+      "ffmpeg.exe": "e509c67d14d8262c2d1756b48ff115b031a7a085815102ad3ea1872b2ff211d5"
+    },
+    "atracdenc_commit": "cb170709f836cb43dc0312455188c791159d81dc",
+    "ffmpeg_commit": "b591b1fc0f69af869a2462963b96ef8aeeb456b6",
+    "ffmpeg_configure": [
+      "--disable-autodetect",
+      "--disable-network",
+      "--disable-x86asm",
+      "--disable-everything",
+      "--disable-programs",
+      "--enable-ffmpeg",
+      "--disable-doc",
+      "--disable-debug",
+      "--enable-small",
+      "--disable-shared",
+      "--enable-static",
+      "--enable-protocol=file",
+      "--enable-demuxer=wav,mp3,flac,mov,aac,ogg,aiff,asf,matroska,avi",
+      "--enable-decoder=pcm_s16le,pcm_s24le,pcm_s32le,pcm_f32le,pcm_f64le,pcm_u8,pcm_s16be,pcm_s24be,pcm_s32be,pcm_f32be,pcm_f64be,mp3,mp3float,flac,aac,alac,vorbis,opus,wmav1,wmav2,atrac3",
+      "--enable-parser=mpegaudio,aac,aac_latm,flac,vorbis,opus",
+      "--enable-filter=aresample,aformat,anull",
+      "--enable-encoder=pcm_s16le",
+      "--enable-muxer=wav",
+      "--target-os=mingw32",
+      "--arch=x86_64",
+      "--cc=gcc",
+      "--extra-ldflags=-static"
+    ]
+  },
+  "limitations": [
+    "macOS/Linux audio packaging not validated",
+    "Android BGM UI not implemented",
+    "physical PSP and battle playback not tested",
+    "no archive expansion"
+  ]
+}

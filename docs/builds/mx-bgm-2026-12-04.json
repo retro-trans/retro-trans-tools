@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-04",
+  "status": "local unreleased desktop feature",
+  "base_commit": "adb7857",
+  "tests": {
+    "run": 408,
+    "passed": 403,
+    "skipped": 5,
+    "failures": 0,
+    "errors": 0
+  },
+  "actual_iso_checks": [
+    {
+      "output": "Japanese-custom-bgm.iso",
+      "source_sha256": "0d76732108a9ecc20645ef388f41ffeaeb2c02f203b922c9bc2352a9e271c18b",
+      "output_sha256": "fd89601107e9f352c04228e621005aadb1e086977dd074762105da5aef972d04",
+      "track_id": 81,
+      "audio_bytes": 133392,
+      "audio_sha256": "0062f8ca00c4064414b8faf1285847774c15dfaedb17d88103aaebd532423fe9",
+      "full_image_comparison": "Only selected slot and SSTM length changed; original rehashed unchanged."
+    },
+    {
+      "output": "English-0.9.7-custom-bgm.iso",
+      "source_sha256": "2680827cc610537986da807f48a96a698f68c580c06bd8456da042f0d729b6e1",
+      "output_sha256": "b9029df17451b832448092d3b35b6137a2deb246042207cffcec2fab19b78fea",
+      "track_id": 81,
+      "audio_bytes": 133392,
+      "audio_sha256": "0062f8ca00c4064414b8faf1285847774c15dfaedb17d88103aaebd532423fe9",
+      "full_image_comparison": "Only selected slot and SSTM length changed; original rehashed unchanged."
+    }
+  ],
+  "playback": {
+    "game": {
+      "id": "ULJS00041",
+      "version": "1.04",
+      "title": "Super Robot Wars MX Portable"
+    },
+    "emulator": "PPSSPP 1.20.4, isolated portable profile",
+    "synthetic_tones_hz": [
+      733,
+      1237
+    ],
+    "detected_windows": 112,
+    "tone_span_seconds": 28.0,
+    "capture_seconds": 32.9256462585034,
+    "replacement_seconds": 8.03251700680272,
+    "multiple_loops_verified": true,
+    "battle_playback_tested": false,
+    "physical_psp_tested": false
+  },
+  "packaged_health": {
+    "ok": true,
+    "version": "0.5.24",
+    "stage": "complete",
+    "tls": {
+      "provider": "windows-native",
+      "verification_required": true,
+      "hostname_checked": true
+    },
+    "tk": "8.6.12",
+    "title": "Retro Trans 0.5.24",
+    "window": [
+      700,
+      440
+    ],
+    "patches": 387,
+    "tabs": [
+      "Automatic",
+      "Apply xdelta",
+      "Save conversion",
+      "Vita",
+      "DCP",
+      "PS3 DLC",
+      "MX BGM"
+    ],
+    "z3_save_converter": true,
+    "chd_round_trip": true,
+    "rvz_round_trip": true,
+    "mx_converter": "experimental early Hugo intermission",
+    "mx_cng_self_check": true,
+    "mx_crypto_provider": "Windows CNG",
+    "vita_pkg_profile_engine": true,
+    "vita_pkg_crypto_self_check": true,
+    "whole_pkg_xdelta": false,
+    "installed_cpk_patching": true,
+    "local_pkg_rebuilding": true,
+    "license_required_for_pkg_patching": true,
+    "dreamcast_dcp": true,
+    "dcp_engine_bundled": true,
+    "dcp_engine_started": true,
+    "automatic_dcp": true,
+    "automatic_dcp_profiles": 8,
+    "game_library_games": 43,
+    "vita_library_routes": 14
+  },
+  "local_exe": {
+    "name": "Retro-Trans-MX-BGM-test.exe",
+    "bytes": 70717707,
+    "sha256": "28bc5e3c19e98323a34661208332eeb8e23c89a5753061ff02f85ac7449b998a"
+  },
+  "limitations": [
+    "ATRAC3 RIFF input only; PCM WAV/MP3 encoding is not included.",
+    "Replacement must fit the current slot; archive relocation is not implemented.",
+    "Battle playback and physical PSP validation remain pending.",
+    "Emulator audio was verified; debugger framebuffer capture was unavailable."
+  ],
+  "privacy": "Generated test signals only in shareable fixtures. ISOs and game audio captures stay local."
+}

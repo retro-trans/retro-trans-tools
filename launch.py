@@ -70,6 +70,9 @@ def diagnose(path):
                 data[0x1c:0x20] = bytes.fromhex('c2339f3d')
                 source.write_bytes(data)
                 rvz.compress_verified(source, Path(cache)/'health.rvz')
+        report['stage'] = 'offline music conversion'
+        from retro_trans.music_check import check as check_music
+        report['music'] = check_music()
         report.update(ok=True, stage='complete', tk=app.tk.call("info", "patchlevel"), title=app.title(),
             window=[app.winfo_width(), app.winfo_height()], patches=len(catalog.edges),
             tabs=[app.notebook.tab(tab, "text") for tab in app.notebook.tabs()], z3_save_converter=True,
@@ -100,6 +103,26 @@ if __name__ == "__main__":
         previous_excepthook(exc_type, exc, tb)
     sys.excepthook = log_uncaught
     args = sys.argv[1:]
+    if args and args[0] in ('--mx-bgm-replace', '--bgm-replace', '--srw-z-bgm-replace'):
+        import argparse
+        from retro_trans import mx_bgm, game_bgm
+        parser = argparse.ArgumentParser(description='Replace one MX Portable, MX PS2, SRW Z or Z2 music track in a verified new ISO.',
+                                         epilog=mx_bgm.UPDATE_WARNING)
+        parser.add_argument('source'); parser.add_argument('--audio', required=True)
+        parser.add_argument('--track', required=True, type=int); parser.add_argument('--output', required=True)
+        parser.add_argument('--loop', choices=('whole', 'none', 'keep'), default='whole')
+        options = parser.parse_args(args[1:])
+        try:
+            with diagnostics.operation('mx_bgm_replace'):
+                diagnostics.progress(mx_bgm.UPDATE_WARNING)
+                if sys.stderr is not None:
+                    print('Warning: '+mx_bgm.UPDATE_WARNING, file=sys.stderr)
+                image = game_bgm.inspect(options.source)
+                game_bgm.backend(image).replace(options.source, options.track, options.audio, options.output, expected=image,
+                    loop=options.loop, progress=lambda message, fraction: diagnostics.progress(message))
+        except Exception as exc:
+            diagnostics.exception(exc); sys.exit(1)
+        sys.exit(0)
     if args and args[0] == '--automatic-binary':
         import argparse
         from pathlib import Path

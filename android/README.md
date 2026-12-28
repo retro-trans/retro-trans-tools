@@ -1,19 +1,19 @@
-# Retro Trans Android 0.5.24 preview
+# Retro Trans Android 0.5.28 preview
 
 Native Kotlin/Jetpack Compose app with the pinned xdelta3 engine included.
-The preview package is `org.retrotrans.tools.debug`, version `0.5.24-preview`
-(versionCode 524). Android 8/API 26 or newer is required. The APK includes ARM64
+The preview package is `org.retrotrans.tools.debug`, version `0.5.28-preview`
+(versionCode 528). Android 8/API 26 or newer is required. The APK includes ARM64
 and x86-64; no Python, Termux or separate patch engine is needed.
 
-This is a fresh preview build accompanying the desktop 0.5.24 release. It retains
+This is a fresh preview build accompanying the desktop 0.5.28 release. It retains
 the existing preview signing certificate so it can update the earlier test APK.
 It is not a production Android release. Real-phone, minimum-API, 16 KB runtime
 and removable-storage testing remain outstanding; see the attached validation
 report for the checks actually performed.
 
-The current catalog is supported. Combined-source PC games that require assembling
-several inputs remain desktop-only; the catalog status states this limitation.
-Supported ordinary upgrades and multi-file output solutions remain available.
+Combined-source PC games and multi-file solutions with declared subfolders
+are desktop features. Android reads these catalog records and supports ordinary
+upgrades and flat multi-file solutions.
 
 ## Try it
 

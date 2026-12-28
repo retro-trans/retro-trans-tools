@@ -22,6 +22,37 @@ PS3 DLC, CHD, DCP and save tools. All releases wait for every platform build to 
 
 ## Use
 
+The desktop app includes **Music** for MX Portable PSP ISOs.
+Load a Japanese or English ISO, select a track (81 is the title screen), and
+extract its ATRAC3 audio or choose WAV, MP3, FLAC, M4A/AAC, OGG/Opus, AIFF,
+WMA, or audio from MP4/MKV/WebM/AVI. Desktop builds convert offline to
+matching ATRAC3 automatically; prepared ATRAC3 RIFF files also work directly.
+Whole-track looping is the default. Loop points can be removed, entered in
+seconds, or preserved from prepared ATRAC3 files. Other formats' embedded loops
+are not imported; choose Whole track or Custom seconds.
+The tool saves a fully verified new ISO; the source, translation, artwork and
+voices stay unchanged. Encoded music must fit the existing slot; longer songs
+are rejected, never silently shortened. Keep a clean ISO for official updates; custom music
+changes the image's catalog identity. See **Music → Instructions**.
+Developer build and validation instructions: [docs/MX_BGM.md](docs/MX_BGM.md).
+
+**Music** also supports experimental SRW Z PS2 insertion for Original and
+PlayStation 2 Best. Songs convert offline to 44,100 Hz mono and stream from the
+disc, with one replacement per clean ISO in this first implementation. Keep a
+clean ISO for translation updates. See [SRW Z music](docs/SRW_Z_BGM.md) for limits
+and validation status.
+
+**MX (PS2)** music replacement supports Japanese and compatible English
+SLPS-25345 ISOs with verified sound drivers. It lists 77 individual music banks
+and streams replacement songs up to 30 minutes in mono.
+One replacement per clean ISO; preserve the clean copy for translation updates.
+Physical PS2 testing is pending. See [MX music](docs/MX_BGM.md).
+
+**Z2 Hakai-hen and Saisei-hen (PSP)** Japanese ISOs support extraction and
+in-slot music replacement with verified encrypted archives. Common audio
+converts to ATRAC3plus; the Music tab shows the converted duration limit.
+Keep a clean ISO for updates. See [Z2 music](docs/Z2_BGM.md).
+
 Run **Retro-Trans.exe** on 64-bit Windows 10/11. The title bar shows the app version.
 The app scans files directly
 beside its EXE and identifies supported originals and previously patched versions.
@@ -32,8 +63,10 @@ folder, or browse to one of its tracks or its CUE/GDI. The app selects the
 complete patch solution and checks every required component.
 
 - **Automatic:** choose Latest, Next version only, or a specific published version.
-  Review the route, choose a new output filename, and click Patch. Every required
-  patch is downloaded and verified, and every output in the chain is checked.
+  Review the route, choose a new output filename, and click Patch. Desktop
+  xdelta routes reuse the selected file's hash while its path, file identity,
+  size and timestamps match. If those change, the app hashes the source again.
+  Every downloaded patch and every output in the chain is verified.
   Multi-file solutions save a new folder containing all verified patched tracks
   and the declared unchanged tracks and descriptor. **Route details** shows each
   file's patch sequence. Missing or duplicate required files block the operation.

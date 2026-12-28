@@ -298,8 +298,11 @@ class SolutionRoundTrips(unittest.TestCase):
     def test_offline_real_xdelta_chains_copy_cue_audio_and_recognize_result(self):
         # One component is already current: it must be copied, not omitted.
         (self.inputs / 'renamed3.bin').write_bytes(content(3, '1.2'))
+        messages = []
         with patch('retro_trans.core.GitHubClient.open', side_effect=AssertionError('Network used')):
-            result = self.apply()
+            result = self.apply(progress=lambda text, fraction: messages.append(text))
+        self.assertFalse(any('Identifying' in text or 'Verifying source' in text for text in messages))
+        self.assertTrue(any('Verifying patched output' in text for text in messages))
         self.assertEqual({p.name for p in result.iterdir()}, {'track3.bin', 'track17.bin', 'audio.bin', 'disc.cue'})
         for track in (3, 17):
             self.assertEqual((result / 'track{}.bin'.format(track)).read_bytes(), content(track, '1.2'))

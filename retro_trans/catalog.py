@@ -1,6 +1,6 @@
 """Versioned manifests, binary identities, deterministic routes and catalog I/O."""
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 import hashlib
 import heapq
 import json
@@ -118,6 +118,32 @@ def atomic_json(path, data):
         Path(temporary).unlink(missing_ok=True)
 
 
+@dataclass(frozen=True)
+class FileIdentity:
+    path: Path
+    device: int
+    inode: int
+    size: int
+    modified: int
+    changed: int
+
+    @classmethod
+    def read(cls, path):
+        path = Path(path).resolve(strict=True)
+        info = path.stat()
+        return cls(path, info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns)
+
+    def check(self):
+        if self != FileIdentity.read(self.path):
+            raise PatchError("The selected source changed. Select it again.")
+
+
+@dataclass(frozen=True)
+class Identification:
+    identity: FileIdentity
+    hashes: tuple
+
+
 @dataclass
 class Binary:
     id: tuple
@@ -130,6 +156,9 @@ class Binary:
     size: object
     hashes: dict = field(default_factory=dict)
     source_parts: tuple = ()
+    # Only a selection carries a completed hash check. Never attach it to
+    # shared catalog nodes, which can match many different files.
+    identified: Identification | None = field(default=None, compare=False, repr=False)
 
     @property
     def label(self):
@@ -294,8 +323,9 @@ class Catalog:
         return Plan(source, destination, paths[destination.id], latest, latest.id in best)
 
 
-def file_hashes(path, algorithms=("sha256",), cancel=None, progress=None):
+def file_hashes(path, algorithms=("sha256",), cancel=None, progress=None, *, label=None):
     size = Path(path).stat().st_size
+    label = label or "Identifying " + Path(path).name
     digests = {a: hashlib.new(a) for a in algorithms}
     done = 0
     with open(path, "rb") as stream:
@@ -307,7 +337,7 @@ def file_hashes(path, algorithms=("sha256",), cancel=None, progress=None):
             for digest in digests.values():
                 digest.update(data)
             done += len(data)
-            report(progress, "Identifying " + Path(path).name, done / max(size, 1))
+            report(progress, label, done / max(size, 1))
     return {a: d.hexdigest() for a, d in digests.items()}
 
 
@@ -320,6 +350,21 @@ def required_hashes(nodes):
     # SHA-1 aliases link historical records; only SHA-1-only candidates need it
     # for verification. Compute all necessary algorithms in a single read.
     return {"sha256" if "sha256" in node.hashes else "sha1" for node in nodes}
+
+
+def verify_source(path, node, cancel=None, progress=None):
+    check_cancel(cancel)
+    identity = FileIdentity.read(path)
+    if identity.inode and node.identified and node.identified.identity == identity:
+        hashes = dict(node.identified.hashes)
+    else:
+        # Includes direct plans, changed files, and freshly unpacked discs.
+        hashes = file_hashes(identity.path, required_hashes([node]), cancel, progress,
+                             label="Verifying source " + identity.path.name)
+        identity.check()
+    if not matches(node, hashes, identity.size):
+        raise PatchError("The selected source changed or no longer matches its detected version.")
+    return identity
 
 
 def _recognize_binary(path, catalog, cancel=None, progress=None, *, defer_chd=False):
@@ -358,13 +403,17 @@ def _recognize_binary(path, catalog, cancel=None, progress=None, *, defer_chd=Fa
             hashes = file_hashes(binary, required_hashes(candidates), cancel, progress)
             return sorted([n for n in candidates if matches(n, hashes, binary.stat().st_size)],
                           key=lambda n: version_key(n.version), reverse=True)
-    size = path.stat().st_size
+    identity = FileIdentity.read(path)
+    size = identity.size
     candidates = [n for n in catalog.nodes.values() if not n.source_parts and n.id in catalog.available_ids and (n.size is None or n.size == size)]
     if not candidates:
         return []
     algorithms = required_hashes(candidates)
-    hashes = file_hashes(path, algorithms, cancel, progress)
-    return sorted([n for n in candidates if matches(n, hashes, size)], key=lambda n: version_key(n.version), reverse=True)
+    hashes = file_hashes(identity.path, algorithms, cancel, progress)
+    identity.check()
+    identified = Identification(identity, tuple(hashes.items()))
+    return sorted([replace(n, identified=identified) for n in candidates if matches(n, hashes, size)],
+                  key=lambda n: version_key(n.version), reverse=True)
 
 
 def recognize(path, catalog, cancel=None, progress=None, *, defer_chd=False):
@@ -530,9 +579,7 @@ def _apply_plan_binary(source, output, plan, catalog, client, cache, cancel, pro
             raise PatchError('RVZ output is only for GameCube/Wii ISO patches.')
     if not plan.edges:
         raise PatchError("This binary is already at the selected version.")
-    hashes = file_hashes(source, required_hashes([plan.source]), cancel, progress)
-    if not matches(plan.source, hashes, source.stat().st_size):
-        raise PatchError("The selected source changed or no longer matches its detected version.")
+    identity = verify_source(source, plan.source, cancel, progress)
     # For legacy records without published sizes, VCDIFF header sizes are filled
     # during catalog import. Reject missing bounds before writing a chain.
     sizes = [catalog.nodes[e.target].size for e in plan.edges]
@@ -557,8 +604,13 @@ def _apply_plan_binary(source, output, plan, catalog, client, cache, cancel, pro
                 temporary = Path(stage) / ("step-{}.part".format(index))
                 def step_progress(message, fraction):
                     report(progress, "Step {}/{}: {}".format(index + 1, len(plan.edges), message), fraction)
+                if index == 0:
+                    identity.check()  # Downloads may have taken several minutes.
                 decode(engine, previous, delta, temporary, target.size, cancel, step_progress)
-                hashes = file_hashes(temporary, required_hashes([target]), cancel, step_progress)
+                if index == 0:
+                    identity.check()
+                hashes = file_hashes(temporary, required_hashes([target]), cancel, step_progress,
+                                     label="Verifying patched output " + target.version)
                 if not matches(target, hashes, temporary.stat().st_size):
                     raise PatchError("Intermediate output failed verification at version " + target.version)
                 if previous != source:

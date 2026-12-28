@@ -1,11 +1,12 @@
 import copy
 import hashlib
 import json
+import os
 from pathlib import Path
 import tempfile
 import threading
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from retro_trans.catalog import (Catalog, assert_immutable, recognize, scan_root,
     validate_manifest, refresh_catalog, load_catalog, apply_plan, file_hashes)
@@ -209,6 +210,54 @@ class CatalogTests(unittest.TestCase):
         withdrawn["reason"] = "Withdrawn by maintainer."
         with self.assertRaises(PatchError):
             Catalog(data)
+
+    def test_browse_and_scan_hash_each_iso_only_once_through_patch(self):
+        self.path.unlink()
+        iso = self.root / 'game.iso'
+        iso.write_bytes(DATA['original'])
+        for legacy in (False, True):
+            cat = catalog(record(legacy=legacy))
+            for scan in (False, True):
+                with self.subTest(scan=scan, legacy=legacy), patch(
+                        'retro_trans.catalog.file_hashes', wraps=file_hashes) as hashing:
+                    node = scan_root(self.root, cat)[0][1] if scan else recognize(iso, cat)[0]
+                    client = Mock()
+                    client.download.side_effect = Cancelled()
+                    with self.assertRaises(Cancelled):
+                        apply_plan(iso, self.root / 'out.iso', cat.plan(node), cat, client)
+                    client.download.assert_called_once()
+                    self.assertEqual(hashing.call_count, 1)
+
+    def test_replaced_file_with_matching_size_and_mtime_is_rechecked(self):
+        before = self.path.stat()
+        other = self.root / 'substitute.iso'
+        other.write_bytes(b'X' * before.st_size)
+        os.utime(other, ns=(before.st_atime_ns, before.st_mtime_ns))
+        other.replace(self.path)
+        client = Mock()
+        with self.assertRaisesRegex(PatchError, 'changed'):
+            apply_plan(self.path, self.root / 'out.iso', self.cat.plan(self.original), self.cat, client)
+        client.download.assert_not_called()
+
+    def test_source_change_during_download_aborts_before_decode(self):
+        client = Mock()
+        def download(*args):
+            self.path.write_bytes(b'changed during download')
+            return self.root / 'local.xdelta'
+        client.download.side_effect = download
+        with patch('retro_trans.catalog.engine_context'), patch('retro_trans.catalog.decode') as decode:
+            with self.assertRaisesRegex(PatchError, 'changed'):
+                apply_plan(self.path, self.root / 'out.iso', self.cat.plan(self.original, '1.1'), self.cat, client)
+            decode.assert_not_called()
+        self.assertFalse((self.root / 'out.iso').exists())
+
+    def test_catalog_node_without_recognition_still_checks_source(self):
+        self.path.write_bytes(b'X' * len(DATA['original']))
+        plan = self.cat.plan(self.cat.nodes[self.original.id])
+        client = Mock()
+        with self.assertRaisesRegex(PatchError, 'changed'):
+            apply_plan(self.path, self.root / 'out.iso', plan, self.cat, client)
+        client.download.assert_not_called()
 
     def test_source_changed_and_low_disk_fail_before_download(self):
         plan = self.cat.plan(self.original)

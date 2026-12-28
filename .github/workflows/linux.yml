@@ -21,7 +21,7 @@ jobs:
       - name: Install build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends mame-tools xvfb xauth libtk8.6 fonts-dejavu-core cmake ninja-build g++ pkg-config libudev-dev libusb-1.0-0-dev liblzma-dev libbz2-dev liblzo2-dev liblz4-dev libzstd-dev libcurl4-openssl-dev libmbedtls-dev libhidapi-dev
+          sudo apt-get install -y --no-install-recommends mame-tools xvfb xauth libtk8.6 fonts-dejavu-core libsndfile1-dev cmake ninja-build g++ pkg-config libudev-dev libusb-1.0-0-dev liblzma-dev libbz2-dev liblzo2-dev liblz4-dev libzstd-dev libcurl4-openssl-dev libmbedtls-dev libhidapi-dev
           python -m pip install pyinstaller==6.22.3 certifi==2026.7.22
           python -m pip install -e .
       - uses: actions/cache/restore@v4
@@ -40,6 +40,8 @@ jobs:
             .build-tools/dolphin-linux-source
             .build-tools/dolphin-linux-build
           key: linux-rvz-ubuntu24-${{ hashFiles('scripts/bundle_linux_dolphin.py') }}
+      - name: Build offline music converters
+        run: python scripts/bundle_bgm_audio.py
       - name: Build pinned DCP helper
         run: python scripts/bundle_dcp.py --rid linux-x64 --write
       - name: Test and build portable package
@@ -68,7 +70,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
   windows-regression:
-    if: github.event_name != 'workflow_call' && !startsWith(github.ref, 'refs/tags/') && github.ref_name != 'codex/release-0.5.24'
+    if: github.event_name != 'workflow_call' && !startsWith(github.ref, 'refs/tags/') && !startsWith(github.ref_name, 'codex/release-')
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4

@@ -1,5 +1,7 @@
 # Project preferences
 
+- The user accepts that custom music and PS2 playback-code changes make an ISO incompatible with normal future translation patches. Always warn before music replacement, preserve the source ISO, and tell users to update a clean ISO then reapply music. Validate playback hooks against each supported game version.
+
 - Every future app release must include Windows, macOS, Linux, and Android builds for all supported architectures. Build and validate every platform's artifacts before publishing the release; do not silently omit a platform or substitute an older build. Release creation, publication, and pushing still require the user's explicit request.
 - The user explicitly requested a new release with all platforms and the Windows certificate fix on 2026-11-26. This authorizes the related source push and publication of 0.5.24 after all platform checks pass. Keep the Android build labeled as a preview and preserve all earlier releases.
 

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-06",
+  "base_app_version": "0.5.26",
+  "games": [
+    {
+      "game": "Hakai-hen",
+      "disc_id": "ULJS00379",
+      "disc_version": "1.01",
+      "source_sha256": "9c45ac15305c2c795802ad9202e1c5b730664b43de6de7b411f92f0e214e22cd",
+      "output_sha256": "b8e0678a04c86a1f57bcd4bb660dd5438aa056bca736971068940b5dbf1f0d39",
+      "track": 96,
+      "audio_sha256": "b3becc097924b9984d346ef9af993a32b2b02b3a440bbef24e0722948ca1c8c1",
+      "iso_size_preserved": true,
+      "original_preserved": true,
+      "ppsspp_archive_decryption_verified": true,
+      "ppsspp_audio_hash_matches": true,
+      "decoder_result": 0,
+      "decoded_first_call_samples": 1680,
+      "tone_span_seconds": 28.23546485260771
+    },
+    {
+      "game": "Saisei-hen",
+      "disc_id": "ULJS00460",
+      "disc_version": "1.01",
+      "source_sha256": "1f4a96c151295ef94915a85d0c77e44e2128e41e413db8527bd8e1e6d4462b40",
+      "output_sha256": "72699bcffbf804781751cf7cdd80ca53ee6080606da092d3a9fcc9f0b8890a00",
+      "track": 126,
+      "audio_sha256": "91bca8912c5ed78ba2d5eaa7f076b08ecd10799b1a1c71f00a5999a729d02d70",
+      "iso_size_preserved": true,
+      "original_preserved": true,
+      "ppsspp_archive_decryption_verified": true,
+      "ppsspp_audio_hash_matches": true,
+      "decoder_result": 0,
+      "decoded_first_call_samples": 1680,
+      "tone_span_seconds": 3.900952380952381
+    }
+  ],
+  "emulator": "PPSSPP 1.20.4, isolated portable profile",
+  "test_audio": {
+    "duration_seconds": 4,
+    "left_tone_hz": 733,
+    "right_tone_hz": 1237,
+    "format": "ATRAC3plus",
+    "frame_bytes": 2048,
+    "source_samples": 176400,
+    "fact_offsets": [
+      4096,
+      4280
+    ]
+  },
+  "tests": {
+    "total": 460,
+    "skipped": 5,
+    "failures": 0
+  },
+  "limits": [
+    "Only specified Japanese executable versions accepted",
+    "Converted music must fit the existing slot at the bundled encoder fixed bitrate",
+    "Game may disable looping for one-shot cues",
+    "Physical PSP and battle playback are not tested"
+  ],
+  "release_published": false,
+  "packaged_windows": {
+    "version": "0.5.26",
+    "executable_sha256": "242cd5ccc2010b4e8fa40bfbf987e569d29046838284878bb750f749fbd0d9ca",
+    "health_check_passed": true,
+    "actual_iso_replacement_passed": true,
+    "output_matches_ppsspp_validated_iso": true,
+    "output_sha256": "b8e0678a04c86a1f57bcd4bb660dd5438aa056bca736971068940b5dbf1f0d39"
+  }
+}

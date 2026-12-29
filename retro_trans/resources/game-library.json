@@ -50,6 +50,18 @@
       ]
     },
     {
+      "game_id": "angelique-duet",
+      "name": "Angelique Duet",
+      "repo": "retro-trans/Angelique-Duet",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-01337"
+        }
+      ]
+    },
+    {
       "game_id": "angelique-special-2",
       "name": "Angelique Special 2",
       "repo": "retro-trans/Angelique-Special-2",

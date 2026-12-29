@@ -485,6 +485,23 @@
       ]
     },
     {
+      "game_id": "hexamoon-guardians",
+      "name": "Hexamoon Guardians",
+      "repo": "retro-trans/Hexamoon-Guardians",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-02641"
+        },
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-02642"
+        }
+      ]
+    },
+    {
       "game_id": "itadaki-street-portable",
       "name": "Dragon Quest & Final Fantasy in Itadaki Street Portable",
       "repo": "retro-trans/Itadaki-Street-Portable",

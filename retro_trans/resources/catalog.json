@@ -1158,6 +1158,44 @@
       }
     },
     {
+      "repo": "retro-trans/Aura-Battler-Dunbine",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "aura-battler-dunbine",
+        "game_name": "Aura Battler Dunbine: Seisenshi Densetsu",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "8591aa7356f18efcaf46978a0914b1b86926f572",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Aura-Battler-Dunbine-English-v0.8.0.xdelta",
+            "edition": "Japan (SLPS-02390, Rev 1)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "692c5db369cd9650754750d2b8913cb2d279ae8c870badb03a74465733fb4608",
+            "source_bytes": 651388752,
+            "target_sha256": "bf30d25983c8a1b08dad9643245a7f99ed7210670415eb38b330b0365bf74d93",
+            "target_bytes": 651388752,
+            "patch_sha256": "1e8a1331b730cd2959d40761937f2362de784c177e0e4568b537b35bedda651d",
+            "patch_bytes": 10871878
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-02390"
+          }
+        ]
+      },
+      "assets": {
+        "Aura-Battler-Dunbine-English-v0.8.0.xdelta": "https://github.com/retro-trans/Aura-Battler-Dunbine/releases/download/v0.8.0/Aura-Battler-Dunbine-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Battle-Dodge-Ball-3",
       "tag": "v0.8.0",
       "manifest": {

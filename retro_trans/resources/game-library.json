@@ -175,6 +175,18 @@
       ]
     },
     {
+      "game_id": "busou-shinki-battle-masters-mk-2",
+      "name": "Busou Shinki: Battle Masters Mk. 2",
+      "repo": "retro-trans/Busou-Shinki-Battle-Masters-Mk-2",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "NPJH50453"
+        }
+      ]
+    },
+    {
       "game_id": "cross-ange",
       "name": "CROSS ANGE Rondo of Angel and Dragon tr.",
       "repo": "retro-trans/Cross-Ange",

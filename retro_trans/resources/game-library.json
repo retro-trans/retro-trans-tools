@@ -377,6 +377,18 @@
       ]
     },
     {
+      "game_id": "kikou-souhei-armodyne",
+      "name": "Kikou Souhei Armodyne",
+      "repo": "retro-trans/Kikou-Souhei-Armodyne",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SCPS-15114"
+        }
+      ]
+    },
+    {
       "game_id": "lost-heroes",
       "name": "Lost Heroes",
       "repo": "retro-trans/Lost-Heroes",

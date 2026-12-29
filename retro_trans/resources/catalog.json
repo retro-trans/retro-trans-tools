@@ -13368,6 +13368,84 @@
       }
     },
     {
+      "repo": "retro-trans/Gundam-Battle-Online",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "gundam-battle-online",
+        "game_name": "Gundam Battle Online",
+        "version": "0.8.0",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T13304M"
+          }
+        ],
+        "schema_version": 1,
+        "format": "DCP",
+        "platform": "Dreamcast",
+        "language": "en",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "bd0fe9261d71cdd810cd61c5d98d0e2c34843d44",
+        "patches": [
+          {
+            "patch": "GBO-English-0.8.0.dcp",
+            "edition": "jp-disc1",
+            "metadata": {
+              "game_id": "gundam-battle-online",
+              "game_name": "Gundam Battle Online",
+              "version": "0.8.0",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T13304M"
+                }
+              ],
+              "retro_trans_dcp": 1,
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.8.0",
+              "source_tree_sha256": "dbeabfa79fd52c24722a177dcde749ee2278601498024618a270cbc2950eac31",
+              "target_tree_sha256": "4ff303491f924ad0024768822820ae767a7052e0f689d0a0c316f1b2f380c3e3",
+              "bootsector_invariant_sha256": "c53db79c733a73e18b36384bf21c7c30c7322a8bfa44266804f60d896cc34602",
+              "game_files": 959,
+              "engine": "Universal Dreamcast Patcher 2.1.8"
+            },
+            "source_tracks": [
+              {
+                "bytes": 1058400,
+                "sha256": "87a5397fef1cb4e6b3dbe903bbd0e602aa0e8eb73376effd6d96b5fd9638abb3"
+              },
+              {
+                "bytes": 2149728,
+                "sha256": "003981a57d098e9abc61f6e33b50bf496f040ce3b7e12b4f68c5dbdc9d7f928a"
+              },
+              {
+                "bytes": 376637520,
+                "sha256": "24ac74799e399af09b8d32551d54195710ff4efde85080628129bcf154776e3d"
+              },
+              {
+                "bytes": 1796928,
+                "sha256": "d1447b4432f0e3d8c7c88a6f3b3a75a48429af284a78eebc849d9fc960261b08"
+              },
+              {
+                "bytes": 807326352,
+                "sha256": "78c7ab343e9782172371a35200ef78b86e959d6a56f48404a08e042317cba1cf"
+              }
+            ],
+            "bytes": 66917277,
+            "sha256": "96b07af3c9fe9397f45d1698db2ddf190099db11ad46384e930fe8a0e509bde0"
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "6b6eae72e113e3ac2404a7141a8d7bf829368484757435c63df4f224d51f3c76",
+      "assets": {
+        "GBO-English-0.8.0.dcp": "https://github.com/retro-trans/Gundam-Battle-Online/releases/download/v0.8.0/GBO-English-0.8.0.dcp"
+      }
+    },
+    {
       "repo": "retro-trans/Seireiki-Rayblade",
       "tag": "v0.7.50",
       "manifest": {

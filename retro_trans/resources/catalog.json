@@ -3835,6 +3835,44 @@
       }
     },
     {
+      "repo": "retro-trans/Hayarigami-3",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "hayarigami-3",
+        "game_name": "Hayarigami 3: Keishichou Kaii Jiken File",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "e12ad17212fedc5d06dc5cfb54da546b3d041354",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Hayarigami-3-English-v0.8.0.xdelta",
+            "edition": "Japan (ULJS-00204)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "4ee58a85d78cc951d8e15683782dedf3c28cf3f69dc41b5f0a0dd9da966354a3",
+            "source_bytes": 360153088,
+            "target_sha256": "2b69659947e29ded7d68a99750a14c987c2539a7ebbb36b07f110501964580a9",
+            "target_bytes": 395337728,
+            "patch_sha256": "b71063e488a9cc793e1ec19410195a74fe475e020a0598b6f12d48abc6cf8434",
+            "patch_bytes": 9361054
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJS-00204"
+          }
+        ]
+      },
+      "assets": {
+        "Hayarigami-3-English-v0.8.0.xdelta": "https://github.com/retro-trans/Hayarigami-3/releases/download/v0.8.0/Hayarigami-3-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Heroes-Phantasia",
       "tag": "v0.1.45",
       "manifest": {

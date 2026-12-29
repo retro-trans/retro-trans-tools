@@ -204,6 +204,18 @@
       ]
     },
     {
+      "game_id": "crows-the-battle-action",
+      "name": "Crows: The Battle Action",
+      "repo": "retro-trans/Crows-The-Battle-Action",
+      "package_ids": [
+        {
+          "platform": "Saturn",
+          "kind": "product-id",
+          "id": "T-16806G"
+        }
+      ]
+    },
+    {
       "game_id": "custom-robo-v2",
       "name": "Custom Robo V2",
       "repo": "retro-trans/Custom-Robo-V2",

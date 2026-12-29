@@ -329,6 +329,18 @@
       ]
     },
     {
+      "game_id": "genesis-of-aquarion",
+      "name": "Genesis of Aquarion",
+      "repo": "retro-trans/Genesis-of-Aquarion",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SLPS-25519"
+        }
+      ]
+    },
+    {
       "game_id": "getter-robo-daikessen",
       "name": "Getter Robo Daikessen!",
       "repo": "retro-trans/Getter-Robo-Daikessen",

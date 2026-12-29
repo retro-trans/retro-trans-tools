@@ -3314,6 +3314,44 @@
       }
     },
     {
+      "repo": "retro-trans/Gundam-Battle-Chronicle",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "gundam-battle-chronicle",
+        "game_name": "Gundam Battle Chronicle",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "af52a771edacfb6b37ca69f446597222766bf5d2",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "GBC-en-0.8.0.xdelta",
+            "edition": "Japan (ULJS-00122 v1.02)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "c0f83e00e52c2c4e830410cb32a71783b8d7aae605e5abd5ebb2c2f98ad4e4a9",
+            "source_bytes": 572686336,
+            "target_sha256": "f18e76c119dc4906d79b15656063895ad3152b533dc90acac5134253f7a289f1",
+            "target_bytes": 575457280,
+            "patch_sha256": "e9c6a3df49ec032499315708cdd58fbd6de55be37f5cd1fa806b6e54da9999ae",
+            "patch_bytes": 8353055
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJS-00122"
+          }
+        ]
+      },
+      "assets": {
+        "GBC-en-0.8.0.xdelta": "https://github.com/retro-trans/Gundam-Battle-Chronicle/releases/download/v0.8.0/GBC-en-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gundam-Battle-Royale",
       "tag": "v0.8.0",
       "manifest": {

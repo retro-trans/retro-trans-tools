@@ -4185,44 +4185,6 @@
       }
     },
     {
-      "repo": "retro-trans/Kikou-Souhei-Armodyne",
-      "tag": "v0.1.2",
-      "manifest": {
-        "game_id": "kikou-souhei-armodyne",
-        "game_name": "Kikou Souhei Armodyne",
-        "platform": "PS2",
-        "version": "0.1.2",
-        "source_commit": "897f7477e32b6b049da1740736c10f5fe6364483",
-        "schema_version": 1,
-        "patches": [
-          {
-            "patch": "Armodyne_EN_v0.1.2.xdelta",
-            "edition": "Japan (SCPS-15114)",
-            "language": "en",
-            "source_version": "original",
-            "source_format": "iso",
-            "target_format": "iso",
-            "source_sha256": "6b09d8a2701c6b967fb7852855d44255e6c33d3ab45eee24d4a4dea8f5b44e9f",
-            "source_bytes": 2144141312,
-            "target_sha256": "b9cf540ce41881e1c9e9f850eb89618d3d500519cf760a80d6e881a6684aafd3",
-            "target_bytes": 2144141312,
-            "patch_sha256": "defabe849f56487d0a08d36785a954496f0343a58ca08e3ffc21f92a4b84ea91",
-            "patch_bytes": 104950297
-          }
-        ],
-        "package_ids": [
-          {
-            "platform": "PS2",
-            "kind": "disc-id",
-            "id": "SCPS-15114"
-          }
-        ]
-      },
-      "assets": {
-        "Armodyne_EN_v0.1.2.xdelta": "https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/download/v0.1.2/Armodyne_EN_v0.1.2.xdelta"
-      }
-    },
-    {
       "repo": "retro-trans/Lost-Heroes",
       "tag": "v0.1.12",
       "manifest": {
@@ -15198,6 +15160,45 @@
       },
       "assets": {
         "Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta": "https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/download/v0.1.2/Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta"
+      },
+      "reason": "Renumbered v0.8.0 at the maintainer request; the replacement recreates the identical ISO."
+    },
+    {
+      "repo": "retro-trans/Kikou-Souhei-Armodyne",
+      "tag": "v0.1.2",
+      "manifest": {
+        "game_id": "kikou-souhei-armodyne",
+        "game_name": "Kikou Souhei Armodyne",
+        "platform": "PS2",
+        "version": "0.1.2",
+        "source_commit": "897f7477e32b6b049da1740736c10f5fe6364483",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Armodyne_EN_v0.1.2.xdelta",
+            "edition": "Japan (SCPS-15114)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "6b09d8a2701c6b967fb7852855d44255e6c33d3ab45eee24d4a4dea8f5b44e9f",
+            "source_bytes": 2144141312,
+            "target_sha256": "b9cf540ce41881e1c9e9f850eb89618d3d500519cf760a80d6e881a6684aafd3",
+            "target_bytes": 2144141312,
+            "patch_sha256": "defabe849f56487d0a08d36785a954496f0343a58ca08e3ffc21f92a4b84ea91",
+            "patch_bytes": 104950297
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SCPS-15114"
+          }
+        ]
+      },
+      "assets": {
+        "Armodyne_EN_v0.1.2.xdelta": "https://github.com/retro-trans/Kikou-Souhei-Armodyne/releases/download/v0.1.2/Armodyne_EN_v0.1.2.xdelta"
       },
       "reason": "Renumbered v0.8.0 at the maintainer request; the replacement recreates the identical ISO."
     }

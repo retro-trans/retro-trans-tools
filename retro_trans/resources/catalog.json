@@ -1757,6 +1757,44 @@
       "vita_min_app_version": "0.5.16"
     },
     {
+      "repo": "retro-trans/Crows-The-Battle-Action",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "crows-the-battle-action",
+        "game_name": "Crows: The Battle Action",
+        "platform": "Saturn",
+        "version": "0.8.0",
+        "source_commit": "1284889a6f4bc08ac4e1f79091d30d0c5c870fbd",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Crows-The-Battle-Action-English-v0.8.0.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "d2121f5ca2191baa86c6750836c1137f4c7e330db112d3164e1d138228a0259f",
+            "source_bytes": 306670224,
+            "target_sha256": "66e7545febbe436ecb22ac2136d5ac9ae24c9ffa5555a13d7dc0596fee9332c9",
+            "target_bytes": 306670224,
+            "patch_sha256": "fb93dd26bdffd40a16683b6aa9bb754ca570cba48a7e1822d84f27c3b2ff3d08",
+            "patch_bytes": 133020
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "Saturn",
+            "kind": "product-id",
+            "id": "T-16806G"
+          }
+        ]
+      },
+      "assets": {
+        "Crows-The-Battle-Action-English-v0.8.0.xdelta": "https://github.com/retro-trans/Crows-The-Battle-Action/releases/download/v0.8.0/Crows-The-Battle-Action-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Custom-Robo-V2",
       "tag": "v0.8.0",
       "manifest": {

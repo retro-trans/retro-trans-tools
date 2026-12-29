@@ -401,6 +401,18 @@
       ]
     },
     {
+      "game_id": "hayarigami-3",
+      "name": "Hayarigami 3: Keishichou Kaii Jiken File",
+      "repo": "retro-trans/Hayarigami-3",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJS-00204"
+        }
+      ]
+    },
+    {
       "game_id": "heroes-phantasia",
       "name": "Heroes Phantasia",
       "repo": "retro-trans/Heroes-Phantasia",

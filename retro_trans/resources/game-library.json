@@ -2,6 +2,18 @@
   "schema_version": 1,
   "games": [
     {
+      "game_id": "abalaburn",
+      "name": "AbalaBurn",
+      "repo": "retro-trans/AbalaBurn",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-01280"
+        }
+      ]
+    },
+    {
       "game_id": "ace",
       "name": "Another Century's Episode",
       "repo": "retro-trans/ACE",

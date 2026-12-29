@@ -485,6 +485,18 @@
       ]
     },
     {
+      "game_id": "itadaki-street-portable",
+      "name": "Dragon Quest & Final Fantasy in Itadaki Street Portable",
+      "repo": "retro-trans/Itadaki-Street-Portable",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJM-05127"
+        }
+      ]
+    },
+    {
       "game_id": "kikou-souhei-armodyne",
       "name": "Kikou Souhei Armodyne",
       "repo": "retro-trans/Kikou-Souhei-Armodyne",

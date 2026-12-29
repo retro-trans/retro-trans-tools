@@ -734,6 +734,44 @@
       }
     },
     {
+      "repo": "retro-trans/Angelique-Duet",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "angelique-duet",
+        "game_name": "Angelique Duet",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "5a988bfe3e4f383e49c6f28e7dabcae28bb2f044",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Angelique-Duet-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "8404d8022b7e73f1925a1633ef2ec5a51cca6840ba67e7bb3ffd6a9251a5202b",
+            "source_bytes": 677571216,
+            "target_sha256": "c6d8327b30f7d169d32bf76f8e71bde8a76bd553c672d4623b437ce0050b1b31",
+            "target_bytes": 677571216,
+            "patch_sha256": "ede35ba0c9a33369b74d56fc697dd68c38c6616a52950bf31d367e3724b1a533",
+            "patch_bytes": 1129970
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-01337"
+          }
+        ]
+      },
+      "assets": {
+        "Angelique-Duet-English-v0.8.0.xdelta": "https://github.com/retro-trans/Angelique-Duet/releases/download/v0.8.0/Angelique-Duet-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Angelique-Special-2",
       "tag": "v0.8.0",
       "manifest": {

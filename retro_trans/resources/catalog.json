@@ -3238,6 +3238,44 @@
       }
     },
     {
+      "repo": "retro-trans/Gundam-Battle-Royale",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "gundam-battle-royale",
+        "game_name": "Gundam Battle Royale",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "b501ecbe26555f0fba25ce707ea606dac8de5d2c",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "GBR-en-0.8.0.xdelta",
+            "edition": "Japan, Asia (ULJS-00083 v1.02)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "d04c792c06a55465191e4b81f6a58b0898b44dfed430cf6abd1e5a85aa8dec55",
+            "source_bytes": 686456832,
+            "target_sha256": "44f3748f942b17a59c699c30eae0cc38369dfa0404c7adcd1d9ae578e2b78c4d",
+            "target_bytes": 759433216,
+            "patch_sha256": "1c36f5a6403870e1b893083c96f37e4419c74ea5c1d61315f59e5e775d788220",
+            "patch_bytes": 52912340
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJS-00083"
+          }
+        ]
+      },
+      "assets": {
+        "GBR-en-0.8.0.xdelta": "https://github.com/retro-trans/Gundam-Battle-Royale/releases/download/v0.8.0/GBR-en-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gundam-Battlefield-Record",
       "tag": "v0.8.0",
       "manifest": {

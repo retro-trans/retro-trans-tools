@@ -4360,6 +4360,44 @@
       }
     },
     {
+      "repo": "retro-trans/Itadaki-Street-Portable",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "itadaki-street-portable",
+        "game_name": "Dragon Quest & Final Fantasy in Itadaki Street Portable",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "84589d7b0901796cfb31532a509cea08ddb18633",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Itadaki-Street-Portable-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "e513d0169bd794c5f3e88fba4b43c812dac3ab841de6d81fb23a51cce5da0afd",
+            "source_bytes": 309166080,
+            "target_sha256": "8fa10592e965d62fb6d6a0e1139a36bd8f24602e7c205756bbed2cfe933f4af7",
+            "target_bytes": 309166080,
+            "patch_sha256": "e1b8a6b95b3ed6bfa8369d50a79c6558a6eaa7d3e066588058eab4057098a177",
+            "patch_bytes": 26090282
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJM-05127"
+          }
+        ]
+      },
+      "assets": {
+        "Itadaki-Street-Portable-English-v0.8.0.xdelta": "https://github.com/retro-trans/Itadaki-Street-Portable/releases/download/v0.8.0/Itadaki-Street-Portable-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Kengo-3",
       "tag": "v0.8.0",
       "manifest": {

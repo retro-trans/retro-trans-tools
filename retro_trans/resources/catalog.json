@@ -696,6 +696,44 @@
       }
     },
     {
+      "repo": "retro-trans/AbalaBurn",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "abalaburn",
+        "game_name": "AbalaBurn",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "4900342c148e0690db00f4ac884b7a3c4a9fd5c8",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "AbalaBurn-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "efdc04413fa0f3e82b127b422d04ba67291e333ebd8bf6671c88d12074fee6e6",
+            "source_bytes": 744911328,
+            "target_sha256": "ae2ab24c3af4fa1a3ecf4c50f0883bbaf5dc4a4504e55cea2db3b69e57c9853d",
+            "target_bytes": 744911328,
+            "patch_sha256": "d6d8ad1c213e2c34491f3665b4800e33f6ad3c949490cf6a977439f5bdafdc20",
+            "patch_bytes": 100959
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-01280"
+          }
+        ]
+      },
+      "assets": {
+        "AbalaBurn-English-v0.8.0.xdelta": "https://github.com/retro-trans/AbalaBurn/releases/download/v0.8.0/AbalaBurn-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Angelique-Special-2",
       "tag": "v0.8.0",
       "manifest": {

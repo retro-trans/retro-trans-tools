@@ -211,6 +211,18 @@
       ]
     },
     {
+      "game_id": "card-of-destiny",
+      "name": "Card of Destiny: Hikari to Yami no Tougousha",
+      "repo": "retro-trans/Card-of-Destiny",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "product-id",
+          "id": "T44406M"
+        }
+      ]
+    },
+    {
       "game_id": "cross-ange",
       "name": "CROSS ANGE Rondo of Angel and Dragon tr.",
       "repo": "retro-trans/Cross-Ange",

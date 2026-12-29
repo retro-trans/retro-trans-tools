@@ -341,6 +341,18 @@
       ]
     },
     {
+      "game_id": "gundam-battle-chronicle",
+      "name": "Gundam Battle Chronicle",
+      "repo": "retro-trans/Gundam-Battle-Chronicle",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJS-00122"
+        }
+      ]
+    },
+    {
       "game_id": "gundam-battle-online",
       "name": "Gundam Battle Online",
       "repo": "retro-trans/Gundam-Battle-Online",

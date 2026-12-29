@@ -13578,6 +13578,84 @@
       }
     },
     {
+      "repo": "retro-trans/Card-of-Destiny",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "card-of-destiny",
+        "game_name": "Card of Destiny: Hikari to Yami no Tougousha",
+        "version": "0.8.0",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T44406M"
+          }
+        ],
+        "schema_version": 1,
+        "format": "DCP",
+        "platform": "Dreamcast",
+        "language": "en",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "dbcf58a7fd0914d2a8950b36cb113314d636a84d",
+        "patches": [
+          {
+            "patch": "Card-of-Destiny-English-0.8.0.dcp",
+            "edition": "jp-disc1",
+            "metadata": {
+              "game_id": "card-of-destiny",
+              "game_name": "Card of Destiny: Hikari to Yami no Tougousha",
+              "version": "0.8.0",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T44406M"
+                }
+              ],
+              "retro_trans_dcp": 1,
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.8.0",
+              "source_tree_sha256": "f2f4c667218e9f160683d382bd7d671c7bdac814a4c5b267719f6f408f0feeff",
+              "target_tree_sha256": "6ec4ab18d8986142fb35c088a4a77609a4545850c16f1fca357b56ea062222ca",
+              "bootsector_invariant_sha256": "da24f1242ddd13957cb02bd13d123f92a2f8d2463a6f389a0e9d681d8bfbfefb",
+              "game_files": 806,
+              "engine": "Universal Dreamcast Patcher 2.1.8"
+            },
+            "source_tracks": [
+              {
+                "bytes": 1996848,
+                "sha256": "7a05fb7b7f50efab2d10522f576e8cc495cd3e8fae05341ab8e6399b1e7b7f11"
+              },
+              {
+                "bytes": 2088576,
+                "sha256": "e6c6f921666e7d50c4f943f6ab0f0545732d0534903fc6e5c4b0181ed352dc85"
+              },
+              {
+                "bytes": 4706352,
+                "sha256": "74cf17024b67fad40b8a8321c7aac9ee88bca0bcfc2740d5888253cc8ae52551"
+              },
+              {
+                "bytes": 1735776,
+                "sha256": "049551d12e3c5c7828609acae02830b681b6777d7479cfe0a1fb6f9aafca7cbd"
+              },
+              {
+                "bytes": 1179318672,
+                "sha256": "751881e9c636ab611436e0bc7917674bfcd19b704ced82fdfaffdcc1397072f8"
+              }
+            ],
+            "bytes": 8579540,
+            "sha256": "ecb046c8f1e532b784ecd480aacf22738ff61f34b9f7f9c45fcd3d83dbf36753"
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "19a1d84a79b3eb3c4dc4e552f5407c22fd77cb1fba0905c886995154aa502223",
+      "assets": {
+        "Card-of-Destiny-English-0.8.0.dcp": "https://github.com/retro-trans/Card-of-Destiny/releases/download/v0.8.0/Card-of-Destiny-English-0.8.0.dcp"
+      }
+    },
+    {
       "repo": "retro-trans/Gundam-Battle-Online",
       "tag": "v0.8.0",
       "manifest": {

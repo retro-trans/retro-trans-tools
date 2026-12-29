@@ -317,6 +317,18 @@
       ]
     },
     {
+      "game_id": "gundam-battle-royale",
+      "name": "Gundam Battle Royale",
+      "repo": "retro-trans/Gundam-Battle-Royale",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJS-00083"
+        }
+      ]
+    },
+    {
       "game_id": "gundam-battlefield-record",
       "name": "Mobile Suit Gundam Battlefield Record U.C. 0081",
       "repo": "retro-trans/Gundam-Battlefield-Record",

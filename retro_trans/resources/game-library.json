@@ -204,6 +204,18 @@
       ]
     },
     {
+      "game_id": "custom-robo-v2",
+      "name": "Custom Robo V2",
+      "repo": "retro-trans/Custom-Robo-V2",
+      "package_ids": [
+        {
+          "platform": "Nintendo 64",
+          "kind": "title-id",
+          "id": "NCZJ"
+        }
+      ]
+    },
+    {
       "game_id": "eberouge",
       "name": "Eberouge",
       "repo": "retro-trans/Eberouge",

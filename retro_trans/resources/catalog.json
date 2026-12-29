@@ -1499,44 +1499,6 @@
       }
     },
     {
-      "repo": "retro-trans/Busou-Shinki-Battle-Masters-Mk-2",
-      "tag": "v0.1.2",
-      "manifest": {
-        "game_id": "busou-shinki-battle-masters-mk-2",
-        "game_name": "Busou Shinki: Battle Masters Mk. 2",
-        "platform": "PSP",
-        "version": "0.1.2",
-        "source_commit": "4b4d22ee411b1317b9ce613fda8e6f9853fb0aaf",
-        "schema_version": 1,
-        "patches": [
-          {
-            "patch": "Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta",
-            "edition": "Japan (NPJH50453)",
-            "language": "en",
-            "source_version": "original",
-            "source_format": "iso",
-            "target_format": "iso",
-            "source_sha256": "64a7334692e73cb86c31bfce5e93a258a217fab4db04603744a7911d75b5425c",
-            "source_bytes": 1750925312,
-            "target_sha256": "060065af0e721646018a7a651d53c0c058e9d80096ab40de9a46c37fd2fa477a",
-            "target_bytes": 1788172288,
-            "patch_sha256": "73104e3b9f3e95b07661a9ffa6df8f8bb72cebe67700ef95948972f268e9196c",
-            "patch_bytes": 31467286
-          }
-        ],
-        "package_ids": [
-          {
-            "platform": "PSP",
-            "kind": "disc-id",
-            "id": "NPJH50453"
-          }
-        ]
-      },
-      "assets": {
-        "Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta": "https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/download/v0.1.2/Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta"
-      }
-    },
-    {
       "repo": "retro-trans/Cross-Ange",
       "tag": "v0.1.12",
       "manifest": {
@@ -15123,6 +15085,45 @@
         "Battle-Dodge-Ball-3-English-v0.2.2.xdelta": "https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/download/v0.2.2/Battle-Dodge-Ball-3-English-v0.2.2.xdelta"
       },
       "reason": "Misnumbered first release; withdrawn at maintainer request. v0.8.0 produces the identical ISO."
+    },
+    {
+      "repo": "retro-trans/Busou-Shinki-Battle-Masters-Mk-2",
+      "tag": "v0.1.2",
+      "manifest": {
+        "game_id": "busou-shinki-battle-masters-mk-2",
+        "game_name": "Busou Shinki: Battle Masters Mk. 2",
+        "platform": "PSP",
+        "version": "0.1.2",
+        "source_commit": "4b4d22ee411b1317b9ce613fda8e6f9853fb0aaf",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta",
+            "edition": "Japan (NPJH50453)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "64a7334692e73cb86c31bfce5e93a258a217fab4db04603744a7911d75b5425c",
+            "source_bytes": 1750925312,
+            "target_sha256": "060065af0e721646018a7a651d53c0c058e9d80096ab40de9a46c37fd2fa477a",
+            "target_bytes": 1788172288,
+            "patch_sha256": "73104e3b9f3e95b07661a9ffa6df8f8bb72cebe67700ef95948972f268e9196c",
+            "patch_bytes": 31467286
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "NPJH50453"
+          }
+        ]
+      },
+      "assets": {
+        "Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta": "https://github.com/retro-trans/Busou-Shinki-Battle-Masters-Mk-2/releases/download/v0.1.2/Busou-Shinki-Battle-Masters-Mk-2-English-v0.1.2.xdelta"
+      },
+      "reason": "Renumbered v0.8.0 at the maintainer request; the replacement recreates the identical ISO."
     }
   ]
 }

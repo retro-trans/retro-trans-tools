@@ -1757,6 +1757,44 @@
       "vita_min_app_version": "0.5.16"
     },
     {
+      "repo": "retro-trans/Custom-Robo-V2",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "custom-robo-v2",
+        "game_name": "Custom Robo V2",
+        "platform": "Nintendo 64",
+        "version": "0.8.0",
+        "source_commit": "e016bf98ee6f04b9a24b7309e906ef04cd12347a",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Custom-Robo-V2-English-v0.8.0.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "z64",
+            "target_format": "z64",
+            "source_sha256": "60acf8dc7361f155ec8c987f75c6988ca1b0ccd36baefaffd67c24af6d21ace1",
+            "source_bytes": 16777216,
+            "target_sha256": "fe99595e0e5715906fa6167a344f2c46c40170e28734c6900614db45c2bf3e2e",
+            "target_bytes": 16777216,
+            "patch_sha256": "4f9f8cafa5e1ba678292adc3f7c9f5b1374d8ec7699136b7fb38c5e57c95c462",
+            "patch_bytes": 1088254
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "Nintendo 64",
+            "kind": "title-id",
+            "id": "NCZJ"
+          }
+        ]
+      },
+      "assets": {
+        "Custom-Robo-V2-English-v0.8.0.xdelta": "https://github.com/retro-trans/Custom-Robo-V2/releases/download/v0.8.0/Custom-Robo-V2-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Eberouge",
       "tag": "v0.8.0",
       "manifest": {

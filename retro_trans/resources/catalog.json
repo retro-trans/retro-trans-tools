@@ -4398,6 +4398,64 @@
       }
     },
     {
+      "repo": "retro-trans/Hexamoon-Guardians",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "hexamoon-guardians",
+        "game_name": "Hexamoon Guardians",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "ec5d8d086fa6a1ab8628f6300b1ef88157c43277",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Hexamoon-Guardians-English-v0.8.0-Disc1.xdelta",
+            "edition": "disc-1",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "05999ae8beee093b0903fe37bb1c5c99956e636ce42fdad082d6cfd66f804951",
+            "source_bytes": 682675056,
+            "target_sha256": "3c97091b84768592b3f75010e55781ac166bf25e506601ca7085acc293712abc",
+            "target_bytes": 682675056,
+            "patch_sha256": "9a00c166b5d89bd4629fb375c788ddc7ae7bcaff026a653a84afa0ca3bad763d",
+            "patch_bytes": 3017428
+          },
+          {
+            "patch": "Hexamoon-Guardians-English-v0.8.0-Disc2.xdelta",
+            "edition": "disc-2",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "ff57d6a2a6d3bdb1cf775d039dfbdf25517c9b76d3faa64af93fcb6d61f4c2e4",
+            "source_bytes": 714445872,
+            "target_sha256": "66aa4eda9919d82ca85d9c8c3957e86d72232a2df9ea02733931db3101acc368",
+            "target_bytes": 714445872,
+            "patch_sha256": "f616f46996621b26b0c14028c4e06e7846ffb353d13d05856c63df23ce0051e7",
+            "patch_bytes": 3017682
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-02641"
+          },
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-02642"
+          }
+        ]
+      },
+      "assets": {
+        "Hexamoon-Guardians-English-v0.8.0-Disc1.xdelta": "https://github.com/retro-trans/Hexamoon-Guardians/releases/download/v0.8.0/Hexamoon-Guardians-English-v0.8.0-Disc1.xdelta",
+        "Hexamoon-Guardians-English-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Hexamoon-Guardians/releases/download/v0.8.0/Hexamoon-Guardians-English-v0.8.0-Disc2.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Itadaki-Street-Portable",
       "tag": "v0.8.0",
       "manifest": {

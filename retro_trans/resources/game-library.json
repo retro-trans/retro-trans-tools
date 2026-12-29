@@ -329,6 +329,18 @@
       ]
     },
     {
+      "game_id": "gundam-battle-online",
+      "name": "Gundam Battle Online",
+      "repo": "retro-trans/Gundam-Battle-Online",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "product-id",
+          "id": "T13304M"
+        }
+      ]
+    },
+    {
       "game_id": "gundam-battle-royale",
       "name": "Gundam Battle Royale",
       "repo": "retro-trans/Gundam-Battle-Royale",

@@ -3003,6 +3003,44 @@
       }
     },
     {
+      "repo": "retro-trans/Genesis-of-Aquarion",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "genesis-of-aquarion",
+        "game_name": "Genesis of Aquarion",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "5f1bff72cb3e45b9bf49db4802a9dfad30bc3903",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Aquarion-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "c14f6403d949a489a46fe59796ed3ab06719f16072d8981244c9de2523528e4f",
+            "source_bytes": 2040004608,
+            "target_sha256": "876918d8a13ced3cba547269df04d4dcebc5c39b79006150f315456df65f6b2a",
+            "target_bytes": 2040004608,
+            "patch_sha256": "83c1778df259c234087e22f102eed3d4c742ef0a4807125000dffd357d38482c",
+            "patch_bytes": 268706
+          }
+        ],
+        "package_ids": [
+          {
+            "id": "SLPS-25519",
+            "kind": "disc-id",
+            "platform": "PS2"
+          }
+        ]
+      },
+      "assets": {
+        "Aquarion-English-v0.8.0.xdelta": "https://github.com/retro-trans/Genesis-of-Aquarion/releases/download/v0.8.0/Aquarion-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Getter-Robo-Daikessen",
       "tag": "v0.8.0",
       "manifest": {

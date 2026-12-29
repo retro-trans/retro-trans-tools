@@ -1159,44 +1159,6 @@
     },
     {
       "repo": "retro-trans/Battle-Dodge-Ball-3",
-      "tag": "v0.2.2",
-      "manifest": {
-        "game_id": "battle-dodge-ball-3",
-        "game_name": "Battle Dodge Ball 3",
-        "platform": "PSP",
-        "version": "0.2.2",
-        "source_commit": "8db7c691676f3dbb6bae089326a30327834340f4",
-        "schema_version": 1,
-        "patches": [
-          {
-            "patch": "Battle-Dodge-Ball-3-English-v0.2.2.xdelta",
-            "edition": "Japan (ULJS-00468)",
-            "language": "en",
-            "source_version": "original",
-            "source_format": "iso",
-            "target_format": "iso",
-            "source_sha256": "39a8c5151513bb8d9a81d804847eac097fecbe5df0cb8fa999cc76758b273068",
-            "source_bytes": 901447680,
-            "target_sha256": "8a41fc89160ddf57a2eb61c907a7647f41930795b91f844308914505ccb6b2f7",
-            "target_bytes": 901447680,
-            "patch_sha256": "6836803f48b45836fe00b355f5ee4c202beccb5852127d6eae87624dd108c139",
-            "patch_bytes": 3386056
-          }
-        ],
-        "package_ids": [
-          {
-            "platform": "PSP",
-            "kind": "disc-id",
-            "id": "ULJS-00468"
-          }
-        ]
-      },
-      "assets": {
-        "Battle-Dodge-Ball-3-English-v0.2.2.xdelta": "https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/download/v0.2.2/Battle-Dodge-Ball-3-English-v0.2.2.xdelta"
-      }
-    },
-    {
-      "repo": "retro-trans/Battle-Dodge-Ball-3",
       "tag": "v0.8.0",
       "manifest": {
         "game_id": "battle-dodge-ball-3",
@@ -15122,6 +15084,45 @@
         "Brave-Saga-EN-v0.10.15.xdelta": "https://github.com/retro-trans/Brave-Saga/releases/download/v0.10.15/Brave-Saga-EN-v0.10.15.xdelta"
       },
       "reason": "Withdrawn to continue the public release series at v0.8.1."
+    },
+    {
+      "repo": "retro-trans/Battle-Dodge-Ball-3",
+      "tag": "v0.2.2",
+      "manifest": {
+        "game_id": "battle-dodge-ball-3",
+        "game_name": "Battle Dodge Ball 3",
+        "platform": "PSP",
+        "version": "0.2.2",
+        "source_commit": "8db7c691676f3dbb6bae089326a30327834340f4",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Battle-Dodge-Ball-3-English-v0.2.2.xdelta",
+            "edition": "Japan (ULJS-00468)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "39a8c5151513bb8d9a81d804847eac097fecbe5df0cb8fa999cc76758b273068",
+            "source_bytes": 901447680,
+            "target_sha256": "8a41fc89160ddf57a2eb61c907a7647f41930795b91f844308914505ccb6b2f7",
+            "target_bytes": 901447680,
+            "patch_sha256": "6836803f48b45836fe00b355f5ee4c202beccb5852127d6eae87624dd108c139",
+            "patch_bytes": 3386056
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJS-00468"
+          }
+        ]
+      },
+      "assets": {
+        "Battle-Dodge-Ball-3-English-v0.2.2.xdelta": "https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/download/v0.2.2/Battle-Dodge-Ball-3-English-v0.2.2.xdelta"
+      },
+      "reason": "Misnumbered first release; withdrawn at maintainer request. v0.8.0 produces the identical ISO."
     }
   ]
 }

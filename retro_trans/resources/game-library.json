@@ -86,6 +86,18 @@
       ]
     },
     {
+      "game_id": "aura-battler-dunbine",
+      "name": "Aura Battler Dunbine: Seisenshi Densetsu",
+      "repo": "retro-trans/Aura-Battler-Dunbine",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-02390"
+        }
+      ]
+    },
+    {
       "game_id": "battle-dodge-ball-3",
       "name": "Battle Dodge Ball 3",
       "repo": "retro-trans/Battle-Dodge-Ball-3",

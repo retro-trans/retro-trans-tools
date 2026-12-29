@@ -365,6 +365,18 @@
       ]
     },
     {
+      "game_id": "gundam-side-stories",
+      "name": "Mobile Suit Gundam: Side Stories",
+      "repo": "retro-trans/Gundam-Side-Stories",
+      "package_ids": [
+        {
+          "platform": "PS3",
+          "kind": "title-id",
+          "id": "BLJS10270"
+        }
+      ]
+    },
+    {
       "game_id": "gunparade-orchestra-blue-chapter",
       "name": "Gunparade Orchestra Blue Chapter",
       "repo": "retro-trans/Gunparade-Orchestra-Blue-Chapter",

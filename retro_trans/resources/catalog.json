@@ -825,6 +825,59 @@
       }
     },
     {
+      "repo": "retro-trans/Angelique-Duet",
+      "tag": "v0.8.2",
+      "manifest": {
+        "game_id": "angelique-duet",
+        "game_name": "Angelique Duet",
+        "platform": "PS1",
+        "version": "0.8.2",
+        "source_commit": "c80985d60873e097c8a1bef906cefff5c61a07d3",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Angelique-Duet-English-v0.8.2.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "8404d8022b7e73f1925a1633ef2ec5a51cca6840ba67e7bb3ffd6a9251a5202b",
+            "source_bytes": 677571216,
+            "target_sha256": "143151f77439f9746cebe8267c1cf87298af645359c3403fb5d5ee7795f9cc40",
+            "target_bytes": 677571216,
+            "patch_sha256": "60f206edcf46913649bf3bd50bf017d121d17dddcb0dd58042ec2c510b4e687a",
+            "patch_bytes": 122989778
+          },
+          {
+            "patch": "Angelique-Duet-English-v0.8.1-to-v0.8.2.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "0.8.1",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "7adaa7968af3c8d8e95374f7cb5f9759ed63f3ead8eecbd3385c3b28bb29656a",
+            "source_bytes": 677571216,
+            "target_sha256": "143151f77439f9746cebe8267c1cf87298af645359c3403fb5d5ee7795f9cc40",
+            "target_bytes": 677571216,
+            "patch_sha256": "68291f390e427f5b8ed2f2e4c5b4e8f825449614c36949323cdf3eb2b25ad9e0",
+            "patch_bytes": 140153
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-01337"
+          }
+        ]
+      },
+      "assets": {
+        "Angelique-Duet-English-v0.8.2.xdelta": "https://github.com/retro-trans/Angelique-Duet/releases/download/v0.8.2/Angelique-Duet-English-v0.8.2.xdelta",
+        "Angelique-Duet-English-v0.8.1-to-v0.8.2.xdelta": "https://github.com/retro-trans/Angelique-Duet/releases/download/v0.8.2/Angelique-Duet-English-v0.8.1-to-v0.8.2.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Angelique-Special-2",
       "tag": "v0.8.0",
       "manifest": {

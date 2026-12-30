@@ -13489,6 +13489,119 @@
       "assets": {
         "Cross-Hermit-English-0.8.7.xdelta": "https://github.com/retro-trans/cross-hermit/releases/download/v0.8.7/Cross-Hermit-English-0.8.7.xdelta"
       }
+    },
+    {
+      "repo": "retro-trans/es",
+      "tag": "v0.5.5",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "es",
+        "game_name": "es",
+        "platform": "Dreamcast",
+        "version": "0.5.5",
+        "source_commit": "182c2d4ea441a2581b72cc2ac219132e9419c39b",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T45501M"
+          }
+        ],
+        "patches": [
+          {
+            "edition": "jp-disc1-track03",
+            "language": "en",
+            "source_format": "bin",
+            "target_format": "bin",
+            "patch": "es-English-v0.5.5-Disc1-Track03.xdelta",
+            "source_version": "original",
+            "source_bytes": 1185760800,
+            "source_sha256": "e1fc0d1fb0ed3a1acc7ef3ded38693567ea4f6ac3e3dcaa6a3a796094db0a142",
+            "target_bytes": 1185760800,
+            "target_sha256": "74754fbbbf9a0c32d656438f42c34bfec200bf0687fb103b6cfd853848f76c5a",
+            "patch_bytes": 3800387,
+            "patch_sha256": "670c0472a3616bf4b6606df234f126b09e0f0f7e675b6a1026ba8a4cdbf44e09"
+          },
+          {
+            "edition": "jp-disc1-track03",
+            "language": "en",
+            "source_format": "bin",
+            "target_format": "bin",
+            "patch": "es-English-v0.5.5-Disc1-Track03-from-v0.5.4.xdelta",
+            "source_version": "0.5.4",
+            "source_bytes": 1185760800,
+            "source_sha256": "edaf6dbde4e20c7eda9666d2dcf7afcb15a4de7ecc86369979d8d3bd686c4318",
+            "target_bytes": 1185760800,
+            "target_sha256": "74754fbbbf9a0c32d656438f42c34bfec200bf0687fb103b6cfd853848f76c5a",
+            "patch_bytes": 30925490,
+            "patch_sha256": "73aa2f9f5d77fd2ab2f62a1cd23eee49211b46a49893394d22e8af597442342a"
+          },
+          {
+            "edition": "jp-disc2-track03",
+            "language": "en",
+            "source_format": "bin",
+            "target_format": "bin",
+            "patch": "es-English-v0.5.5-Disc2-Track03.xdelta",
+            "source_version": "original",
+            "source_bytes": 1185760800,
+            "source_sha256": "c040d8d1644668a70cced30716d90f6fe342e0d1681c624f241ea30037acbf38",
+            "target_bytes": 1185760800,
+            "target_sha256": "feed25a92405f00c540ced01aa141fb42076dbeaa0c684584dbf3b8a91d1845e",
+            "patch_bytes": 3811492,
+            "patch_sha256": "8d636da79e376110a42307b68a81c11f588615649c077d0ec1cfe1dafa9cdabb"
+          },
+          {
+            "edition": "jp-disc2-track03",
+            "language": "en",
+            "source_format": "bin",
+            "target_format": "bin",
+            "patch": "es-English-v0.5.5-Disc2-Track03-from-v0.5.4.xdelta",
+            "source_version": "0.5.4",
+            "source_bytes": 1185760800,
+            "source_sha256": "a6dc9b3f7650531ea0a6cd43aca84572d81b94748e244e67e51d071d470e3b22",
+            "target_bytes": 1185760800,
+            "target_sha256": "feed25a92405f00c540ced01aa141fb42076dbeaa0c684584dbf3b8a91d1845e",
+            "patch_bytes": 25667006,
+            "patch_sha256": "1e128e17b8f83f6326c93ce1c0522892446baec0656a3efdf289c3f33d12f706"
+          },
+          {
+            "edition": "jp-disc3-track03",
+            "language": "en",
+            "source_format": "bin",
+            "target_format": "bin",
+            "patch": "es-English-v0.5.5-Disc3-Track03.xdelta",
+            "source_version": "original",
+            "source_bytes": 1185760800,
+            "source_sha256": "cd2c92fff4a5ba77d4510a632247242645abab08afdc42f731515650cb2470c3",
+            "target_bytes": 1185760800,
+            "target_sha256": "2db06031d333820d4b713cc9455db75fb2087250d197a8e7c943a7ecd55084d7",
+            "patch_bytes": 3153863,
+            "patch_sha256": "cde9a7bc11d2a06a7a6c538fc1f54af4aa9da76f30f17b5b75683adeb2b23435"
+          },
+          {
+            "edition": "jp-disc3-track03",
+            "language": "en",
+            "source_format": "bin",
+            "target_format": "bin",
+            "patch": "es-English-v0.5.5-Disc3-Track03-from-v0.5.4.xdelta",
+            "source_version": "0.5.4",
+            "source_bytes": 1185760800,
+            "source_sha256": "9e884ca926b73a1858970b1cf08bb1573fc57782fef2efe9ad87891ccd2b8fd9",
+            "target_bytes": 1185760800,
+            "target_sha256": "2db06031d333820d4b713cc9455db75fb2087250d197a8e7c943a7ecd55084d7",
+            "patch_bytes": 28213810,
+            "patch_sha256": "cac0cf22310ab58e9821f31ff16e86824a84711927eb795f127d7c1d67b31042"
+          }
+        ]
+      },
+      "assets": {
+        "es-English-v0.5.5-Disc1-Track03.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc1-Track03.xdelta",
+        "es-English-v0.5.5-Disc1-Track03-from-v0.5.4.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc1-Track03-from-v0.5.4.xdelta",
+        "es-English-v0.5.5-Disc2-Track03.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc2-Track03.xdelta",
+        "es-English-v0.5.5-Disc2-Track03-from-v0.5.4.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc2-Track03-from-v0.5.4.xdelta",
+        "es-English-v0.5.5-Disc3-Track03.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc3-Track03.xdelta",
+        "es-English-v0.5.5-Disc3-Track03-from-v0.5.4.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc3-Track03-from-v0.5.4.xdelta"
+      }
     }
   ],
   "dcp_releases": [

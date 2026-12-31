@@ -2785,6 +2785,44 @@
       }
     },
     {
+      "repo": "retro-trans/Expert",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "expert",
+        "game_name": "Expert",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "cee9696c503eb45a46742ef740439bd5c42c8ffb",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Expert-English-v0.8.0.xdelta",
+            "edition": "Japan (SLPS-00342) / Track 01",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "0862a573cd43a61d83024027b1f36d9ef240ab64e5e6ed3a7d2a7192b75f84f7",
+            "source_bytes": 66860304,
+            "target_sha256": "36dc0c16132b7de2001c209f3b4aa62eabde859ec045a1dd938f44e209246210",
+            "target_bytes": 66860304,
+            "patch_sha256": "50ab19d9af5b918b4622dd233341cf8d7cef8c0e90eb5636e87a565e7630c1c9",
+            "patch_bytes": 489761
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00342"
+          }
+        ]
+      },
+      "assets": {
+        "Expert-English-v0.8.0.xdelta": "https://github.com/retro-trans/Expert/releases/download/v0.8.0/Expert-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gakkou-de-Atta-Kowai-Hanashi-S",
       "tag": "v0.8.0",
       "manifest": {

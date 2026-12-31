@@ -5105,6 +5105,44 @@
       }
     },
     {
+      "repo": "retro-trans/Kurogane-no-Linebarrels",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "kurogane-no-linebarrels",
+        "game_name": "Kurogane no Linebarrels",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "41b93ef9a23ab56e28200cfda6e697230cc55ae1",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Kurogane-no-Linebarrels-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "bb68a284da2f2af46d36cd27719cd7de720c33c230e33e5ce3b89dd42ff2db89",
+            "source_bytes": 1369473024,
+            "target_sha256": "b664253aa7c593147d3cad9b401b29c62381cebc1699d676dcb3e89a84fc34d6",
+            "target_bytes": 1498279936,
+            "patch_sha256": "4a903e843b71280204c2958266ba42c0979d9907ca27a330944df30c55d3a50f",
+            "patch_bytes": 1473956
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJM-05495"
+          }
+        ]
+      },
+      "assets": {
+        "Kurogane-no-Linebarrels-English-v0.8.0.xdelta": "https://github.com/retro-trans/Kurogane-no-Linebarrels/releases/download/v0.8.0/Kurogane-no-Linebarrels-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Langrisser-I-and-II",
       "tag": "v0.8.0",
       "manifest": {

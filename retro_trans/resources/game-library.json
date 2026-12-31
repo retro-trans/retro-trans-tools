@@ -646,6 +646,18 @@
       ]
     },
     {
+      "game_id": "kinnikuman-muscle-generations",
+      "name": "Kinnikuman Muscle Generations",
+      "repo": "retro-trans/Kinnikuman-Muscle-Generations",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJS-00046"
+        }
+      ]
+    },
+    {
       "game_id": "langrisser-i-and-ii",
       "name": "Langrisser I & II",
       "repo": "retro-trans/Langrisser-I-and-II",

@@ -13979,6 +13979,44 @@
         "es-English-v0.5.5-Disc3-Track03.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc3-Track03.xdelta",
         "es-English-v0.5.5-Disc3-Track03-from-v0.5.4.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc3-Track03-from-v0.5.4.xdelta"
       }
+    },
+    {
+      "repo": "retro-trans/Neorude-2",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "neorude-2",
+        "game_name": "Neorude 2",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "bb0bd28b6baa81e710f4884e910e2aea40ce9c72",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Neorude2-0.8.0.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "9d6582d7186a2eb4c4032c3fd298d2a52e8877d96a94559cbb9fba78134c30cf",
+            "source_bytes": 725051040,
+            "target_sha256": "ec266730b0e5338487613fd0fe1b14d68a01450030f2464f20c203156244deeb",
+            "target_bytes": 725051040,
+            "patch_sha256": "dfbcccc44e21f50679c754c237ec2745ec6aa0338a436c142f31373f99e6368c",
+            "patch_bytes": 13140096
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-01112"
+          }
+        ]
+      },
+      "assets": {
+        "Neorude2-0.8.0.xdelta": "https://github.com/retro-trans/Neorude-2/releases/download/v0.8.0/Neorude2-0.8.0.xdelta"
+      }
     }
   ],
   "dcp_releases": [

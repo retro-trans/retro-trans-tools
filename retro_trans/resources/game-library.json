@@ -783,6 +783,18 @@
       ]
     },
     {
+      "game_id": "nadesico-the-mission",
+      "name": "Martian Successor Nadesico: The Mission",
+      "repo": "retro-trans/Nadesico-the-Mission",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "product-id",
+          "id": "T27901M"
+        }
+      ]
+    },
+    {
       "game_id": "neko-tomo",
       "name": "Neko Tomo",
       "repo": "retro-trans/Neko-Tomo",

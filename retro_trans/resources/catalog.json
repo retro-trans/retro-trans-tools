@@ -6621,6 +6621,44 @@
       }
     },
     {
+      "repo": "retro-trans/SD-Gundam-G-Generation-3D",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "sd-gundam-g-generation-3d",
+        "game_name": "SD Gundam G Generation 3D",
+        "platform": "3DS",
+        "version": "0.8.0",
+        "source_commit": "2408fe55ca10a8c81bff0d230be491ef3583f057",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "GG3D-English-v0.8.0.xdelta",
+            "edition": "Japan CTR-P-AGJJ",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "3ds",
+            "target_format": "zip",
+            "source_sha256": "ab02381246969198c6f6bcc44b2d7d862f364eca803c4342d0cc81c4bd00a933",
+            "source_bytes": 1073741824,
+            "target_sha256": "01af1081dfb8c45ecc9505dafd91393d91f964289af3df728129aea07d9a7bd4",
+            "target_bytes": 824157263,
+            "patch_sha256": "53daa175e840ec107108f879bb377114944acdc95cbada3ba3c197ed8a87f0b2",
+            "patch_bytes": 3883599
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "3DS",
+            "kind": "title-id",
+            "id": "0004000000071A00"
+          }
+        ]
+      },
+      "assets": {
+        "GG3D-English-v0.8.0.xdelta": "https://github.com/retro-trans/SD-Gundam-G-Generation-3D/releases/download/v0.8.0/GG3D-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-MX-Portable",
       "tag": "v0.4.1",
       "manifest": {

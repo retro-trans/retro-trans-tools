@@ -766,6 +766,18 @@
       ]
     },
     {
+      "game_id": "nise-no-chigiri-omoide-no-saki-e",
+      "name": "Nise no Chigiri: Omoide no Saki e",
+      "repo": "retro-trans/Nise-no-Chigiri-Omoide-no-Saki-e",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJM-05915"
+        }
+      ]
+    },
+    {
       "game_id": "ore-no-shikabane-o-koete-yuke",
       "name": "Ore no Shikabane o Koete Yuke",
       "repo": "retro-trans/Ore-no-Shikabane-o-Koete-Yuke",

@@ -896,6 +896,18 @@
       ]
     },
     {
+      "game_id": "sd-gundam-g-generation-3d",
+      "name": "SD Gundam G Generation 3D",
+      "repo": "retro-trans/SD-Gundam-G-Generation-3D",
+      "package_ids": [
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "0004000000071A00"
+        }
+      ]
+    },
+    {
       "game_id": "srw-mx-portable",
       "name": "Super Robot Taisen MX Portable",
       "repo": "retro-trans/SRW-MX-Portable",

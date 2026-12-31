@@ -2861,6 +2861,44 @@
       }
     },
     {
+      "repo": "retro-trans/Fuuun-Bakumatsuden",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "fuuun-bakumatsuden",
+        "game_name": "Fuuun Bakumatsuden",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "4597600e7c0b44f9ae626bba46042e7f5bea8aa1",
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SLPM-65813"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "Fuuun-Bakumatsuden-EN-0.8.0.xdelta",
+            "edition": "japan-slpm-65813",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "31b133b71f438c6c9cbcddff5205fae6f4b005fddb7c04d8981b2d6a5d46109b",
+            "source_bytes": 2638151680,
+            "target_sha256": "ce0321ebc222580d0454bc6342bc74252008522e922420ab5dfd73cd2f10ee1a",
+            "target_bytes": 2638151680,
+            "patch_sha256": "d2f74f4b7ec2b908770453e9d886f2b25ba090d393cd05324aaf299208d0d310",
+            "patch_bytes": 2046992
+          }
+        ]
+      },
+      "assets": {
+        "Fuuun-Bakumatsuden-EN-0.8.0.xdelta": "https://github.com/retro-trans/Fuuun-Bakumatsuden/releases/download/v0.8.0/Fuuun-Bakumatsuden-EN-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gakkou-de-Atta-Kowai-Hanashi-S",
       "tag": "v0.8.0",
       "manifest": {

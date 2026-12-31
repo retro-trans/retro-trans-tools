@@ -14354,6 +14354,59 @@
       }
     },
     {
+      "repo": "retro-trans/Wangan-Dead-Heat-Real-Arrange",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "wangan-dead-heat-real-arrange",
+        "game_name": "Wangan Dead Heat + Real Arrange",
+        "platform": "Saturn",
+        "version": "0.8.0",
+        "source_commit": "288581530328be6a4ea6c8a26376952119d14114",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Wangan-Dead-Heat-English-v0.8.0-Disc1.xdelta",
+            "edition": "Japan Disc 1 (T-9103G V1.000)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "5e08d8abffe3557435acc3f190d0cfbcfe369822abc55bc119e48eccfe251098",
+            "source_bytes": 216506304,
+            "target_sha256": "54b075444d68bedf33d784fbf967173ddcac214510e73c184358f9a705491a44",
+            "target_bytes": 216506304,
+            "patch_sha256": "3bb55c3bfc4b12ff0834552536720efb022bbebb696df946e4df1aaf9e27edd2",
+            "patch_bytes": 109932
+          },
+          {
+            "patch": "Wangan-Dead-Heat-English-v0.8.0-Disc2.xdelta",
+            "edition": "Japan Disc 2 (T-9103G V1.001)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "ec0fb94908f4925a0b9679032f626cc11a40b88c071e45bcc4df44a5f3197a9e",
+            "source_bytes": 315443184,
+            "target_sha256": "61bd2c0730c0ed8ba6e3b9285e049d43bccf1f819884c40bbba7b49592271dd1",
+            "target_bytes": 315443184,
+            "patch_sha256": "2ecb7dda0d90128914fd27f945daba6e0ef9fc4327a88676b11149cd09e802f5",
+            "patch_bytes": 4754
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "Saturn",
+            "kind": "product-id",
+            "id": "T-9103G"
+          }
+        ]
+      },
+      "assets": {
+        "Wangan-Dead-Heat-English-v0.8.0-Disc1.xdelta": "https://github.com/retro-trans/Wangan-Dead-Heat-Real-Arrange/releases/download/v0.8.0/Wangan-Dead-Heat-English-v0.8.0-Disc1.xdelta",
+        "Wangan-Dead-Heat-English-v0.8.0-Disc2.xdelta": "https://github.com/retro-trans/Wangan-Dead-Heat-Real-Arrange/releases/download/v0.8.0/Wangan-Dead-Heat-English-v0.8.0-Disc2.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Winning-Post-7-2013",
       "tag": "v0.8.0",
       "manifest": {

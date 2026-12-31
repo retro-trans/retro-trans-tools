@@ -5926,6 +5926,44 @@
       }
     },
     {
+      "repo": "retro-trans/Neorude-Kizamareta-Monshou",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "neorude-kizamareta-monshou",
+        "game_name": "Neorude: Kizamareta Monshou",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "ab022ae94dcfa23f9a642befb78ffd8ebfb2f719",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "nrk-en-0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "22f0218f75b5e621d462310e7ac7e2087c5dbc3e765da325ee6282916304004a",
+            "source_bytes": 631810704,
+            "target_sha256": "a4bff9e8ab51f50351ca47305e1cb6e54423c6c63be9a5a0eee98895edf66f16",
+            "target_bytes": 631810704,
+            "patch_sha256": "4ed592fcba72ba12556bf19a0f93b02f1585599bbdcbff92fd885a441704db63",
+            "patch_bytes": 9229962
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-02417"
+          }
+        ]
+      },
+      "assets": {
+        "nrk-en-0.8.0.xdelta": "https://github.com/retro-trans/Neorude-Kizamareta-Monshou/releases/download/v0.8.0/nrk-en-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Ore-no-Shikabane-o-Koete-Yuke",
       "tag": "v0.2.38",
       "manifest": {

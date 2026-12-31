@@ -4957,6 +4957,44 @@
       }
     },
     {
+      "repo": "retro-trans/Langrisser-I-and-II",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "langrisser-i-and-ii",
+        "game_name": "Langrisser I & II",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "0a4a24851a845358ebbcdeb016a4cdb878783ece",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Langrisser-I-and-II-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "fa59077594094e9dd562691280bdc2a1ff06b7f4cffad337cd5f21097c7fdedd",
+            "source_bytes": 673483440,
+            "target_sha256": "ba953cb750bd4411a0e2dbb86bfc11028469315d4a406225d9e232d429576f7e",
+            "target_bytes": 673483440,
+            "patch_sha256": "e5db5889646eec2e87f88f05102b30ef4269de6ed68011e1a5aaf4abddc77322",
+            "patch_bytes": 127809079
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00897"
+          }
+        ]
+      },
+      "assets": {
+        "Langrisser-I-and-II-English-v0.8.0.xdelta": "https://github.com/retro-trans/Langrisser-I-and-II/releases/download/v0.8.0/Langrisser-I-and-II-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Lost-Heroes",
       "tag": "v0.1.12",
       "manifest": {

@@ -598,6 +598,18 @@
       ]
     },
     {
+      "game_id": "kattobi-douji",
+      "name": "Kattobi! Douji",
+      "repo": "retro-trans/Kattobi-Douji",
+      "package_ids": [
+        {
+          "platform": "Famicom Disk System",
+          "kind": "product-id",
+          "id": "PAC-KTD"
+        }
+      ]
+    },
+    {
       "game_id": "kengo-3",
       "name": "Kengo 3",
       "repo": "retro-trans/Kengo-3",

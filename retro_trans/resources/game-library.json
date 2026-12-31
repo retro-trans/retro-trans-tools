@@ -658,6 +658,18 @@
       ]
     },
     {
+      "game_id": "marionette-handler",
+      "name": "Marionette Handler",
+      "repo": "retro-trans/Marionette-Handler",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "product-id",
+          "id": "T2201M"
+        }
+      ]
+    },
+    {
       "game_id": "marionette-handler-2",
       "name": "Marionette Handler 2 — English",
       "repo": "retro-trans/Marionnete-Handler-2",

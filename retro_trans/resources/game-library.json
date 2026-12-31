@@ -1493,6 +1493,23 @@
           "id": "T45501M"
         }
       ]
+    },
+    {
+      "game_id": "medarot-girls-mission",
+      "name": "Medarot Girls Mission",
+      "repo": "retro-trans/Medarot-Girls-Mission",
+      "package_ids": [
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "0004000000169F00"
+        },
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "000400000016A000"
+        }
+      ]
     }
   ],
   "vita_releases": [

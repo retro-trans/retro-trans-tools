@@ -1680,6 +1680,18 @@
       ]
     },
     {
+      "game_id": "world-neverland-2-plus",
+      "name": "World Neverland 2 Plus",
+      "repo": "retro-trans/World-Neverland-2-Plus",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "product-id",
+          "id": "T5303M"
+        }
+      ]
+    },
+    {
       "game_id": "zoids-tactics",
       "name": "Zoids Tactics",
       "repo": "retro-trans/Zoids-Tactics",

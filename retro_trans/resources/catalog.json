@@ -6353,6 +6353,44 @@
       }
     },
     {
+      "repo": "retro-trans/Real-Robot-Regiment",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "real-robot-regiment",
+        "game_name": "Real Robot Regiment",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "437254449ce634975e6506cd0f1c3edad910f758",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Real-Robot-Regiment-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "a625334e3be0c720bae736a0774ad39dd081b5bc3e15abfa2bfd2986e6c4dbc2",
+            "source_bytes": 668654784,
+            "target_sha256": "480a32b4d244fdc74a21c5902e152980d0eb755de22304a8b5482f3b4a7a1414",
+            "target_bytes": 669821376,
+            "patch_sha256": "303958e4872a0f92f486b0266a32f0740573753d57639529c6416941efabf3e3",
+            "patch_bytes": 4753280
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SLPS-20072"
+          }
+        ]
+      },
+      "assets": {
+        "Real-Robot-Regiment-English-v0.8.0.xdelta": "https://github.com/retro-trans/Real-Robot-Regiment/releases/download/v0.8.0/Real-Robot-Regiment-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Ridegear-Guybrave",
       "tag": "v0.8.0",
       "manifest": {

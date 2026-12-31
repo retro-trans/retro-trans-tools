@@ -598,6 +598,18 @@
       ]
     },
     {
+      "game_id": "keroro-rpg",
+      "name": "Keroro RPG: Kishi to Musha to Densetsu no Kaizoku",
+      "repo": "retro-trans/Keroro-RPG",
+      "package_ids": [
+        {
+          "platform": "NDS",
+          "kind": "title-id",
+          "id": "BKKJ"
+        }
+      ]
+    },
+    {
       "game_id": "kikou-souhei-armodyne",
       "name": "Kikou Souhei Armodyne",
       "repo": "retro-trans/Kikou-Souhei-Armodyne",

@@ -5024,6 +5024,44 @@
       }
     },
     {
+      "repo": "retro-trans/Kidou-Keisatsu-Patlabor",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "kidou-keisatsu-patlabor",
+        "game_name": "Kidou Keisatsu Patlabor",
+        "platform": "SNES",
+        "version": "0.8.0",
+        "source_commit": "f945e6353b5fb647350adb834c08112399a06b3a",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Kidou-Keisatsu-Patlabor-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "sfc",
+            "target_format": "sfc",
+            "source_sha256": "f68d597aae31c23d0ea5310c764876ecf41334ee7c93cac9db692562fc5d24c6",
+            "source_bytes": 1572864,
+            "target_sha256": "02b172a5a8ed5486fe1a17defb3e31eaf8cd3e263fd73f06d7337321d7788977",
+            "target_bytes": 2097152,
+            "patch_sha256": "7c86eacd8ece7ff8566dbf52b8cf58ac12e5f2e272c873071444a5f6effd283f",
+            "patch_bytes": 86619
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "SNES",
+            "kind": "project",
+            "id": "kidou-keisatsu-patlabor"
+          }
+        ]
+      },
+      "assets": {
+        "Kidou-Keisatsu-Patlabor-English-v0.8.0.xdelta": "https://github.com/retro-trans/Kidou-Keisatsu-Patlabor/releases/download/v0.8.0/Kidou-Keisatsu-Patlabor-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Kikou-Souhei-Armodyne",
       "tag": "v0.8.0",
       "manifest": {

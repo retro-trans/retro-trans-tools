@@ -11982,6 +11982,44 @@
       }
     },
     {
+      "repo": "retro-trans/Shinkon-Gattai-Godannar",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "shinkon-gattai-godannar",
+        "game_name": "Shinkon Gattai Godannar!!",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "e1f6b7113c4afa2236d78a8b04df509a185cbc78",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Godannar_EN_v0.8.0.xdelta",
+            "edition": "Japan (SLPS-20380)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "d4bc105f3e14f7cf551f84658f65b42fe753d38a5843a96d6d41f8edd985b352",
+            "source_bytes": 622353312,
+            "target_sha256": "6dcfec727951fe9308f6e39d1229625b45e9148b0eb2b9f9ec427dd6aae06e02",
+            "target_bytes": 622353312,
+            "patch_sha256": "600a4dbe92962aa478163edc43df8dc9d46635970bf78f2dd3516ab2bc984129",
+            "patch_bytes": 10311901
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SLPS-20380"
+          }
+        ]
+      },
+      "assets": {
+        "Godannar_EN_v0.8.0.xdelta": "https://github.com/retro-trans/Shinkon-Gattai-Godannar/releases/download/v0.8.0/Godannar_EN_v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Shiren-DS2",
       "tag": "v0.8.0",
       "manifest": {

@@ -4321,6 +4321,73 @@
       }
     },
     {
+      "repo": "retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "harukanaru-toki-no-naka-de-3-ultimate",
+        "game_name": "Harukanaru Toki no Naka de 3 Ultimate",
+        "platform": "PS Vita",
+        "version": "0.8.0",
+        "source_commit": "de7b3061d5592dee32dc7367a65da0345f0629e6",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Haruka3-Ultimate-English-v0.8.0-ending-movie-1.xdelta",
+            "edition": "ending-movie-1",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "mp4",
+            "target_format": "mp4",
+            "source_sha256": "6779ec534a6cfbb3ca4aab274e2af4ac66e618efb6388c5c88a772c8a77a2984",
+            "source_bytes": 66733373,
+            "target_sha256": "09f95ca385fc327faee5a67721deb7964334938dba4d95b8b79f1f7ec62fa0f0",
+            "target_bytes": 68929857,
+            "patch_sha256": "11c43bce8c5268b27f2b48bb95628d99fc4b23a203dfbbfb864bf6b6c1d3efe2",
+            "patch_bytes": 65417477
+          },
+          {
+            "patch": "Haruka3-Ultimate-English-v0.8.0-ending-movie-2.xdelta",
+            "edition": "ending-movie-2",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "mp4",
+            "target_format": "mp4",
+            "source_sha256": "4de0d59b4e6db64967b1a53b5b74e3ff0fa1040a598f6fcb17dda20d96ba7ebc",
+            "source_bytes": 66696081,
+            "target_sha256": "d2543317eb18d6b1b9959e5d2004510b109f30a4c2c09aba2ddce72baa6d7756",
+            "target_bytes": 69132177,
+            "patch_sha256": "8a24440629a5d7254c48d3edc9b7449dc13f55fda187a141d0e20422da116e3a",
+            "patch_bytes": 65618109
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS Vita",
+            "kind": "vita-content-id",
+            "id": "JP0106-PCSG00992_00-HARUKA3ULTIMATE0"
+          }
+        ]
+      },
+      "assets": {
+        "Haruka3-Ultimate-English-v0.8.0-ending-movie-1.xdelta": "https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate/releases/download/v0.8.0/Haruka3-Ultimate-English-v0.8.0-ending-movie-1.xdelta",
+        "Haruka3-Ultimate-English-v0.8.0-ending-movie-2.xdelta": "https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate/releases/download/v0.8.0/Haruka3-Ultimate-English-v0.8.0-ending-movie-2.xdelta"
+      },
+      "vita_repatch": {
+        "url": "https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate/releases/download/v0.8.0/VITA-REPATCH.json",
+        "bytes": 22972,
+        "sha256": "ae28a280320397c7fad1b868f0826415120476568dfcc7a36240c72e088e145e",
+        "title_id": "PCSG00992",
+        "app_version": "01.00",
+        "build": "0.8.0"
+      },
+      "vita_archive": {
+        "url": "https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate/releases/download/v0.8.0/Haruka3-Ultimate-English-v0.8.0-Vita-rePatch-patches.zip",
+        "bytes": 37248190,
+        "sha256": "f3768edf5daf42bd8584ee64c3bde2ef94dbacb78a74f60ff51bb8e97b41b62e"
+      },
+      "vita_min_app_version": "0.5.24"
+    },
+    {
       "repo": "retro-trans/Hayarigami-3",
       "tag": "v0.8.0",
       "manifest": {

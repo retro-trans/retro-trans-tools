@@ -1630,6 +1630,52 @@
       }
     },
     {
+      "game_id": "harukanaru-toki-no-naka-de-3-ultimate",
+      "repo": "retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate",
+      "version": "0.8.0",
+      "mode": "pkg",
+      "content_id": "JP0106-PCSG00992_00-HARUKA3ULTIMATE0",
+      "package": {
+        "bytes": 3283158416,
+        "sha256": "efe87d8118919c1a621aeb9e7b2133af9b230a05b7ebca3959a538af63c08e6b"
+      },
+      "profile": {
+        "id": 975263205,
+        "name": "VITA-PKG.json",
+        "bytes": 36494,
+        "sha256": "1bad2eba154afe5b9b75e2f1c222544022a4d3e4e5b69e84bc9a278d33d4efe5"
+      },
+      "archive": {
+        "id": 975262886,
+        "name": "Haruka3-Ultimate-English-v0.8.0-Vita-PKG-patches.zip",
+        "bytes": 37282872,
+        "sha256": "359d3aa92831a169349315d2239a6e6f983b4e8840530e80a5cba5c4de1bba08"
+      }
+    },
+    {
+      "game_id": "harukanaru-toki-no-naka-de-3-ultimate",
+      "repo": "retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate",
+      "version": "0.8.0",
+      "mode": "repatch",
+      "content_id": "JP0106-PCSG00992_00-HARUKA3ULTIMATE0",
+      "package": {
+        "bytes": 3283158416,
+        "sha256": "efe87d8118919c1a621aeb9e7b2133af9b230a05b7ebca3959a538af63c08e6b"
+      },
+      "profile": {
+        "id": 975263284,
+        "name": "VITA-REPATCH.json",
+        "bytes": 22972,
+        "sha256": "ae28a280320397c7fad1b868f0826415120476568dfcc7a36240c72e088e145e"
+      },
+      "archive": {
+        "id": 975262872,
+        "name": "Haruka3-Ultimate-English-v0.8.0-Vita-rePatch-patches.zip",
+        "bytes": 37248190,
+        "sha256": "f3768edf5daf42bd8584ee64c3bde2ef94dbacb78a74f60ff51bb8e97b41b62e"
+      }
+    },
+    {
       "game_id": "srw-z3-jigoku-ps3",
       "repo": "retro-trans/SRW-Z3",
       "version": "0.9.10",

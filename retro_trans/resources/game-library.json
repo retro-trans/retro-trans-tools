@@ -920,18 +920,6 @@
       ]
     },
     {
-      "game_id": "samurai-dou-2-portable",
-      "name": "Way of the Samurai 2 Portable",
-      "repo": "retro-trans/Samurai-Dou-2-Portable",
-      "package_ids": [
-        {
-          "platform": "PSP",
-          "kind": "disc-id",
-          "id": "ULJS00217"
-        }
-      ]
-    },
-    {
       "game_id": "sd-gundam-g-generation-3d",
       "name": "SD Gundam G Generation 3D",
       "repo": "retro-trans/SD-Gundam-G-Generation-3D",
@@ -1371,6 +1359,18 @@
           "platform": "PS3",
           "kind": "project",
           "id": "srw-z3-rengoku-ps3"
+        }
+      ]
+    },
+    {
+      "game_id": "samurai-dou-2-portable",
+      "name": "Way of the Samurai 2 Portable",
+      "repo": "retro-trans/Samurai-Dou-2-Portable",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJS00217"
         }
       ]
     },

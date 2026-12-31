@@ -11852,6 +11852,44 @@
       }
     },
     {
+      "repo": "retro-trans/Samurai-Dou-2-Portable",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "samurai-dou-2-portable",
+        "game_name": "Way of the Samurai 2 Portable",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "4525a2697c905d969fa70e6329e11185b1e6beab",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Samurai2-EN-0.8.0.xdelta",
+            "edition": "ULJS00217",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "645a3f2c0c95f4ddbcf9b95d572cc430482121a04e00f2dd54ecd583bdbeb762",
+            "source_bytes": 567377920,
+            "target_sha256": "2c1182b3f46992e1fb3a3999d57bcf309fd0ec6af5d958c2a67975a586f0ebd8",
+            "target_bytes": 567377920,
+            "patch_sha256": "d61dd37c658c8a53934c53259623f2368702f27d1666b6c8d49e29653b58f452",
+            "patch_bytes": 10805308
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJS00217"
+          }
+        ]
+      },
+      "assets": {
+        "Samurai2-EN-0.8.0.xdelta": "https://github.com/retro-trans/Samurai-Dou-2-Portable/releases/download/v0.8.0/Samurai2-EN-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Scandal",
       "tag": "v0.8.0",
       "manifest": {

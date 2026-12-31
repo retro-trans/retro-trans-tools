@@ -2,6 +2,18 @@
   "schema_version": 1,
   "games": [
     {
+      "game_id": "neorude",
+      "name": "Neorude",
+      "repo": "retro-trans/Neorude",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00823"
+        }
+      ]
+    },
+    {
       "game_id": "ace",
       "name": "Another Century's Episode",
       "repo": "retro-trans/ACE",

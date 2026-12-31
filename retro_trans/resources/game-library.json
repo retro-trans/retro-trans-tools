@@ -365,6 +365,18 @@
       ]
     },
     {
+      "game_id": "famista-advance",
+      "name": "Famista Advance",
+      "repo": "retro-trans/Famista-Advance",
+      "package_ids": [
+        {
+          "platform": "GBA",
+          "kind": "title-id",
+          "id": "AN7J"
+        }
+      ]
+    },
+    {
       "game_id": "gakkou-de-atta-kowai-hanashi-s",
       "name": "Gakkou de Atta Kowai Hanashi S",
       "repo": "retro-trans/Gakkou-de-Atta-Kowai-Hanashi-S",

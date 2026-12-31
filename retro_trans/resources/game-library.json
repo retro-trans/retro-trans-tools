@@ -533,6 +533,18 @@
       ]
     },
     {
+      "game_id": "harukanaru-toki-no-naka-de-3-ultimate",
+      "name": "Harukanaru Toki no Naka de 3 Ultimate",
+      "repo": "retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate",
+      "package_ids": [
+        {
+          "platform": "PS Vita",
+          "kind": "vita-content-id",
+          "id": "JP0106-PCSG00992_00-HARUKA3ULTIMATE0"
+        }
+      ]
+    },
+    {
       "game_id": "hayarigami-3",
       "name": "Hayarigami 3: Keishichou Kaii Jiken File",
       "repo": "retro-trans/Hayarigami-3",

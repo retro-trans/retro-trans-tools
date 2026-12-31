@@ -13846,6 +13846,44 @@
       }
     },
     {
+      "repo": "retro-trans/Tales-of-Phantasia-Narikiri-Dungeon",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "tales-of-phantasia-narikiri-dungeon",
+        "game_name": "Tales of Phantasia: Narikiri Dungeon",
+        "platform": "GBC",
+        "version": "0.8.0",
+        "source_commit": "219463b7233c4a11f538c30a628bdfa91eba6ca7",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Tales-of-Phantasia-Narikiri-Dungeon-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "gbc",
+            "target_format": "gbc",
+            "source_sha256": "e3853a07e50b8894c6e8f0ffab94354128f270914f60a40d726105021db73a05",
+            "source_bytes": 2097152,
+            "target_sha256": "c8ecec76c15bca7373635f32ebdca15d0d01e02df62dca9c5ea76592d04ad193",
+            "target_bytes": 4194304,
+            "patch_sha256": "e6f4f1e84593753b7a55e857296b43eda0ffadc2dd542fb614e7cc74e2682920",
+            "patch_bytes": 164549
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "GBC",
+            "kind": "title-id",
+            "id": "AN6J"
+          }
+        ]
+      },
+      "assets": {
+        "Tales-of-Phantasia-Narikiri-Dungeon-English-v0.8.0.xdelta": "https://github.com/retro-trans/Tales-of-Phantasia-Narikiri-Dungeon/releases/download/v0.8.0/Tales-of-Phantasia-Narikiri-Dungeon-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Tales-of-the-World-Reve-Unitia",
       "tag": "v0.8.0",
       "manifest": {

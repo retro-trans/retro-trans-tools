@@ -790,6 +790,18 @@
       ]
     },
     {
+      "game_id": "oasis-road",
+      "name": "Oasis Road",
+      "repo": "retro-trans/Oasis-Road",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-01899"
+        }
+      ]
+    },
+    {
       "game_id": "ore-no-shikabane-o-koete-yuke",
       "name": "Ore no Shikabane o Koete Yuke",
       "repo": "retro-trans/Ore-no-Shikabane-o-Koete-Yuke",

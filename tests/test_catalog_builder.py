@@ -320,6 +320,30 @@ class CatalogBuilderTests(unittest.TestCase):
         with self.assertRaisesRegex(PatchError, 'Download verification failed'):
             build_catalog(previous, client)
 
+    def test_psp_runtime_text_requires_matching_disc_id_hash_and_size(self):
+        name = 'ULJS00046.ini'
+        raw = b'_S ULJS-00046\n'
+        digest = hashlib.sha256(raw).hexdigest()
+        for serial, expected, size in [('ULJS-00046', digest, len(raw)), ('ULJS-00045', digest, len(raw)),
+                                       ('ULJS-00046', '0' * 64, len(raw)), ('ULJS-00046', digest, 1024**2 + 1)]:
+            release = copy.deepcopy(record())
+            release['manifest'].update(platform='PSP', runtime=dict(ini=name, sha256=expected),
+                package_ids=[dict(platform='PSP', kind='disc-id', id=serial)])
+            client = ReleaseClient(release)
+            client.files[name] = raw
+            client.assets.append(dict(name=name, size=size, digest='sha256:' + digest,
+                                      browser_download_url=client.prefix + name))
+            client.files['SHA256SUMS.txt'] += (digest + '  ' + name + '\n').encode()
+            sums = client.files['SHA256SUMS.txt']
+            next(a for a in client.assets if a['name'] == 'SHA256SUMS.txt').update(
+                size=len(sums), digest='sha256:' + hashlib.sha256(sums).hexdigest())
+            previous = dict(schema_version=1, releases=[])
+            if serial == 'ULJS-00046' and expected == digest and size == len(raw):
+                self.assertEqual(build_catalog(previous, client)['releases'][0]['assets'], release['assets'])
+            else:
+                with self.assertRaises(PatchError):
+                    build_catalog(previous, client)
+
     def test_checksummed_extras_keep_format_and_size_bounds(self):
         for name, size in [('PC-patch.zip', 256 * 1024**2 + 1),
                            ('report.json', 64 * 1024**2 + 1),

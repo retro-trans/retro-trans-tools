@@ -5062,6 +5062,49 @@
       }
     },
     {
+      "repo": "retro-trans/Kinnikuman-Muscle-Generations",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "game_id": "kinnikuman-muscle-generations",
+        "game_name": "Kinnikuman Muscle Generations",
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJS-00046"
+          }
+        ],
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "a82df318813070c0c209fc15d7171a444d155a0d",
+        "patches": [
+          {
+            "patch": "KMG-0.8.0.xdelta",
+            "edition": "Japan ULJS-00046 v1.02",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "b5cfc0e4458739d48f8e05b7d2cceab601e4e3dc91a822666eecfcdf6568cc15",
+            "source_bytes": 352321536,
+            "target_sha256": "70a096de6602f9c7d68edc8bcaaa342f11009c47104b7575ac00c5d795e5b980",
+            "target_bytes": 352321536,
+            "patch_sha256": "392d0264ffd6a034d70795969394ee2c799bc2172fdc6df1f94cb92e5040eb1e",
+            "patch_bytes": 19772721
+          }
+        ],
+        "runtime": {
+          "ini": "ULJS00046.ini",
+          "sha256": "47d10541dfea9fdd440161bb156be4bd0bc24243d323e4fba1200bedb2404447",
+          "alternative": "English-PPSSPP.zip"
+        }
+      },
+      "assets": {
+        "KMG-0.8.0.xdelta": "https://github.com/retro-trans/Kinnikuman-Muscle-Generations/releases/download/v0.8.0/KMG-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Langrisser-I-and-II",
       "tag": "v0.8.0",
       "manifest": {

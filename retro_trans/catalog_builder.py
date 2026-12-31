@@ -158,8 +158,18 @@ def release_record(repo, release, client, reviewed=None):
                 suffix = Path(name).suffix.lower()
                 limit = (64 * 1024 if suffix == '.cue' else
                          256 * 1024**2 if suffix == '.zip' else 64 * 1024**2)
-                if (suffix not in ('.json', '.txt', '.md', '.png', '.zip', '.cue')
-                        or not 0 < a['size'] <= limit):
+                if suffix == '.ini':
+                    runtime = manifest.get('runtime')
+                    serials = {item['id'].replace('-', '') for item in manifest.get('package_ids', [])
+                               if item['platform'] == 'PSP' and item['kind'] == 'disc-id'}
+                    if (manifest['platform'] != 'PSP' or not re.fullmatch(r'[A-Z]{4}[0-9]{5}\.ini', name)
+                            or name[:-4] not in serials or not isinstance(runtime, dict)
+                            or runtime.get('ini') != name or runtime.get('sha256') != digest):
+                        raise PatchError('Unrecognized PSP runtime text: ' + name)
+                    limit = 1024**2
+                elif suffix not in ('.json', '.txt', '.md', '.png', '.zip', '.cue'):
+                    raise PatchError('Unsupported or oversized checksummed release extra: ' + name)
+                if not 0 < a['size'] <= limit:
                     raise PatchError('Unsupported or oversized checksummed release extra: ' + name)
                 if a.get('digest') and a['digest'] != 'sha256:' + digest:
                     raise PatchError('Checksummed release extra disagrees with publisher metadata: ' + name)

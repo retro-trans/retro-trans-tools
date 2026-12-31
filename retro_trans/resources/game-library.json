@@ -814,6 +814,18 @@
       ]
     },
     {
+      "game_id": "real-robot-regiment",
+      "name": "Real Robot Regiment",
+      "repo": "retro-trans/Real-Robot-Regiment",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SLPS-20072"
+        }
+      ]
+    },
+    {
       "game_id": "ridegear-guybrave",
       "name": "Ridegear Guybrave",
       "repo": "retro-trans/Ridegear-Guybrave",

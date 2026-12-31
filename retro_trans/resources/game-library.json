@@ -694,6 +694,18 @@
       ]
     },
     {
+      "game_id": "mechanical-violator-hakaider-last-judgement",
+      "name": "Mechanical Violator Hakaider - Last Judgement",
+      "repo": "retro-trans/Mechanical-Violator-Hakaider-Last-Judgement",
+      "package_ids": [
+        {
+          "platform": "Saturn",
+          "kind": "product-id",
+          "id": "GS-9088"
+        }
+      ]
+    },
+    {
       "game_id": "mouri-motonari-chikai-no-sanshi",
       "name": "Mouri Motonari: Chikai no Sanshi",
       "repo": "retro-trans/Mouri-Motonari",

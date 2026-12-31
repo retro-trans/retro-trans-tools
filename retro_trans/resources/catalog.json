@@ -5859,6 +5859,44 @@
       }
     },
     {
+      "repo": "retro-trans/Ridegear-Guybrave",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "ridegear-guybrave",
+        "game_name": "Ridegear Guybrave",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "0db318060de03ce77a93c8371a740c431b144761",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Guybrave-0.8.0.xdelta",
+            "edition": "Japan SLPS-00905",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "f51281d02de7a6484676036971337b31ae25e064d0d3da9548811fd77b2f7a0e",
+            "source_bytes": 454314672,
+            "target_sha256": "eead8b205f9b1c9f83ab707ff7b9ab0536ee9d93ad177954cf2f2b586baa0ace",
+            "target_bytes": 454314672,
+            "patch_sha256": "f4c4b79b39887c5d4386202aabb2eccbcbc575fb39a6de29753a0d1f7abf8556",
+            "patch_bytes": 20945003
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00905"
+          }
+        ]
+      },
+      "assets": {
+        "Guybrave-0.8.0.xdelta": "https://github.com/retro-trans/Ridegear-Guybrave/releases/download/v0.8.0/Guybrave-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Ridegear-Guybrave-II",
       "tag": "v0.8.0",
       "manifest": {

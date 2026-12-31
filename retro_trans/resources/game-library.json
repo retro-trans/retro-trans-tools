@@ -634,6 +634,18 @@
       ]
     },
     {
+      "game_id": "neorude-2",
+      "name": "Neorude 2",
+      "repo": "retro-trans/Neorude-2",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-01112"
+        }
+      ]
+    },
+    {
       "game_id": "ore-no-shikabane-o-koete-yuke",
       "name": "Ore no Shikabane o Koete Yuke",
       "repo": "retro-trans/Ore-no-Shikabane-o-Koete-Yuke",

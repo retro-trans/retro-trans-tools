@@ -1286,6 +1286,18 @@
       ]
     },
     {
+      "game_id": "shinkon-gattai-godannar",
+      "name": "Shinkon Gattai Godannar!!",
+      "repo": "retro-trans/Shinkon-Gattai-Godannar",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SLPS-20380"
+        }
+      ]
+    },
+    {
       "game_id": "shiren-ds2",
       "name": "Fushigi no Dungeon: Fuurai no Shiren DS2 - Sabaku no Majou",
       "repo": "retro-trans/Shiren-DS2",

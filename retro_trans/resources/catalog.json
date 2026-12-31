@@ -16116,6 +16116,76 @@
       }
     },
     {
+      "repo": "retro-trans/World-Neverland-2-Plus",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "format": "DCP",
+        "game_id": "world-neverland-2-plus",
+        "game_name": "World Neverland 2 Plus",
+        "platform": "Dreamcast",
+        "language": "en",
+        "version": "0.8.0",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "bb4e127d9b9c5104bc4299a7ab85b1d0a6fd3f60",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T5303M"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "WN2Plus-English-0.8.0.dcp",
+            "bytes": 2431419,
+            "sha256": "7fc5b23faeec31e15a02d42f0d1999623496dd1c1204770f409df9a4fae029d3",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "world-neverland-2-plus",
+              "game_name": "World Neverland 2 Plus",
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.8.0",
+              "version": "0.8.0",
+              "source_tree_sha256": "e94ef4a8d89de58edccb569aded74b418c0860f426d4967ea5f05f69b25f943f",
+              "target_tree_sha256": "af37e53a7b6f7107eeddf8d33811ce9002b2b58345c7e27991f64547aa69a263",
+              "bootsector_invariant_sha256": "46056b2d751c334809846ea7655a90ef37188b6f3c56985f4858f8b9d18707ec",
+              "game_files": 559,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T5303M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 2236752,
+                "sha256": "861541524fcc40a47df5b5bc32533984f422ed6d2dc481f51c4f9f0fad1dafaf"
+              },
+              {
+                "bytes": 2302608,
+                "sha256": "2fbbf984d3efb08c39cf18f14fc20d5fb599e04b0292e5db83dae83519da44a5"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "6ff41033ec076990e410e9ac729b380ddf7530b2bfb7084d3e57e7b58e4d7a5b"
+              }
+            ]
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "9c68a56a1d8a8ff4a5e0b286c799ddd6ed3665a156b79c5a9225815049e55051",
+      "assets": {
+        "WN2Plus-English-0.8.0.dcp": "https://github.com/retro-trans/World-Neverland-2-Plus/releases/download/v0.8.0/WN2Plus-English-0.8.0.dcp"
+      }
+    },
+    {
       "repo": "retro-trans/es",
       "tag": "v0.5.0",
       "manifest": {

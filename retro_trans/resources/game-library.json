@@ -1500,6 +1500,18 @@
       ]
     },
     {
+      "game_id": "tales-of-the-world-reve-unitia",
+      "name": "Tales of the World: Reve Unitia",
+      "repo": "retro-trans/Tales-of-the-World-Reve-Unitia",
+      "package_ids": [
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "000400000012F500"
+        }
+      ]
+    },
+    {
       "game_id": "tengai-makyou-ii",
       "name": "Tengai Makyou II: Manji Maru",
       "repo": "retro-trans/Tengai-Makyou-II",

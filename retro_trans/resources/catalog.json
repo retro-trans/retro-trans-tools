@@ -6116,6 +6116,44 @@
       }
     },
     {
+      "repo": "retro-trans/Nise-no-Chigiri-Omoide-no-Saki-e",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "nise-no-chigiri-omoide-no-saki-e",
+        "game_name": "Nise no Chigiri: Omoide no Saki e",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "da0f51909441b078b374341787cd215685fe3dd2",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Nise-no-Chigiri-Omoide-no-Saki-e-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "7c98e3e49e751c891dbee34ed5dec6e29fb35a202d2e5b750fbd0b0c43b01d18",
+            "source_bytes": 1759281152,
+            "target_sha256": "2c5eb31496a41a741098e086b29f22546951bdcd5dc05a6a24cd2ed4a5f2839a",
+            "target_bytes": 1759281152,
+            "patch_sha256": "a7e03972ec9fb3a89dbae3ea50edd6f10b70b699221c6d5a46251f115fb28988",
+            "patch_bytes": 7074357
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJM-05915"
+          }
+        ]
+      },
+      "assets": {
+        "Nise-no-Chigiri-Omoide-no-Saki-e-English-v0.8.0.xdelta": "https://github.com/retro-trans/Nise-no-Chigiri-Omoide-no-Saki-e/releases/download/v0.8.0/Nise-no-Chigiri-Omoide-no-Saki-e-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Ore-no-Shikabane-o-Koete-Yuke",
       "tag": "v0.2.38",
       "manifest": {

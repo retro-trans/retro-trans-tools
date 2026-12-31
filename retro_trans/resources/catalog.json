@@ -14285,6 +14285,134 @@
       }
     },
     {
+      "repo": "retro-trans/Tokusou-Kidoutai-J-SWAT",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "tokusou-kidoutai-j-swat",
+        "game_name": "Tokusou Kidoutai J-SWAT",
+        "platform": "Saturn",
+        "version": "0.8.0",
+        "source_commit": "c466cccca6c7eed0c7455f6d78628ffc7004a356",
+        "schema_version": 2,
+        "patches": [
+          {
+            "patch": "J-SWAT-English-v0.8.0-Track01.xdelta",
+            "edition": "Japan (T-20602G V1.003) / Track 01",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "71465bc13b8fa98c77e1a8e8138334a87c1b8252755f6ffe9b5c310195cd66bb",
+            "source_bytes": 743232,
+            "target_sha256": "833586dd7df18373c0ff6f572c5198de4cbe8c2c3300a402e934c603e349634f",
+            "target_bytes": 743232,
+            "patch_sha256": "e6b27a9db4fe2d3b45cf09f19993c443b40a70fb0a477aebf4a9491bc961b106",
+            "patch_bytes": 886
+          },
+          {
+            "patch": "J-SWAT-English-v0.8.0-Track02.xdelta",
+            "edition": "Japan (T-20602G V1.003) / Track 02",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "e38ca0211be8e4cddc72425875cb3d0ff39d2bb56144ca143ebaf6e64e8d2d66",
+            "source_bytes": 406987728,
+            "target_sha256": "a7e7f117a3aeba858721165ce4e4a7630b7616f51d3064f3fabd58a50cae42a0",
+            "target_bytes": 406987728,
+            "patch_sha256": "19dc336e029e96391ee68766ce088ce99cd4ab0191f95d686063251c8fe7c272",
+            "patch_bytes": 3987835
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "Saturn",
+            "kind": "product-id",
+            "id": "T-20602G"
+          }
+        ],
+        "solutions": [
+          {
+            "id": "japan-disc",
+            "name": "Complete English disc",
+            "edition": "Japan (T-20602G V1.003)",
+            "language": "en",
+            "files": [
+              {
+                "edition": "Japan (T-20602G V1.003) / Track 01",
+                "output_name": "Tokuso Kidoutai J-SWAT (Japan) (Track 01).bin"
+              },
+              {
+                "edition": "Japan (T-20602G V1.003) / Track 02",
+                "output_name": "Tokuso Kidoutai J-SWAT (Japan) (Track 02).bin"
+              }
+            ],
+            "copy_files": [
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 03).bin",
+                "sha256": "cc40a8d2ccadccaa1cce2dbbadfec901557a0f84c02bc5ee79625f9666e88a59",
+                "bytes": 9546768
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 04).bin",
+                "sha256": "97618a3fa038fc7320e3c69c91f06d51ae4ba3675863db0747a79db5de52495f",
+                "bytes": 24432576
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 05).bin",
+                "sha256": "f49dd6d52c1ecf99365817503c4eeafab10be39d5d38a2f6477ca555f3d62a09",
+                "bytes": 2730672
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 06).bin",
+                "sha256": "1ff21b2abceb12ac4e5be253b27e018673b51dc31a48ffb0ac80dd168a1fb281",
+                "bytes": 5028576
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 07).bin",
+                "sha256": "33c2bb8e80ac647afae59ac96a826b6eaf63ad59e81baf5fc0c91edf6b1a5cd6",
+                "bytes": 8133216
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 08).bin",
+                "sha256": "d0ea3589e7411252533211e55395bb45c16a4e557f71bcb3cff2968f17af2c2b",
+                "bytes": 6152832
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 09).bin",
+                "sha256": "8abadb6ec46b173b226f339472823da6de75fb28ad6a2be14e37b72dde2d69b2",
+                "bytes": 14996352
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 10).bin",
+                "sha256": "9f08d39db2b85a7a7f8a5792897fc528541b455b4943f2e99d853f453381f3f3",
+                "bytes": 4941552
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 11).bin",
+                "sha256": "b0840719d584ef0f36ea4e1e189398e88685b597858fcc49477ce9d58d3c5d70",
+                "bytes": 10071264
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan) (Track 12).bin",
+                "sha256": "03309e4866f2d37368b0f925021fe85dcf8929bc424224a63867436ba23ebe7a",
+                "bytes": 28851984
+              },
+              {
+                "name": "Tokuso Kidoutai J-SWAT (Japan).cue",
+                "sha256": "16e42183222101239447b5d4e9a040724ba7fed3146f2ebee3145cbd56e5424f",
+                "bytes": 1510
+              }
+            ]
+          }
+        ]
+      },
+      "assets": {
+        "J-SWAT-English-v0.8.0-Track01.xdelta": "https://github.com/retro-trans/Tokusou-Kidoutai-J-SWAT/releases/download/v0.8.0/J-SWAT-English-v0.8.0-Track01.xdelta",
+        "J-SWAT-English-v0.8.0-Track02.xdelta": "https://github.com/retro-trans/Tokusou-Kidoutai-J-SWAT/releases/download/v0.8.0/J-SWAT-English-v0.8.0-Track02.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Ultra-Keibitai-Monster-Attack",
       "tag": "v0.8.0",
       "manifest": {

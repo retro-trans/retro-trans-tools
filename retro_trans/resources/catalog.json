@@ -4881,6 +4881,44 @@
       }
     },
     {
+      "repo": "retro-trans/Keroro-RPG",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "keroro-rpg",
+        "game_name": "Keroro RPG",
+        "platform": "NDS",
+        "version": "0.8.0",
+        "source_commit": "d672a5b41cb795782ee97d374a4d84dd3b61a8c8",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Keroro-RPG-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "nds",
+            "target_format": "nds",
+            "source_sha256": "c0a3c1713f2f569a50bc3e502ca8daab9f897d7fdf05f7c5667588df44e257f4",
+            "source_bytes": 134217728,
+            "target_sha256": "f8484469d792b7ed3373ced8398867968754f6b124fe8fe5394ceb0784cf7075",
+            "target_bytes": 134217728,
+            "patch_sha256": "a5e2f5f34f61108afe32a81dfd40f66c382d7d962526c5b3375caf1fac90d045",
+            "patch_bytes": 1228574
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "NDS",
+            "kind": "title-id",
+            "id": "BKKJ"
+          }
+        ]
+      },
+      "assets": {
+        "Keroro-RPG-English-v0.8.0.xdelta": "https://github.com/retro-trans/Keroro-RPG/releases/download/v0.8.0/Keroro-RPG-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Kikou-Souhei-Armodyne",
       "tag": "v0.8.0",
       "manifest": {

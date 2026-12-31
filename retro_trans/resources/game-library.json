@@ -2,18 +2,6 @@
   "schema_version": 1,
   "games": [
     {
-      "game_id": "abalaburn",
-      "name": "AbalaBurn",
-      "repo": "retro-trans/AbalaBurn",
-      "package_ids": [
-        {
-          "platform": "PS1",
-          "kind": "disc-id",
-          "id": "SLPS-01280"
-        }
-      ]
-    },
-    {
       "game_id": "ace",
       "name": "Another Century's Episode",
       "repo": "retro-trans/ACE",
@@ -46,6 +34,18 @@
           "platform": "PS3",
           "kind": "title-id",
           "id": "BLJS10081"
+        }
+      ]
+    },
+    {
+      "game_id": "abalaburn",
+      "name": "AbalaBurn",
+      "repo": "retro-trans/AbalaBurn",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-01280"
         }
       ]
     },
@@ -252,18 +252,6 @@
       ]
     },
     {
-      "game_id": "cross-hermit",
-      "name": "Cross Hermit: Guardian of the Far Reaches",
-      "repo": "retro-trans/cross-hermit",
-      "package_ids": [
-        {
-          "platform": "Windows PC",
-          "kind": "project",
-          "id": "cross-hermit"
-        }
-      ]
-    },
-    {
       "game_id": "crows-the-battle-action",
       "name": "Crows: The Battle Action",
       "repo": "retro-trans/Crows-The-Battle-Action",
@@ -305,18 +293,6 @@
       ]
     },
     {
-      "game_id": "elminage-ibun",
-      "name": "Elminage Ibun: Ame no Mihashira",
-      "repo": "retro-trans/Elminage-Ibun",
-      "package_ids": [
-        {
-          "platform": "PSP",
-          "kind": "disc-id",
-          "id": "ULJM-06141"
-        }
-      ]
-    },
-    {
       "game_id": "elminage-ii",
       "name": "Elminage II",
       "repo": "retro-trans/Elminage-II",
@@ -341,14 +317,14 @@
       ]
     },
     {
-      "game_id": "es",
-      "name": "es",
-      "repo": "retro-trans/es",
+      "game_id": "elminage-ibun",
+      "name": "Elminage Ibun: Ame no Mihashira",
+      "repo": "retro-trans/Elminage-Ibun",
       "package_ids": [
         {
-          "platform": "Dreamcast",
-          "kind": "product-id",
-          "id": "T45501M"
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJM-06141"
         }
       ]
     },
@@ -807,54 +783,6 @@
       ]
     },
     {
-      "game_id": "scandal",
-      "name": "Scandal",
-      "repo": "retro-trans/Scandal",
-      "package_ids": [
-        {
-          "platform": "PS2",
-          "kind": "disc-id",
-          "id": "SCPS-15001"
-        }
-      ]
-    },
-    {
-      "game_id": "seireiki-rayblade",
-      "name": "Seireiki Rayblade",
-      "repo": "retro-trans/Seireiki-Rayblade",
-      "package_ids": [
-        {
-          "platform": "Dreamcast",
-          "kind": "project",
-          "id": "seireiki-rayblade"
-        }
-      ]
-    },
-    {
-      "game_id": "shiren-ds2",
-      "name": "Fushigi no Dungeon: Fuurai no Shiren DS2 - Sabaku no Majou",
-      "repo": "retro-trans/Shiren-DS2",
-      "package_ids": [
-        {
-          "platform": "NDS",
-          "kind": "title-id",
-          "id": "YWFJ"
-        }
-      ]
-    },
-    {
-      "game_id": "sotsugyou-crossworld",
-      "name": "Sotsugyou Crossworld",
-      "repo": "retro-trans/Sotsugyou-Crossworld",
-      "package_ids": [
-        {
-          "platform": "Saturn",
-          "kind": "product-id",
-          "id": "T-10503G"
-        }
-      ]
-    },
-    {
       "game_id": "srw-mx-portable",
       "name": "Super Robot Taisen MX Portable",
       "repo": "retro-trans/SRW-MX-Portable",
@@ -1068,18 +996,6 @@
       ]
     },
     {
-      "game_id": "srw-z3-rengoku-ps3",
-      "name": "Super Robot Taisen Z3: Rengoku-hen",
-      "repo": "retro-trans/SRW-Z3-R",
-      "package_ids": [
-        {
-          "platform": "PS3",
-          "kind": "project",
-          "id": "srw-z3-rengoku-ps3"
-        }
-      ]
-    },
-    {
       "game_id": "srw-z3-tengoku-ps3",
       "name": "Super Robot Taisen Z3: Tengoku-hen (PS3)",
       "repo": "retro-trans/SRW-Z3-2",
@@ -1274,6 +1190,66 @@
       ]
     },
     {
+      "game_id": "srw-z3-rengoku-ps3",
+      "name": "Super Robot Taisen Z3: Rengoku-hen",
+      "repo": "retro-trans/SRW-Z3-R",
+      "package_ids": [
+        {
+          "platform": "PS3",
+          "kind": "project",
+          "id": "srw-z3-rengoku-ps3"
+        }
+      ]
+    },
+    {
+      "game_id": "scandal",
+      "name": "Scandal",
+      "repo": "retro-trans/Scandal",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SCPS-15001"
+        }
+      ]
+    },
+    {
+      "game_id": "seireiki-rayblade",
+      "name": "Seireiki Rayblade",
+      "repo": "retro-trans/Seireiki-Rayblade",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "project",
+          "id": "seireiki-rayblade"
+        }
+      ]
+    },
+    {
+      "game_id": "shiren-ds2",
+      "name": "Fushigi no Dungeon: Fuurai no Shiren DS2 - Sabaku no Majou",
+      "repo": "retro-trans/Shiren-DS2",
+      "package_ids": [
+        {
+          "platform": "NDS",
+          "kind": "title-id",
+          "id": "YWFJ"
+        }
+      ]
+    },
+    {
+      "game_id": "sotsugyou-crossworld",
+      "name": "Sotsugyou Crossworld",
+      "repo": "retro-trans/Sotsugyou-Crossworld",
+      "package_ids": [
+        {
+          "platform": "Saturn",
+          "kind": "product-id",
+          "id": "T-10503G"
+        }
+      ]
+    },
+    {
       "game_id": "summon-night-3",
       "name": "Summon Night 3",
       "repo": "retro-trans/Summon-Night-3",
@@ -1383,6 +1359,30 @@
           "platform": "PS3",
           "kind": "project",
           "id": "wizardry-perfect-pack"
+        }
+      ]
+    },
+    {
+      "game_id": "cross-hermit",
+      "name": "Cross Hermit: Guardian of the Far Reaches",
+      "repo": "retro-trans/cross-hermit",
+      "package_ids": [
+        {
+          "platform": "Windows PC",
+          "kind": "project",
+          "id": "cross-hermit"
+        }
+      ]
+    },
+    {
+      "game_id": "es",
+      "name": "es",
+      "repo": "retro-trans/es",
+      "package_ids": [
+        {
+          "platform": "Dreamcast",
+          "kind": "product-id",
+          "id": "T45501M"
         }
       ]
     }

@@ -3610,6 +3610,44 @@
       }
     },
     {
+      "repo": "retro-trans/Gundam-Battle-Tactics",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "gundam-battle-tactics",
+        "game_name": "Gundam Battle Tactics",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "a35c0da04d8f0c4960cca91ba9644c046d6402a0",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "GBT-0.8.0.xdelta",
+            "edition": "Japan (ULJS-00025 v1.02)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "db0831c2eedb3e9576aa5bc6ff5ea04210b95d6ad6f07a368a753611dde68071",
+            "source_bytes": 278200320,
+            "target_sha256": "06039f79e2afa9bb1e5ac53f373aceb89e47c35bba33857ad10ff347ceb06cca",
+            "target_bytes": 278200320,
+            "patch_sha256": "08b47f2ec9a670b781a344401ab0383df077a8d3f6569d51fd5fccb937f7c23a",
+            "patch_bytes": 13567606
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJS-00025"
+          }
+        ]
+      },
+      "assets": {
+        "GBT-0.8.0.xdelta": "https://github.com/retro-trans/Gundam-Battle-Tactics/releases/download/v0.8.0/GBT-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Gundam-Battlefield-Record",
       "tag": "v0.8.0",
       "manifest": {

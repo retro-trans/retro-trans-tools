@@ -646,6 +646,18 @@
       ]
     },
     {
+      "game_id": "ridegear-guybrave",
+      "name": "Ridegear Guybrave",
+      "repo": "retro-trans/Ridegear-Guybrave",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00905"
+        }
+      ]
+    },
+    {
       "game_id": "ridegear-guybrave-ii",
       "name": "Ridegear Guybrave II",
       "repo": "retro-trans/Ridegear-Guybrave-II",

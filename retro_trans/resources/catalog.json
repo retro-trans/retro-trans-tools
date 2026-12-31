@@ -6002,6 +6002,64 @@
       }
     },
     {
+      "repo": "retro-trans/Medarot-Girls-Mission",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "medarot-girls-mission",
+        "game_name": "Medarot Girls Mission",
+        "platform": "3DS",
+        "version": "0.8.0",
+        "source_commit": "1394291da486af456d8fd6449fb9070a7e092742",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Medarot-Girls-Mission-Kabuto-English-v0.8.0.xdelta",
+            "edition": "Kabuto Ver. (CTR-P-BGPJ)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "3ds",
+            "target_format": "3ds",
+            "source_sha256": "295d9a81288f8306f5b842b9820458d6b8c3d4c02027fcd853e4071aa63166b6",
+            "source_bytes": 1073741824,
+            "target_sha256": "ee1aec1535ac17880f06cd9a67dd92a39745777fc5639e127d94c56aec043340",
+            "target_bytes": 1073741824,
+            "patch_sha256": "68f405e3d69a099180afc9cb41bd3654b4d81799da3f2cd5396ec18470c83f26",
+            "patch_bytes": 12255886
+          },
+          {
+            "patch": "Medarot-Girls-Mission-Kuwagata-English-v0.8.0.xdelta",
+            "edition": "Kuwagata Ver. (CTR-P-BGQJ)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "3ds",
+            "target_format": "3ds",
+            "source_sha256": "fa036e3ceb226c31aed75e5a95762c1238cbbc12d28922f9fd6fdfe44dc32009",
+            "source_bytes": 1073741824,
+            "target_sha256": "2964a4400639bdaefb1f24f500c3b25edd623f16640f2206628e21ea1548e8bf",
+            "target_bytes": 1073741824,
+            "patch_sha256": "51abd64d0096d2ce9a8c78c7eac6022248944c301fba0d5e8a2db2b618e0057a",
+            "patch_bytes": 12273589
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "3DS",
+            "kind": "title-id",
+            "id": "0004000000169F00"
+          },
+          {
+            "platform": "3DS",
+            "kind": "title-id",
+            "id": "000400000016A000"
+          }
+        ]
+      },
+      "assets": {
+        "Medarot-Girls-Mission-Kabuto-English-v0.8.0.xdelta": "https://github.com/retro-trans/Medarot-Girls-Mission/releases/download/v0.8.0/Medarot-Girls-Mission-Kabuto-English-v0.8.0.xdelta",
+        "Medarot-Girls-Mission-Kuwagata-English-v0.8.0.xdelta": "https://github.com/retro-trans/Medarot-Girls-Mission/releases/download/v0.8.0/Medarot-Girls-Mission-Kuwagata-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Mouri-Motonari",
       "tag": "v0.8.0",
       "manifest": {

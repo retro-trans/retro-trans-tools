@@ -730,6 +730,23 @@
       ]
     },
     {
+      "game_id": "medarot-girls-mission",
+      "name": "Medarot Girls Mission",
+      "repo": "retro-trans/Medarot-Girls-Mission",
+      "package_ids": [
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "0004000000169F00"
+        },
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "000400000016A000"
+        }
+      ]
+    },
+    {
       "game_id": "mouri-motonari-chikai-no-sanshi",
       "name": "Mouri Motonari: Chikai no Sanshi",
       "repo": "retro-trans/Mouri-Motonari",
@@ -1491,23 +1508,6 @@
           "platform": "Dreamcast",
           "kind": "product-id",
           "id": "T45501M"
-        }
-      ]
-    },
-    {
-      "game_id": "medarot-girls-mission",
-      "name": "Medarot Girls Mission",
-      "repo": "retro-trans/Medarot-Girls-Mission",
-      "package_ids": [
-        {
-          "platform": "3DS",
-          "kind": "title-id",
-          "id": "0004000000169F00"
-        },
-        {
-          "platform": "3DS",
-          "kind": "title-id",
-          "id": "000400000016A000"
         }
       ]
     }

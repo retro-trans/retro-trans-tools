@@ -949,6 +949,18 @@
       ]
     },
     {
+      "game_id": "srw-sc",
+      "name": "Super Robot Taisen Scramble Commander",
+      "repo": "retro-trans/SRW-SC",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SLPS-25296"
+        }
+      ]
+    },
+    {
       "game_id": "srw-z",
       "name": "Super Robot Wars Z",
       "repo": "retro-trans/SRW-Z",

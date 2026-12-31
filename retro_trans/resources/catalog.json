@@ -6136,6 +6136,44 @@
       }
     },
     {
+      "repo": "retro-trans/Nendoroid-Generation",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "nendoroid-generation",
+        "game_name": "Nendoroid Generation",
+        "platform": "PSP",
+        "version": "0.8.0",
+        "source_commit": "074963696d8ca90d96c234c7bedfedf780844c99",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Nendoroid-Generation-English-v0.8.0.xdelta",
+            "edition": "Japan (ULJS-00441)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "fe3ff8d0766950ad8fff9901123d1d5c4feae38c376ef7525bd59d16bbbc9156",
+            "source_bytes": 816513024,
+            "target_sha256": "ab9e28eac35ae0ee6aab220067b48c75736673b1c49d48b2d438e6855626a1d1",
+            "target_bytes": 816513024,
+            "patch_sha256": "2e48a1a2177db953340ddc249677b3de24d826d1abc4c3e12dc3afdb176c4db2",
+            "patch_bytes": 2018839
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PSP",
+            "kind": "disc-id",
+            "id": "ULJS-00441"
+          }
+        ]
+      },
+      "assets": {
+        "Nendoroid-Generation-English-v0.8.0.xdelta": "https://github.com/retro-trans/Nendoroid-Generation/releases/download/v0.8.0/Nendoroid-Generation-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Neorude",
       "tag": "v0.8.0",
       "manifest": {

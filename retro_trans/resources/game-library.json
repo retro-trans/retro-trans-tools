@@ -1313,6 +1313,18 @@
           "id": "T45501M"
         }
       ]
+    },
+    {
+      "game_id": "master-of-monsters-neo-generations",
+      "name": "Master of Monsters Neo Generations",
+      "repo": "retro-trans/Master-of-Monsters-Neo-Generations",
+      "package_ids": [
+        {
+          "platform": "Saturn",
+          "kind": "product-id",
+          "id": "T-6301G"
+        }
+      ]
     }
   ],
   "vita_releases": [

@@ -14863,6 +14863,44 @@
       }
     },
     {
+      "repo": "retro-trans/Zoids-Tactics",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "zoids-tactics",
+        "game_name": "Zoids Tactics",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "987b109a5a936e3ef09dc4aeeb3b66f505c9feb8",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "zoids-tactics-en-0.8.0.xdelta",
+            "edition": "Japan SLPM-66007",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "541a6645ed632047b88e934d29c8b8a7da2c436cd8c676e7a0051c85388117dc",
+            "source_bytes": 4434296832,
+            "target_sha256": "6d10516b9a758c30d3094ef8affb2b8cd4e0e9b3656b867809c5de1f8e270919",
+            "target_bytes": 4434296832,
+            "patch_sha256": "bcd3476660c4c5a9dad86bc3f1b525b057ad2e835fa42144adba910cce231ec1",
+            "patch_bytes": 847858
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS2",
+            "kind": "disc-id",
+            "id": "SLPM-66007"
+          }
+        ]
+      },
+      "assets": {
+        "zoids-tactics-en-0.8.0.xdelta": "https://github.com/retro-trans/Zoids-Tactics/releases/download/v0.8.0/zoids-tactics-en-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/cross-hermit",
       "tag": "v0.8.0",
       "manifest": {

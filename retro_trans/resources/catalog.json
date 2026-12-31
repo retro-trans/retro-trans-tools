@@ -15208,6 +15208,76 @@
       }
     },
     {
+      "repo": "retro-trans/Nadesico-the-Mission",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "format": "DCP",
+        "game_id": "nadesico-the-mission",
+        "game_name": "Martian Successor Nadesico: The Mission",
+        "platform": "Dreamcast",
+        "language": "en",
+        "version": "0.8.0",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "c66a5265a378a89535bb0bbd51393dabc979d53a",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T27901M"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "Nadesico-English-0.8.0.dcp",
+            "bytes": 94377689,
+            "sha256": "c1502a01fbce471e8bdec2f88e138d31dec419dc92cf36da72b99bada46fab38",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "nadesico-the-mission",
+              "game_name": "Martian Successor Nadesico: The Mission",
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.8.0",
+              "version": "0.8.0",
+              "source_tree_sha256": "c10953c10a1d3e0a54d6b7b3a71422054a61d8d533db850a3b18ef8edeaec204",
+              "target_tree_sha256": "018ceed23a8c780d4c9b8097fff9d10e5fc2983a3731a9ecc9129127684c9d8e",
+              "bootsector_invariant_sha256": "4ee4e285b83c3d1b5cb8349b61ed964ce5f5de5ece6cd7f5ca13a989faa8e0c0",
+              "game_files": 3455,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T27901M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 2241456,
+                "sha256": "346c10ab32f69b3dbf79a00c0e4a06679532dd983cccc9c4b7669d7e17af616d"
+              },
+              {
+                "bytes": 3139920,
+                "sha256": "e4c4142ca19da74b88fc7e69e5a806fc701b02418218377976173115fa1853ab"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "9fe404832cb45ae090a5d51bf1ef7198bb9f08e228c01c05607e2cad25bbb9da"
+              }
+            ]
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "bd32e3aa7c956c7c3b5a4d2cf9a5f2be541037be4cbc87853753073a48add26e",
+      "assets": {
+        "Nadesico-English-0.8.0.dcp": "https://github.com/retro-trans/Nadesico-the-Mission/releases/download/v0.8.0/Nadesico-English-0.8.0.dcp"
+      }
+    },
+    {
       "repo": "retro-trans/Seireiki-Rayblade",
       "tag": "v0.7.50",
       "manifest": {

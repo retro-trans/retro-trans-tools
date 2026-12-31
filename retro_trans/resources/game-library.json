@@ -2,6 +2,18 @@
   "schema_version": 1,
   "games": [
     {
+      "game_id": "neko-tomo",
+      "name": "Neko Tomo",
+      "repo": "retro-trans/Neko-Tomo",
+      "package_ids": [
+        {
+          "platform": "3DS",
+          "kind": "title-id",
+          "id": "00040000001D0B00"
+        }
+      ]
+    },
+    {
       "game_id": "neorude",
       "name": "Neorude",
       "repo": "retro-trans/Neorude",

@@ -1820,6 +1820,29 @@
       }
     },
     {
+      "game_id": "kenka-bancho-otome-2nd-rumble",
+      "repo": "retro-trans/Kenka-Bancho-Otome-2nd-Rumble",
+      "version": "0.8.0",
+      "mode": "pkg",
+      "content_id": "JP0365-PCSG01241_00-KENBANOTOME2ND00",
+      "package": {
+        "bytes": 1711690032,
+        "sha256": "ace29ec2c9ac11cfce67c649cfa4fbef7ac4a86c0ca19e3833d6b700e5510f4a"
+      },
+      "profile": {
+        "id": 977451932,
+        "name": "VITA-PKG.json",
+        "bytes": 34736,
+        "sha256": "ff7be47dfe9e99302eb5b941588390548d790e67fb25fcc8ade9cf5a82c1be0e"
+      },
+      "archive": {
+        "id": 977451852,
+        "name": "Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-Vita-PKG-patches.zip",
+        "bytes": 16933547,
+        "sha256": "81490ac585c4247c182dd5597afacdd768c1c6a88c12e0ccc12dc896d9774f61"
+      }
+    },
+    {
       "game_id": "srw-z3-jigoku-ps3",
       "repo": "retro-trans/SRW-Z3",
       "version": "0.9.10",

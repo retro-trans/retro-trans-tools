@@ -365,6 +365,18 @@
       ]
     },
     {
+      "game_id": "fuuun-bakumatsuden",
+      "name": "Fuuun Bakumatsuden",
+      "repo": "retro-trans/Fuuun-Bakumatsuden",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SLPM-65813"
+        }
+      ]
+    },
+    {
       "game_id": "gakkou-de-atta-kowai-hanashi-s",
       "name": "Gakkou de Atta Kowai Hanashi S",
       "repo": "retro-trans/Gakkou-de-Atta-Kowai-Hanashi-S",

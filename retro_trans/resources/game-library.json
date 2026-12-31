@@ -365,6 +365,18 @@
       ]
     },
     {
+      "game_id": "expert",
+      "name": "Expert",
+      "repo": "retro-trans/Expert",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00342"
+        }
+      ]
+    },
+    {
       "game_id": "famista-advance",
       "name": "Famista Advance",
       "repo": "retro-trans/Famista-Advance",

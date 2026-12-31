@@ -1596,6 +1596,18 @@
       ]
     },
     {
+      "game_id": "tales-of-phantasia-narikiri-dungeon",
+      "name": "Tales of Phantasia: Narikiri Dungeon",
+      "repo": "retro-trans/Tales-of-Phantasia-Narikiri-Dungeon",
+      "package_ids": [
+        {
+          "platform": "GBC",
+          "kind": "title-id",
+          "id": "AN6J"
+        }
+      ]
+    },
+    {
       "game_id": "tales-of-the-world-reve-unitia",
       "name": "Tales of the World: Reve Unitia",
       "repo": "retro-trans/Tales-of-the-World-Reve-Unitia",

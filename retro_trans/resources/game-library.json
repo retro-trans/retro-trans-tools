@@ -754,6 +754,18 @@
       ]
     },
     {
+      "game_id": "nendoroid-generation",
+      "name": "Nendoroid Generation",
+      "repo": "retro-trans/Nendoroid-Generation",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJS-00441"
+        }
+      ]
+    },
+    {
       "game_id": "neorude",
       "name": "Neorude",
       "repo": "retro-trans/Neorude",

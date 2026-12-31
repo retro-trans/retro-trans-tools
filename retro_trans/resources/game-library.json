@@ -634,6 +634,18 @@
       ]
     },
     {
+      "game_id": "kenka-bancho-otome-my-perfect-honey",
+      "name": "Kenka Bancho Otome: My Perfect Honey",
+      "repo": "retro-trans/Kenka-Bancho-Otome-My-Perfect-Honey",
+      "package_ids": [
+        {
+          "platform": "PS Vita",
+          "kind": "vita-content-id",
+          "id": "JP0365-PCSG01042_00-0000000000000000"
+        }
+      ]
+    },
+    {
       "game_id": "keroro-rpg",
       "name": "Keroro RPG: Kishi to Musha to Densetsu no Kaizoku",
       "repo": "retro-trans/Keroro-RPG",

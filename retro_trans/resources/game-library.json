@@ -622,6 +622,18 @@
       ]
     },
     {
+      "game_id": "kenka-bancho-otome-2nd-rumble",
+      "name": "Kenka Bancho Otome 2nd Rumble!!",
+      "repo": "retro-trans/Kenka-Bancho-Otome-2nd-Rumble",
+      "package_ids": [
+        {
+          "platform": "PS Vita",
+          "kind": "vita-content-id",
+          "id": "JP0365-PCSG01241_00-KENBANOTOME2ND00"
+        }
+      ]
+    },
+    {
       "game_id": "keroro-rpg",
       "name": "Keroro RPG: Kishi to Musha to Densetsu no Kaizoku",
       "repo": "retro-trans/Keroro-RPG",

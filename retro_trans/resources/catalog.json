@@ -4857,6 +4857,44 @@
       }
     },
     {
+      "repo": "retro-trans/Kattobi-Douji",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "kattobi-douji",
+        "game_name": "Kattobi! Douji",
+        "platform": "Famicom Disk System",
+        "version": "0.8.0",
+        "source_commit": "fbec28cfed1badc81431669726e3ff8413fab726",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Kattobi-Douji-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "fds",
+            "target_format": "fds",
+            "source_sha256": "a202513a1324ae4d6158baafdd9b4fd4fe2223972b5c3309a452923d629e7cd2",
+            "source_bytes": 131000,
+            "target_sha256": "e3432abe9deeee2320b994fe31182bb293e8d58f5e54d0c350c0f6101a1a11c4",
+            "target_bytes": 131000,
+            "patch_sha256": "93fd1e83767e98f7e8027a87d441af55780045071d6838c1be2b0488ed088307",
+            "patch_bytes": 7748
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "Famicom Disk System",
+            "kind": "product-id",
+            "id": "PAC-KTD"
+          }
+        ]
+      },
+      "assets": {
+        "Kattobi-Douji-English-v0.8.0.xdelta": "https://github.com/retro-trans/Kattobi-Douji/releases/download/v0.8.0/Kattobi-Douji-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Kengo-3",
       "tag": "v0.8.0",
       "manifest": {

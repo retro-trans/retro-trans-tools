@@ -15753,6 +15753,74 @@
       }
     },
     {
+      "repo": "retro-trans/Super-Hero-Retsuden",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "format": "DCP",
+        "platform": "Dreamcast",
+        "game_id": "super-hero-retsuden",
+        "game_name": "Tokusatsu Bouken Katsugeki Super Hero Retsuden",
+        "language": "en",
+        "version": "0.8.0",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T20601M"
+          }
+        ],
+        "minimum_app_version": "0.5.20",
+        "source_commit": "566341c7ea29e6669a6f5ef4d45b2b7214b7a4f2",
+        "patches": [
+          {
+            "patch": "Super-Hero-Retsuden-English-v0.8.0.dcp",
+            "edition": "jp",
+            "bytes": 32500805,
+            "sha256": "80a8847fc89399bd9f3901e8c591d3e510ce537b16074fbdcbf6e0fa2b153670",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "super-hero-retsuden",
+              "game_name": "Tokusatsu Bouken Katsugeki Super Hero Retsuden",
+              "version": "0.8.0",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T20601M"
+                }
+              ],
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.8.0",
+              "source_tree_sha256": "181ce08141f1781e11d7c72cfa3d306f77d12c6bdf7e5ede9b3be24e9dcc5da2",
+              "target_tree_sha256": "b8cf815cfc4869196f5420165bde3744b4885e0a0a89e146b1d17ce27a208cd0",
+              "bootsector_invariant_sha256": "415c063522808eac7a3c3bfada8862e2b44cadeaf35a2a74124963aac31139bc"
+            },
+            "source_tracks": [
+              {
+                "bytes": 705600,
+                "sha256": "1332db73a402929c7ccf7fe0211d8ee7ef2fb1148ebaae79aecb170420c05104"
+              },
+              {
+                "bytes": 2302608,
+                "sha256": "2fbbf984d3efb08c39cf18f14fc20d5fb599e04b0292e5db83dae83519da44a5"
+              },
+              {
+                "bytes": 1185760800,
+                "sha256": "a5259b817ebe12bb6e528faa819af30f2073a32486d470eb69e550741743734d"
+              }
+            ]
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "0e15157564d890db5f2f65483833d6016c87f634b73121c7c0e1f08ead681d1d",
+      "assets": {
+        "Super-Hero-Retsuden-English-v0.8.0.dcp": "https://github.com/retro-trans/Super-Hero-Retsuden/releases/download/v0.8.0/Super-Hero-Retsuden-English-v0.8.0.dcp"
+      }
+    },
+    {
       "repo": "retro-trans/es",
       "tag": "v0.5.0",
       "manifest": {

@@ -1680,6 +1680,18 @@
       ]
     },
     {
+      "game_id": "zoids-tactics",
+      "name": "Zoids Tactics",
+      "repo": "retro-trans/Zoids-Tactics",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SLPM-66007"
+        }
+      ]
+    },
+    {
       "game_id": "cross-hermit",
       "name": "Cross Hermit: Guardian of the Far Reaches",
       "repo": "retro-trans/cross-hermit",
@@ -1700,18 +1712,6 @@
           "platform": "Dreamcast",
           "kind": "product-id",
           "id": "T45501M"
-        }
-      ]
-    },
-    {
-      "game_id": "zoids-tactics",
-      "name": "Zoids Tactics",
-      "repo": "retro-trans/Zoids-Tactics",
-      "package_ids": [
-        {
-          "platform": "PS2",
-          "kind": "disc-id",
-          "id": "SLPM-66007"
         }
       ]
     }
@@ -1876,6 +1876,29 @@
         "name": "Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-Vita-PKG-patches.zip",
         "bytes": 16933547,
         "sha256": "81490ac585c4247c182dd5597afacdd768c1c6a88c12e0ccc12dc896d9774f61"
+      }
+    },
+    {
+      "game_id": "kenka-bancho-otome-my-perfect-honey",
+      "repo": "retro-trans/Kenka-Bancho-Otome-My-Perfect-Honey",
+      "version": "0.8.0",
+      "mode": "pkg",
+      "content_id": "JP0365-PCSG01042_00-0000000000000000",
+      "package": {
+        "bytes": 1707004384,
+        "sha256": "667e84fa2775075790e830cb0d752ae8cf9febb3e85640dfae4c1bcb1c35434a"
+      },
+      "profile": {
+        "id": 978253841,
+        "name": "VITA-PKG.json",
+        "bytes": 35734,
+        "sha256": "dc9a8d6c461d38aead529de15d75270a77a9f7f0dd0b746292e2ae8394a196de"
+      },
+      "archive": {
+        "id": 978253704,
+        "name": "Kenka-Bancho-Otome-My-Perfect-Honey-English-v0.8.0-Vita-PKG-patches.zip",
+        "bytes": 52975257,
+        "sha256": "ed9a21d78415e7c4775588f7cde6c5e0790e82e200061200d8935606d0862f01"
       }
     },
     {

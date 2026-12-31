@@ -1690,6 +1690,18 @@
           "id": "T45501M"
         }
       ]
+    },
+    {
+      "game_id": "zoids-tactics",
+      "name": "Zoids Tactics",
+      "repo": "retro-trans/Zoids-Tactics",
+      "package_ids": [
+        {
+          "platform": "PS2",
+          "kind": "disc-id",
+          "id": "SLPM-66007"
+        }
+      ]
     }
   ],
   "vita_releases": [

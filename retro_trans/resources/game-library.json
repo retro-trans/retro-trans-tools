@@ -658,6 +658,18 @@
       ]
     },
     {
+      "game_id": "kurogane-no-linebarrels",
+      "name": "Kurogane no Linebarrels",
+      "repo": "retro-trans/Kurogane-no-Linebarrels",
+      "package_ids": [
+        {
+          "platform": "PSP",
+          "kind": "disc-id",
+          "id": "ULJM-05495"
+        }
+      ]
+    },
+    {
       "game_id": "langrisser-i-and-ii",
       "name": "Langrisser I & II",
       "repo": "retro-trans/Langrisser-I-and-II",

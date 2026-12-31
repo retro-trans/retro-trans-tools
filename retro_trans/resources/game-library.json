@@ -1560,6 +1560,18 @@
       ]
     },
     {
+      "game_id": "tokusou-kidoutai-j-swat",
+      "name": "Tokusou Kidoutai J-SWAT",
+      "repo": "retro-trans/Tokusou-Kidoutai-J-SWAT",
+      "package_ids": [
+        {
+          "platform": "Saturn",
+          "kind": "product-id",
+          "id": "T-20602G"
+        }
+      ]
+    },
+    {
       "game_id": "ultra-keibitai-monster-attack",
       "name": "Ultra Keibitai: Monster Attack",
       "repo": "retro-trans/Ultra-Keibitai-Monster-Attack",

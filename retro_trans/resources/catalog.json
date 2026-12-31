@@ -13689,6 +13689,44 @@
       }
     },
     {
+      "repo": "retro-trans/Tales-of-the-World-Reve-Unitia",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "tales-of-the-world-reve-unitia",
+        "game_name": "Tales of the World: Reve Unitia",
+        "platform": "3DS",
+        "version": "0.8.0",
+        "source_commit": "05f1e7b7905ae72bab20c86abd67ec00d9f99dc9",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Reve-Unitia-English-v0.8.0.xdelta",
+            "edition": "Japan CTR-P-ATUJ",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "3ds",
+            "target_format": "zip",
+            "source_sha256": "0bfa7df944038a8b360d72c8e0078f5da79732365032b1335ea95e00d17c86eb",
+            "source_bytes": 1073741824,
+            "target_sha256": "49c662c4542a26efeb4c52585044102f9cc7b9446a262eedb8a19dba87b39007",
+            "target_bytes": 68843821,
+            "patch_sha256": "9164583ad3eed0951e313503820d602908a3c59b0576684d959a2023df4f24e3",
+            "patch_bytes": 49847430
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "3DS",
+            "kind": "title-id",
+            "id": "000400000012F500"
+          }
+        ]
+      },
+      "assets": {
+        "Reve-Unitia-English-v0.8.0.xdelta": "https://github.com/retro-trans/Tales-of-the-World-Reve-Unitia/releases/download/v0.8.0/Reve-Unitia-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Tengai-Makyou-II",
       "tag": "v0.8.0",
       "manifest": {

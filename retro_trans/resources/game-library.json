@@ -622,6 +622,18 @@
       ]
     },
     {
+      "game_id": "langrisser-i-and-ii",
+      "name": "Langrisser I & II",
+      "repo": "retro-trans/Langrisser-I-and-II",
+      "package_ids": [
+        {
+          "platform": "PS1",
+          "kind": "disc-id",
+          "id": "SLPS-00897"
+        }
+      ]
+    },
+    {
       "game_id": "lost-heroes",
       "name": "Lost Heroes",
       "repo": "retro-trans/Lost-Heroes",

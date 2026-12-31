@@ -1524,6 +1524,18 @@
       ]
     },
     {
+      "game_id": "ultra-keibitai-monster-attack",
+      "name": "Ultra Keibitai: Monster Attack",
+      "repo": "retro-trans/Ultra-Keibitai-Monster-Attack",
+      "package_ids": [
+        {
+          "platform": "GBA",
+          "kind": "title-id",
+          "id": "BUTJ"
+        }
+      ]
+    },
+    {
       "game_id": "vampir-kyuuketsuki-densetsu",
       "name": "Vampir: Kyuuketsuki Densetsu",
       "repo": "retro-trans/Vampir",

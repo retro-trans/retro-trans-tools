@@ -6002,6 +6002,44 @@
       }
     },
     {
+      "repo": "retro-trans/Neorude",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "neorude",
+        "game_name": "Neorude",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "f3944cf00877f3a982a3c73df750b3dcff299f97",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Neorude-English-v0.8.0.xdelta",
+            "edition": "Japan (SLPS-00823)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "aad7909be500372d7050df026e28d688e55fb7fb5303b34bd61000a51bd25ef9",
+            "source_bytes": 404322912,
+            "target_sha256": "b8666d0838e7393a27d0c7c264f0b0645a7198536f2b02dca9785dc89d0ddfc2",
+            "target_bytes": 404322912,
+            "patch_sha256": "4de3242684d11ee08e14ba06c9674168ea56d224a9b460f1f40955ae81325af6",
+            "patch_bytes": 4134642
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-00823"
+          }
+        ]
+      },
+      "assets": {
+        "Neorude-English-v0.8.0.xdelta": "https://github.com/retro-trans/Neorude/releases/download/v0.8.0/Neorude-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Neorude-2",
       "tag": "v0.8.0",
       "manifest": {

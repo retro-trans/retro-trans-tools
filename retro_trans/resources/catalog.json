@@ -14242,6 +14242,44 @@
       }
     },
     {
+      "repo": "retro-trans/Ultra-Keibitai-Monster-Attack",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "ultra-keibitai-monster-attack",
+        "game_name": "Ultra Keibitai: Monster Attack",
+        "platform": "GBA",
+        "version": "0.8.0",
+        "source_commit": "1af8f13af8efd05e4b8eda87e49b19f7ca8d895f",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Ultra-Keibitai-Monster-Attack-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "gba",
+            "target_format": "gba",
+            "source_sha256": "0e291011ac3b60d2f8ccd2798a1a71e31f468fa3d45133a9a6c8b1f87662a228",
+            "source_bytes": 8388608,
+            "target_sha256": "db36475dbfc2ab001c427be829430222e03c59528cd708fd556a41262600a685",
+            "target_bytes": 8388608,
+            "patch_sha256": "725ff7cf449d61ad9b7e2787f84a5dd94aa3c54925bd5dc9efaf5bc90f75d3c8",
+            "patch_bytes": 148983
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "GBA",
+            "kind": "title-id",
+            "id": "BUTJ"
+          }
+        ]
+      },
+      "assets": {
+        "Ultra-Keibitai-Monster-Attack-English-v0.8.0.xdelta": "https://github.com/retro-trans/Ultra-Keibitai-Monster-Attack/releases/download/v0.8.0/Ultra-Keibitai-Monster-Attack-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Vampir",
       "tag": "v0.6.0",
       "manifest": {

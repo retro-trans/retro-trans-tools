@@ -1584,6 +1584,18 @@
       ]
     },
     {
+      "game_id": "wangan-dead-heat-real-arrange",
+      "name": "Wangan Dead Heat + Real Arrange",
+      "repo": "retro-trans/Wangan-Dead-Heat-Real-Arrange",
+      "package_ids": [
+        {
+          "platform": "Saturn",
+          "kind": "product-id",
+          "id": "T-9103G"
+        }
+      ]
+    },
+    {
       "game_id": "winning-post-7-2013",
       "name": "Winning Post 7 2013",
       "repo": "retro-trans/Winning-Post-7-2013",

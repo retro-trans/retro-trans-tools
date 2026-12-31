@@ -6192,6 +6192,44 @@
       }
     },
     {
+      "repo": "retro-trans/Oasis-Road",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "oasis-road",
+        "game_name": "Oasis Road",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "dba40e29c9e39dbe2756eefa06a4c78d364d7cae",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Oasis-Road-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "214184023f9803336ccffa958249fa251a0853e026900947cd70dc2d2e8198e2",
+            "source_bytes": 409325616,
+            "target_sha256": "a277e6c015700f447dbd7d143a2e372b95db2c8e48e3f87262ee286e0ded21fd",
+            "target_bytes": 409325616,
+            "patch_sha256": "8cb2c7b5fe1afefa16f84515ff253e963ec2edc5495c5fb190ee464130839198",
+            "patch_bytes": 1041007
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-01899"
+          }
+        ]
+      },
+      "assets": {
+        "Oasis-Road-English-v0.8.0.xdelta": "https://github.com/retro-trans/Oasis-Road/releases/download/v0.8.0/Oasis-Road-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Ore-no-Shikabane-o-Koete-Yuke",
       "tag": "v0.2.38",
       "manifest": {

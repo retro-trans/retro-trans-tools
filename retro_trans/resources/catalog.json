@@ -14429,6 +14429,128 @@
       }
     },
     {
+      "repo": "retro-trans/Marionette-Handler",
+      "tag": "v0.8.0",
+      "manifest": {
+        "schema_version": 1,
+        "format": "DCP",
+        "game_id": "marionette-handler",
+        "game_name": "Marionette Handler",
+        "platform": "Dreamcast",
+        "language": "en",
+        "version": "0.8.0",
+        "minimum_app_version": "0.5.20",
+        "source_commit": "0f3ce566ba57831bd0d39f4d4d07448ab2f829f7",
+        "package_ids": [
+          {
+            "platform": "Dreamcast",
+            "kind": "product-id",
+            "id": "T2201M"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "Marionette-Handler-English-0.8.0.dcp",
+            "bytes": 12322847,
+            "sha256": "92b08eab3f9242dff768359417d0d5bca987521df07afdf1539863daf5af7759",
+            "edition": "jp-disc1",
+            "metadata": {
+              "retro_trans_dcp": 1,
+              "game_id": "marionette-handler",
+              "game_name": "Marionette Handler",
+              "disc": 1,
+              "source_version": "original",
+              "target_version": "0.8.0",
+              "version": "0.8.0",
+              "source_tree_sha256": "b1af7bdacd58aaa6cebdf851a303512d3ca4b49691bf8d639612e67869b53b16",
+              "target_tree_sha256": "844153786da5909356cf10abd6edba63c59dcbae23d00b7cfa5fadda46ffd430",
+              "bootsector_invariant_sha256": "27ed3ad0d0ecef03b5e78e546e389299a07b329f6a29912e807892ca506bb00c",
+              "game_files": 1114,
+              "engine": "Universal Dreamcast Patcher 2.1.8",
+              "package_ids": [
+                {
+                  "platform": "Dreamcast",
+                  "kind": "product-id",
+                  "id": "T2201M"
+                }
+              ]
+            },
+            "source_tracks": [
+              {
+                "bytes": 2234400,
+                "sha256": "b863a2419787b44314433b583f2aeb8a2166c246d4dc8119e49e41e86d463787"
+              },
+              {
+                "bytes": 2302608,
+                "sha256": "2fbbf984d3efb08c39cf18f14fc20d5fb599e04b0292e5db83dae83519da44a5"
+              },
+              {
+                "bytes": 700703136,
+                "sha256": "728a1cf4ce6c19cab5ad81028869309b929a96d1cced77fe213eb4bb004115f7"
+              },
+              {
+                "bytes": 14855232,
+                "sha256": "638dd569e5d1eebdcc90473f89965bb54dab39116d5d10ebc1a6f1483189c565"
+              },
+              {
+                "bytes": 38817408,
+                "sha256": "b314a8b64e8c416b861e2d48eb3ed39cf1998c528174889474221bac954a42a0"
+              },
+              {
+                "bytes": 45327744,
+                "sha256": "657addce60ce6262dba20911342f2093520d6fd3baa22ac1e4900cdf69aa148d"
+              },
+              {
+                "bytes": 37589664,
+                "sha256": "5274bb357bb8deb71cb292eaf313d2c34ae30565ae92212f17b9b765daaa1b90"
+              },
+              {
+                "bytes": 48404160,
+                "sha256": "7a57f49894881f24075627dc9414fa32699413c9180fc0ed6e86145a6a40eeb4"
+              },
+              {
+                "bytes": 36192576,
+                "sha256": "5fa42fded3c3818af0420ce4d045cf869df1c9223441caf7df1b2b9a7d5e5b7d"
+              },
+              {
+                "bytes": 41479872,
+                "sha256": "7b6b280f6bffb701fdfb31870dda5ff434edfbadfbf70347575be7f4fecd080a"
+              },
+              {
+                "bytes": 18573744,
+                "sha256": "c36ecf076d256e4dbf70b10410fa3da7636686239714496bdc218f6a11ce3adb"
+              },
+              {
+                "bytes": 18479664,
+                "sha256": "6032d72ed6b346821f990e0d96870f7aac2bad039bb0f9e342c8a5fcd29b74c3"
+              },
+              {
+                "bytes": 1444128,
+                "sha256": "e5f74aa11959e643e07c7ac0b61ca119253ad3bc8ef16409787b560471c72306"
+              },
+              {
+                "bytes": 1401792,
+                "sha256": "e08ed90ce0824c059bf09eeea992921ff14bf3fbeb8d615757854ca0381a06bd"
+              },
+              {
+                "bytes": 2076816,
+                "sha256": "571c98b1d5689302847f6b2f3c7fcf3a55d1b402bb02a6b3f6d8cc34aa0c3c16"
+              },
+              {
+                "bytes": 180414864,
+                "sha256": "12f6ff3b219fed1e03cbbf53fb90cff6aa07f6d2da67f4db42d240433203067f"
+              }
+            ]
+          }
+        ]
+      },
+      "prerelease": false,
+      "manifest_sha256": "c1d1b648e55b735ff71e17e248c2c4c5c06d8e93dbcfb992110ced077dce8746",
+      "assets": {
+        "Marionette-Handler-English-0.8.0.dcp": "https://github.com/retro-trans/Marionette-Handler/releases/download/v0.8.0/Marionette-Handler-English-0.8.0.dcp"
+      }
+    },
+    {
       "repo": "retro-trans/Seireiki-Rayblade",
       "tag": "v0.7.50",
       "manifest": {

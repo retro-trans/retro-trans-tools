@@ -13865,6 +13865,44 @@
         "es-English-v0.5.5-Disc3-Track03.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc3-Track03.xdelta",
         "es-English-v0.5.5-Disc3-Track03-from-v0.5.4.xdelta": "https://github.com/retro-trans/es/releases/download/v0.5.5/es-English-v0.5.5-Disc3-Track03-from-v0.5.4.xdelta"
       }
+    },
+    {
+      "repo": "retro-trans/Master-of-Monsters-Neo-Generations",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "master-of-monsters-neo-generations",
+        "game_name": "Master of Monsters Neo Generations",
+        "platform": "Saturn",
+        "version": "0.8.0",
+        "source_commit": "d34d9ee27acf854fcdfee15016941479d2533d02",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Monsters-0.8.0.xdelta",
+            "edition": "Japan T-6301G V1.003 Track 01",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "4f77526b1da7ba01816f1d1e0792926b9e82ecc03d6fbd4ea9f189ab29589fed",
+            "source_bytes": 63346416,
+            "target_sha256": "7872bff67e6451c5fc98838b076d58c382ab5af8e800939f1be7525c32129c35",
+            "target_bytes": 63346416,
+            "patch_sha256": "079d4a2981e32612320fe408214a92eabd1fec22fa949eaaa9f766dae7e10534",
+            "patch_bytes": 180527
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "Saturn",
+            "kind": "product-id",
+            "id": "T-6301G"
+          }
+        ]
+      },
+      "assets": {
+        "Monsters-0.8.0.xdelta": "https://github.com/retro-trans/Master-of-Monsters-Neo-Generations/releases/download/v0.8.0/Monsters-0.8.0.xdelta"
+      }
     }
   ],
   "dcp_releases": [

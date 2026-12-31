@@ -7996,6 +7996,44 @@
       }
     },
     {
+      "repo": "retro-trans/SRW-SC",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "srw-sc",
+        "game_name": "Super Robot Taisen Scramble Commander",
+        "platform": "PS2",
+        "version": "0.8.0",
+        "source_commit": "8205d5c50392771e15ac325cd9a3c9491ce8c5d1",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "SC-en-0.8.0.xdelta",
+            "edition": "Japan SLPS-25296",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "iso",
+            "target_format": "iso",
+            "source_sha256": "bb89a0b141801649dffacb0d0936d2e06761644591187bd068224dd213b69789",
+            "source_bytes": 3722510336,
+            "target_sha256": "51c9ae73cbde1f154538e10f3f29412eb5496b374701e08aba5bd37dc651daeb",
+            "target_bytes": 3722510336,
+            "patch_sha256": "567cd165a4121c2764bba45ccebc6dc31981383f7476c2b9a005c09e2865290e",
+            "patch_bytes": 3118778
+          }
+        ],
+        "package_ids": [
+          {
+            "kind": "disc-id",
+            "id": "SLPS-25296",
+            "platform": "PS2"
+          }
+        ]
+      },
+      "assets": {
+        "SC-en-0.8.0.xdelta": "https://github.com/retro-trans/SRW-SC/releases/download/v0.8.0/SC-en-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-Z",
       "tag": "v0.9.0",
       "legacy": true,

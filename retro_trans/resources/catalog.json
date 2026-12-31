@@ -5698,6 +5698,44 @@
       }
     },
     {
+      "repo": "retro-trans/Mechanical-Violator-Hakaider-Last-Judgement",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "mechanical-violator-hakaider-last-judgement",
+        "game_name": "Mechanical Violator Hakaider - Last Judgement",
+        "platform": "Saturn",
+        "version": "0.8.0",
+        "source_commit": "b25c91e26a76454fb3df5f246c7dc71bf1cd6aea",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Hakaider-EN-0.8.0.xdelta",
+            "edition": "japan",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "71beef1f9d643e1408173d5d50fc58e64fa1467227838fea76be850ab1eabc2d",
+            "source_bytes": 568516032,
+            "target_sha256": "5742a825acc56ca84562355b30f42155c3bd881ade0edb8d80c3513a0857e9c9",
+            "target_bytes": 568516032,
+            "patch_sha256": "2154ec89494e845c9da503d2e7bf7c433e8afb57474116f4d33423834c87a74f",
+            "patch_bytes": 32431010
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "Saturn",
+            "kind": "product-id",
+            "id": "GS-9088"
+          }
+        ]
+      },
+      "assets": {
+        "Hakaider-EN-0.8.0.xdelta": "https://github.com/retro-trans/Mechanical-Violator-Hakaider-Last-Judgement/releases/download/v0.8.0/Hakaider-EN-0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Mouri-Motonari",
       "tag": "v0.8.0",
       "manifest": {

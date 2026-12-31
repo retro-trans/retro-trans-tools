@@ -5859,6 +5859,64 @@
       }
     },
     {
+      "repo": "retro-trans/Ridegear-Guybrave-II",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "ridegear-guybrave-ii",
+        "game_name": "Ridegear Guybrave II",
+        "platform": "PS1",
+        "version": "0.8.0",
+        "source_commit": "02f2c13103ce31b292225cde2820295cb0a7e72e",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Guybrave-II-0.8.0-D1.xdelta",
+            "edition": "Japan Disc 1 (SLPS-01643)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "20d8ca0f94ba7eb9f81c9bbb455d56cd175863711f9e4556f6f3d9075fb5f73f",
+            "source_bytes": 521751216,
+            "target_sha256": "8c538e2a1f7346e341754f4f8f7cd6619e9d033eb62272aff53eb6344dfff8be",
+            "target_bytes": 521751216,
+            "patch_sha256": "0afb158e5da7590e5a393c2d4f59b2423d43e4a869b3c74d724b4a2fa327d9a5",
+            "patch_bytes": 503792
+          },
+          {
+            "patch": "Guybrave-II-0.8.0-D2.xdelta",
+            "edition": "Japan Disc 2 (SLPS-01644)",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "bin",
+            "target_format": "bin",
+            "source_sha256": "580215873c0fe339e2f9f490b74f6c1ad8265a683270358aaf91affb7bdeecea",
+            "source_bytes": 551365248,
+            "target_sha256": "d4b332c5675e7cd7fafee355daa2f3ade4ba242b14d5850ae7106b31567788a9",
+            "target_bytes": 551365248,
+            "patch_sha256": "d3c4bce46ea1a2121824112a2ffd4bc0742f1148ab65b8cde5285bd543eb05f9",
+            "patch_bytes": 4063969
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-01643"
+          },
+          {
+            "platform": "PS1",
+            "kind": "disc-id",
+            "id": "SLPS-01644"
+          }
+        ]
+      },
+      "assets": {
+        "Guybrave-II-0.8.0-D1.xdelta": "https://github.com/retro-trans/Ridegear-Guybrave-II/releases/download/v0.8.0/Guybrave-II-0.8.0-D1.xdelta",
+        "Guybrave-II-0.8.0-D2.xdelta": "https://github.com/retro-trans/Ridegear-Guybrave-II/releases/download/v0.8.0/Guybrave-II-0.8.0-D2.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/SRW-MX-Portable",
       "tag": "v0.4.1",
       "manifest": {

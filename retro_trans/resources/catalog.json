@@ -14725,6 +14725,44 @@
       }
     },
     {
+      "repo": "retro-trans/Wizardry-Inochi-no-Kusabi",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "wizardry-inochi-no-kusabi",
+        "game_name": "Wizardry: Inochi no Kusabi",
+        "platform": "NDS",
+        "version": "0.8.0",
+        "source_commit": "48cb1cf06880fc746838acb1c1d34cc0afe2d8f2",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Wizardry-Inochi-no-Kusabi-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "nds",
+            "target_format": "nds",
+            "source_sha256": "e7f17dde00d942de4f6fe2777aa7ba67f10d5d59eb7895ed887e34ef559db853",
+            "source_bytes": 67108864,
+            "target_sha256": "ce480173e4dfd985f816fb076a1c988abd517ee01641dc9780af7053125239bc",
+            "target_bytes": 67108864,
+            "patch_sha256": "3da15656d9b24c469027c90aa7a2fe5d437e33458d8f175d71199b0703c85591",
+            "patch_bytes": 952589
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "NDS",
+            "kind": "title-id",
+            "id": "BWZJ"
+          }
+        ]
+      },
+      "assets": {
+        "Wizardry-Inochi-no-Kusabi-English-v0.8.0.xdelta": "https://github.com/retro-trans/Wizardry-Inochi-no-Kusabi/releases/download/v0.8.0/Wizardry-Inochi-no-Kusabi-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Wizardry-Perfect-Pack",
       "tag": "v0.1.11",
       "manifest": {

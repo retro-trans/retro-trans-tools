@@ -1692,6 +1692,18 @@
       ]
     },
     {
+      "game_id": "wizardry-asterisk",
+      "name": "Wizardry Asterisk: Hiiro no Fuuin",
+      "repo": "retro-trans/Wizardry-Asterisk",
+      "package_ids": [
+        {
+          "platform": "NDS",
+          "kind": "title-id",
+          "id": "AWZJ"
+        }
+      ]
+    },
+    {
       "game_id": "wizardry-inochi-no-kusabi",
       "name": "Wizardry: Inochi no Kusabi",
       "repo": "retro-trans/Wizardry-Inochi-no-Kusabi",

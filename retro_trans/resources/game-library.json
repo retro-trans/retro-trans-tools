@@ -1692,6 +1692,18 @@
       ]
     },
     {
+      "game_id": "wizardry-inochi-no-kusabi",
+      "name": "Wizardry: Inochi no Kusabi",
+      "repo": "retro-trans/Wizardry-Inochi-no-Kusabi",
+      "package_ids": [
+        {
+          "platform": "NDS",
+          "kind": "title-id",
+          "id": "BWZJ"
+        }
+      ]
+    },
+    {
       "game_id": "wizardry-perfect-pack",
       "name": "Wizardry Perfect Pack: Prisoners of the Lost City",
       "repo": "retro-trans/Wizardry-Perfect-Pack",

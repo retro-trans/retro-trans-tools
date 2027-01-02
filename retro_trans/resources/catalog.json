@@ -14725,6 +14725,44 @@
       }
     },
     {
+      "repo": "retro-trans/Wizardry-Asterisk",
+      "tag": "v0.8.0",
+      "manifest": {
+        "game_id": "wizardry-asterisk",
+        "game_name": "Wizardry Asterisk: Hiiro no Fuuin",
+        "platform": "NDS",
+        "version": "0.8.0",
+        "source_commit": "9c5cf69e52ee8361dc861d634471bb09bdeb3808",
+        "schema_version": 1,
+        "patches": [
+          {
+            "patch": "Wizardry-Asterisk-English-v0.8.0.xdelta",
+            "edition": "original",
+            "language": "en",
+            "source_version": "original",
+            "source_format": "nds",
+            "target_format": "nds",
+            "source_sha256": "99b3ca78ace0e6a89e1f91aa0689626df5c79aa813807220291bbbd1b4275762",
+            "source_bytes": 33554432,
+            "target_sha256": "4a69304e7af575bc3d0c5c91cd2606ef1dc47ed45d762c22e2f1f67156cffdf7",
+            "target_bytes": 33554432,
+            "patch_sha256": "f4a1e9f1dec518ecf6b19dc097a799cc2eebe779f81cb0bbf14b9e727b9e04bd",
+            "patch_bytes": 234828
+          }
+        ],
+        "package_ids": [
+          {
+            "platform": "NDS",
+            "kind": "title-id",
+            "id": "AWZJ"
+          }
+        ]
+      },
+      "assets": {
+        "Wizardry-Asterisk-English-v0.8.0.xdelta": "https://github.com/retro-trans/Wizardry-Asterisk/releases/download/v0.8.0/Wizardry-Asterisk-English-v0.8.0.xdelta"
+      }
+    },
+    {
       "repo": "retro-trans/Wizardry-Inochi-no-Kusabi",
       "tag": "v0.8.0",
       "manifest": {
